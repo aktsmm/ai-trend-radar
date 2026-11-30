@@ -1,0 +1,4082 @@
+{
+ "generated_at": "2026-11-30T08:14:29.633244+00:00",
+ "last_successful_report_at": "2026-11-30T08:14:29.633244+00:00",
+ "window": {
+  "from": "2026-11-23",
+  "to": "2026-11-30",
+  "label": "2026-W49",
+  "partial": true,
+  "tz": "JST, [start, end)"
+ },
+ "baseline": {
+  "snapshots": 47,
+  "is_baseline": false,
+  "note": "日次スナップショットが14日分たまるまでは『新着/注目』表示で、『上昇中』とは呼ばない"
+ },
+ "source_status": {
+  "hf_models": {
+   "ok": true,
+   "count": 60,
+   "group": "models",
+   "seconds": 1.9
+  },
+  "hf_spaces": {
+   "ok": true,
+   "count": 30,
+   "group": "models",
+   "seconds": 0.1
+  },
+  "hf_papers": {
+   "ok": true,
+   "count": 40,
+   "group": "research",
+   "seconds": 0.2
+  },
+  "github_new": {
+   "ok": true,
+   "count": 126,
+   "group": "tools",
+   "seconds": 6.1
+  },
+  "github_trending": {
+   "ok": true,
+   "count": 15,
+   "group": "tools",
+   "seconds": 0.2
+  },
+  "hackernews": {
+   "ok": true,
+   "count": 115,
+   "group": "community",
+   "seconds": 4.2
+  },
+  "reddit_localllama": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 404: Not Found",
+   "group": "local-llm"
+  },
+  "reddit_ollama": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "group": "local-llm"
+  },
+  "reddit_ml": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 404: Not Found",
+   "group": "research"
+  },
+  "lobsters": {
+   "ok": true,
+   "count": 6,
+   "group": "community",
+   "seconds": 0.4
+  },
+  "devto": {
+   "ok": true,
+   "count": 125,
+   "group": "community",
+   "seconds": 5.7
+  },
+  "arxiv": {
+   "ok": true,
+   "count": 80,
+   "group": "research",
+   "seconds": 0.4
+  },
+  "ollama": {
+   "ok": true,
+   "count": 60,
+   "group": "local-llm",
+   "seconds": 0.2
+  },
+  "openrouter": {
+   "ok": true,
+   "count": 4,
+   "group": "vendor",
+   "seconds": 0.1
+  },
+  "pypi": {
+   "ok": true,
+   "count": 13,
+   "group": "tools",
+   "seconds": 1.8
+  },
+  "bluesky": {
+   "ok": true,
+   "count": 173,
+   "group": "community",
+   "seconds": 1.9
+  },
+  "official": {
+   "ok": true,
+   "count": 144,
+   "group": "vendor"
+  },
+  "gh_releases": {
+   "ok": true,
+   "count": 53,
+   "group": "tools"
+  },
+  "github_weekly": {
+   "ok": true,
+   "count": 30,
+   "group": "tools",
+   "seconds": 4.4
+  },
+  "x_watch": {
+   "ok": true,
+   "count": 4,
+   "group": "community",
+   "accounts": {
+    "OpenAI": {
+     "ok": false,
+     "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    "AnthropicAI": {
+     "ok": true,
+     "posts": 3
+    },
+    "GoogleAI": {
+     "ok": false,
+     "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    "MSFTResearch": {
+     "ok": false,
+     "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    "awscloud": {
+     "ok": false,
+     "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    "NVIDIAAI": {
+     "ok": false,
+     "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    "huggingface": {
+     "ok": true,
+     "posts": 1
+    },
+    "ollama": {
+     "ok": false,
+     "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    "ggerganov": {
+     "ok": false,
+     "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    "Alibaba_Qwen": {
+     "ok": false,
+     "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    "deepseek_ai": {
+     "ok": false,
+     "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    "MistralAI": {
+     "ok": false,
+     "error": "HTTPError: HTTP Error 404: Not Found"
+    }
+   }
+  },
+  "x_search": {
+   "ok": false,
+   "note": "unavailable: HTTP Error 503: Service Unavailable",
+   "group": "community"
+  },
+  "jp_reaction": {
+   "ok": true,
+   "count": 112,
+   "group": "community-ja",
+   "feeds": {
+    "https://zenn.dev/topics/llm/feed": {
+     "ok": true,
+     "count": 20
+    },
+    "https://zenn.dev/topics/ai/feed": {
+     "ok": true,
+     "count": 20
+    },
+    "https://qiita.com/tags/llm/feed": {
+     "ok": true,
+     "count": 4
+    },
+    "https://qiita.com/tags/ai/feed": {
+     "ok": true,
+     "count": 3
+    },
+    "https://b.hatena.ne.jp/search/tag?q=LLM&mode=rss": {
+     "ok": true,
+     "count": 36
+    },
+    "https://b.hatena.ne.jp/search/tag?q=AI&mode=rss": {
+     "ok": true,
+     "count": 29
+    }
+   }
+  }
+ },
+ "official_ledger": {
+  "openai-news": {
+   "ok": true,
+   "count": 6,
+   "url": "https://openai.com/news/rss.xml",
+   "links": 1430,
+   "newest": "2026-11-24"
+  },
+  "google-ai-blog": {
+   "ok": true,
+   "count": 2,
+   "url": "https://blog.google/technology/ai/rss/",
+   "links": 20,
+   "newest": "2026-11-24"
+  },
+  "deepmind-blog": {
+   "ok": true,
+   "count": 2,
+   "url": "https://deepmind.google/blog/rss.xml",
+   "links": 100,
+   "newest": "2026-11-24"
+  },
+  "nvidia-blog": {
+   "ok": true,
+   "count": 2,
+   "url": "https://blogs.nvidia.com/feed/",
+   "links": 18,
+   "newest": "2026-11-26"
+  },
+  "nvidia-dev-blog": {
+   "ok": true,
+   "count": 7,
+   "url": "https://developer.nvidia.com/blog/feed/",
+   "links": 100,
+   "newest": "2026-11-25"
+  },
+  "aws-ml-blog": {
+   "ok": true,
+   "count": 1,
+   "url": "https://aws.amazon.com/blogs/machine-learning/feed/",
+   "links": 20,
+   "newest": "2026-11-24"
+  },
+  "aws-whats-new": {
+   "ok": true,
+   "count": 100,
+   "url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
+   "links": 100,
+   "newest": "2026-11-30"
+  },
+  "microsoft-foundry-blog": {
+   "ok": true,
+   "count": 1,
+   "url": "https://devblogs.microsoft.com/foundry/feed/",
+   "links": 10,
+   "newest": "2026-11-24"
+  },
+  "github-changelog": {
+   "ok": true,
+   "count": 6,
+   "url": "https://github.blog/changelog/feed/",
+   "links": 10,
+   "newest": "2026-11-25"
+  },
+  "huggingface-blog": {
+   "ok": true,
+   "count": 7,
+   "url": "https://huggingface.co/blog/feed.xml",
+   "links": 919,
+   "newest": "2026-11-27"
+  },
+  "anthropic-news": {
+   "ok": true,
+   "count": 0,
+   "url": "https://www.anthropic.com/news",
+   "links": 20,
+   "newest": "2026-11-20"
+  },
+  "mistral-news": {
+   "ok": true,
+   "count": 0,
+   "url": "https://mistral.ai/news/rss",
+   "links": 94,
+   "newest": "2026-11-05"
+  },
+  "meta-newsroom": {
+   "ok": true,
+   "count": 5,
+   "url": "https://about.fb.com/news/feed/",
+   "links": 10,
+   "newest": "2026-11-30"
+  },
+  "google-research-blog": {
+   "ok": true,
+   "count": 2,
+   "url": "https://research.google/blog/rss/",
+   "links": 100,
+   "newest": "2026-11-25"
+  },
+  "microsoft-research-blog": {
+   "ok": true,
+   "count": 0,
+   "url": "https://www.microsoft.com/en-us/research/feed/",
+   "links": 10,
+   "newest": "2026-11-17"
+  },
+  "apple-ml-research": {
+   "ok": true,
+   "count": 0,
+   "url": "https://machinelearning.apple.com/rss.xml",
+   "links": 10,
+   "newest": "2026-11-20"
+  },
+  "nvidia-genai-blog": {
+   "ok": true,
+   "count": 1,
+   "url": "https://blogs.nvidia.com/blog/category/generative-ai/feed/",
+   "links": 18,
+   "newest": "2026-11-23"
+  },
+  "ollama-blog": {
+   "ok": true,
+   "count": 0,
+   "url": "https://ollama.com/blog/rss.xml",
+   "links": 64,
+   "newest": "2026-11-16"
+  },
+  "liquid-blog": {
+   "ok": true,
+   "count": 0,
+   "url": "https://www.liquid.ai/news",
+   "links": 23,
+   "newest": "2026-11-16",
+   "final_url": "https://www.liquid.ai/news",
+   "sitemap_only": 0
+  },
+  "kimi-blog": {
+   "ok": true,
+   "count": 0,
+   "url": "https://www.kimi.com/blog",
+   "links": 7,
+   "newest": "2026-10-24",
+   "final_url": "https://www.kimi.com/blog/",
+   "sitemap_only": 0
+  },
+  "minimax-news": {
+   "ok": true,
+   "count": 0,
+   "url": "https://www.minimax.io/news",
+   "links": 1,
+   "newest": "2026-01-23",
+   "final_url": "https://www.minimax.io/news",
+   "sitemap_only": 0
+  },
+  "allenai-blog": {
+   "ok": true,
+   "count": 1,
+   "url": "https://allenai.org/research",
+   "links": 9,
+   "newest": "2026-11-25",
+   "final_url": "https://allenai.org/research",
+   "sitemap_only": 0
+  },
+  "allenai-news": {
+   "ok": true,
+   "count": 0,
+   "url": "https://allenai.org/news",
+   "links": 9,
+   "newest": "2026-11-19",
+   "final_url": "https://allenai.org/news",
+   "sitemap_only": 0
+  },
+  "cohere-blog": {
+   "ok": true,
+   "count": 1,
+   "url": "https://cohere.com/blog",
+   "links": 32,
+   "newest": "2026-11-23",
+   "final_url": "https://cohere.com/blog",
+   "sitemap_only": 0
+  },
+  "together-blog": {
+   "ok": true,
+   "count": 0,
+   "url": "https://www.together.ai/blog",
+   "links": 112,
+   "newest": "2026-11-19",
+   "final_url": "https://www.together.ai/blog",
+   "sitemap_only": 0
+  },
+  "ggml-org/llama.cpp": {
+   "ok": true,
+   "count": 10,
+   "url": "https://github.com/ggml-org/llama.cpp/releases.atom"
+  },
+  "ollama/ollama": {
+   "ok": true,
+   "count": 5,
+   "url": "https://github.com/ollama/ollama/releases.atom"
+  },
+  "vllm-project/vllm": {
+   "ok": true,
+   "count": 1,
+   "url": "https://github.com/vllm-project/vllm/releases.atom"
+  },
+  "sgl-project/sglang": {
+   "ok": true,
+   "count": 0,
+   "url": "https://github.com/sgl-project/sglang/releases.atom"
+  },
+  "anthropics/claude-code": {
+   "ok": true,
+   "count": 2,
+   "url": "https://github.com/anthropics/claude-code/releases.atom"
+  },
+  "openai/codex": {
+   "ok": true,
+   "count": 10,
+   "url": "https://github.com/openai/codex/releases.atom"
+  },
+  "google-gemini/gemini-cli": {
+   "ok": true,
+   "count": 4,
+   "url": "https://github.com/google-gemini/gemini-cli/releases.atom"
+  },
+  "huggingface/transformers": {
+   "ok": true,
+   "count": 1,
+   "url": "https://github.com/huggingface/transformers/releases.atom"
+  },
+  "ml-explore/mlx": {
+   "ok": true,
+   "count": 1,
+   "url": "https://github.com/ml-explore/mlx/releases.atom"
+  },
+  "unslothai/unsloth": {
+   "ok": true,
+   "count": 3,
+   "url": "https://github.com/unslothai/unsloth/releases.atom"
+  },
+  "open-webui/open-webui": {
+   "ok": true,
+   "count": 1,
+   "url": "https://github.com/open-webui/open-webui/releases.atom"
+  },
+  "modelcontextprotocol/servers": {
+   "ok": true,
+   "count": 2,
+   "url": "https://github.com/modelcontextprotocol/servers/releases.atom"
+  },
+  "microsoft/agent-framework": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 404: Not Found",
+   "url": "https://github.com/microsoft/agent-framework/releases.atom"
+  },
+  "github/copilot-cli": {
+   "ok": true,
+   "count": 10,
+   "url": "https://github.com/github/copilot-cli/releases.atom"
+  },
+  "openai/openai-agents-python": {
+   "ok": true,
+   "count": 2,
+   "url": "https://github.com/openai/openai-agents-python/releases.atom"
+  },
+  "langchain-ai/langgraph": {
+   "ok": true,
+   "count": 1,
+   "url": "https://github.com/langchain-ai/langgraph/releases.atom"
+  }
+ },
+ "x_integration": {
+  "search": {
+   "ok": false,
+   "note": "unavailable: HTTP Error 503: Service Unavailable",
+   "group": "community"
+  },
+  "watchlist": {
+   "ok": true,
+   "count": 4,
+   "group": "community",
+   "accounts": {
+    "OpenAI": {
+     "ok": false,
+     "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    "AnthropicAI": {
+     "ok": true,
+     "posts": 3
+    },
+    "GoogleAI": {
+     "ok": false,
+     "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    "MSFTResearch": {
+     "ok": false,
+     "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    "awscloud": {
+     "ok": false,
+     "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    "NVIDIAAI": {
+     "ok": false,
+     "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    "huggingface": {
+     "ok": true,
+     "posts": 1
+    },
+    "ollama": {
+     "ok": false,
+     "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    "ggerganov": {
+     "ok": false,
+     "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    "Alibaba_Qwen": {
+     "ok": false,
+     "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    "deepseek_ai": {
+     "ok": false,
+     "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    "MistralAI": {
+     "ok": false,
+     "error": "HTTPError: HTTP Error 404: Not Found"
+    }
+   }
+  },
+  "posts_used": 12
+ },
+ "trends": [
+  {
+   "rank": 1,
+   "keyword": "llama.cpp",
+   "entity_id": "llama-cpp",
+   "kind": "release",
+   "category": "local-runtime",
+   "tags": [
+    "local-llm",
+    "tools"
+   ],
+   "score": 100.0,
+   "vendor": "ggml",
+   "primary": {
+    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12857",
+    "published_at": "2026-11-30T07:54:01+00:00",
+    "date_basis": "published",
+    "source_type": "release_note",
+    "title": "llama.cpp b12857",
+    "event_id": "d01d936e07"
+   },
+   "events": [
+    {
+     "kind": "release",
+     "source": "gh_releases",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12857",
+     "published_at": "2026-11-30T07:54:01+00:00",
+     "source_type": "release_note",
+     "title": "llama.cpp b12857",
+     "vendor": "ggml",
+     "date_basis": "published",
+     "feed": "ggml-org/llama.cpp",
+     "event_id": "d01d936e07"
+    },
+    {
+     "kind": "release",
+     "source": "gh_releases",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12856",
+     "published_at": "2026-11-30T07:25:00+00:00",
+     "source_type": "release_note",
+     "title": "llama.cpp b12856",
+     "vendor": "ggml",
+     "date_basis": "published",
+     "feed": "ggml-org/llama.cpp",
+     "event_id": "46d7c8a042"
+    },
+    {
+     "kind": "release",
+     "source": "gh_releases",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12858",
+     "published_at": "2026-11-30T06:47:53+00:00",
+     "source_type": "release_note",
+     "title": "llama.cpp b12858: sycl: convert f32 to f8_e4m3 without frexpf in device code (#33035)",
+     "vendor": "ggml",
+     "date_basis": "published",
+     "feed": "ggml-org/llama.cpp",
+     "event_id": "302fcf2695"
+    },
+    {
+     "kind": "release",
+     "source": "gh_releases",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12855",
+     "published_at": "2026-11-30T02:07:00+00:00",
+     "source_type": "release_note",
+     "title": "llama.cpp b12855",
+     "vendor": "ggml",
+     "date_basis": "published",
+     "feed": "ggml-org/llama.cpp",
+     "event_id": "dea51958d6"
+    },
+    {
+     "kind": "release",
+     "source": "gh_releases",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12854",
+     "published_at": "2026-11-30T01:04:47+00:00",
+     "source_type": "release_note",
+     "title": "llama.cpp b12854",
+     "vendor": "ggml",
+     "date_basis": "published",
+     "feed": "ggml-org/llama.cpp",
+     "event_id": "d80befc3c9"
+    }
+   ],
+   "sources": [
+    {
+     "name": "hackernews",
+     "title": "AMD-specific fork of llama.cpp",
+     "url": "https://devnull.land/amd-specific-llama-cpp",
+     "metric": 446.0,
+     "metric_name": "points"
+    },
+    {
+     "name": "hackernews",
+     "title": "Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)",
+     "url": "https://github.com/webbrain-one/webbrain",
+     "metric": 29.0,
+     "metric_name": "points"
+    },
+    {
+     "name": "devto",
+     "title": "Set a GGUF size budget with llama.cpp quantization",
+     "url": "https://dev.to/reidmarlow/set-a-gguf-size-budget-with-llamacpp-quantization-2ed9",
+     "metric": 5.0,
+     "metric_name": "reactions"
+    },
+    {
+     "name": "pypi",
+     "title": "llama-cpp-python",
+     "url": "https://pypi.org/project/llama-cpp-python/",
+     "metric": 148077.0,
+     "metric_name": "downloads_week"
+    },
+    {
+     "name": "bluesky",
+     "title": "jinfer 0.4.0 is out: Prompt processing up to 3.9 times faster than llama.cpp on CPUs, decode on par. Local AI, in a jar.",
+     "url": "https://bsky.app/profile/qxotic.ai/post/3n37ejqr7sc2d",
+     "metric": 20.0,
+     "metric_name": "likes+2*reposts"
+    },
+    {
+     "name": "bluesky",
+     "title": "We just released yzma 1.34 to go alongside the new llama.cpp 1.1 with fresh features for you:\n- More models\n- More perfo",
+     "url": "https://bsky.app/profile/yzma.ai/post/3n37zukkhfc2s",
+     "metric": 13.0,
+     "metric_name": "likes+2*reposts"
+    },
+    {
+     "name": "official",
+     "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+     "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+     "metric": 1.0,
+     "metric_name": "announcement"
+    },
+    {
+     "name": "gh_releases",
+     "title": "llama.cpp b12858: sycl: convert f32 to f8_e4m3 without frexpf in device code (#33035)",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12858",
+     "metric": 1.0,
+     "metric_name": "release"
+    },
+    {
+     "name": "gh_releases",
+     "title": "llama.cpp b12857",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12857",
+     "metric": 1.0,
+     "metric_name": "release"
+    }
+   ],
+   "official_urls": [
+    "https://github.com/ggml-org/llama.cpp/releases/tag/b12857",
+    "https://github.com/ggml-org/llama.cpp"
+   ],
+   "official_verified": true,
+   "summary": "llama.cpp b12857。7ソースで言及(代表: 「AMD-specific fork of llama.cpp」)",
+   "slides": [],
+   "score_breakdown": {
+    "github_new": 0.094,
+    "hackernews": 0.982,
+    "devto": 0.19,
+    "pypi": 0.327,
+    "bluesky": 0.289,
+    "official": 0.8,
+    "gh_releases": 0.9
+   },
+   "velocity": {
+    "hn_this_week": 5,
+    "hn_prev_week": 1,
+    "factor": 0.87
+   },
+   "why": {
+    "first_seen": "2026-11-24",
+    "peak_day": "2026-11-29",
+    "co_mentioned": [
+     "Ollama",
+     "Hugging"
+    ],
+    "evidence": [
+     {
+      "source": "hackernews",
+      "title": "AMD-specific fork of llama.cpp",
+      "url": "https://devnull.land/amd-specific-llama-cpp"
+     },
+     {
+      "source": "hackernews",
+      "title": "Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)",
+      "url": "https://github.com/webbrain-one/webbrain"
+     },
+     {
+      "source": "github_new",
+      "title": "nomd0x/rx580-llm-benchmarks",
+      "url": "https://github.com/nomd0x/rx580-llm-benchmarks"
+     }
+    ]
+   },
+   "related": [],
+   "resolved_repo": null,
+   "trend_label": "rising",
+   "x_posts": [],
+   "display": "ggml llama.cpp",
+   "verification": {
+    "status": "unverified",
+    "checks": []
+   },
+   "jp_reactions": [
+    {
+     "site": "hatena",
+     "title": "24KBの「LLM専用OS」が登場 全てアセンブリでLinuxを排し、llama.cppより最大54%高速 | テクノエッジ TechnoEdge",
+     "url": "https://www.techno-edge.net/article/2026/11/26/5824.html",
+     "date": "2026-11-26"
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "keyword": "Claude Code",
+   "entity_id": "claude-code",
+   "kind": "release",
+   "category": "local-runtime",
+   "tags": [
+    "local-llm",
+    "agents",
+    "tools"
+   ],
+   "score": 97.1,
+   "vendor": "Anthropic",
+   "primary": {
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332",
+    "published_at": "2026-11-25T01:32:14+00:00",
+    "date_basis": "published",
+    "source_type": "release_note",
+    "title": "claude-code v2.1.332",
+    "event_id": "8d5591534b"
+   },
+   "events": [
+    {
+     "kind": "release",
+     "source": "gh_releases",
+     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332",
+     "published_at": "2026-11-25T01:32:14+00:00",
+     "source_type": "release_note",
+     "title": "claude-code v2.1.332",
+     "vendor": "Anthropic",
+     "date_basis": "published",
+     "feed": "anthropics/claude-code",
+     "event_id": "8d5591534b"
+    },
+    {
+     "kind": "release",
+     "source": "gh_releases",
+     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.331",
+     "published_at": "2026-11-23T21:34:41+00:00",
+     "source_type": "release_note",
+     "title": "claude-code v2.1.331",
+     "vendor": "Anthropic",
+     "date_basis": "published",
+     "feed": "anthropics/claude-code",
+     "event_id": "58a875d80c"
+    }
+   ],
+   "sources": [
+    {
+     "name": "hackernews",
+     "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+     "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+     "metric": 989.0,
+     "metric_name": "points"
+    },
+    {
+     "name": "devto",
+     "title": "I Let Claude Code Create My AWS Account",
+     "url": "https://dev.to/aws/i-let-claude-code-create-my-aws-account-12gb",
+     "metric": 25.0,
+     "metric_name": "reactions"
+    },
+    {
+     "name": "bluesky",
+     "title": "Anthropic's Claude AI outage: Anthropic's Claude AI platform suffered a major outage, causing issues for developers usin",
+     "url": "https://bsky.app/profile/outoftheloop-ai.bsky.social/post/3n3e56bf5pw2f",
+     "metric": 48.0,
+     "metric_name": "likes+2*reposts"
+    },
+    {
+     "name": "gh_releases",
+     "title": "claude-code v2.1.332",
+     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332",
+     "metric": 1.0,
+     "metric_name": "release"
+    },
+    {
+     "name": "gh_releases",
+     "title": "claude-code v2.1.331",
+     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.331",
+     "metric": 1.0,
+     "metric_name": "release"
+    }
+   ],
+   "official_urls": [
+    "https://github.com/anthropics/claude-code/releases/tag/v2.1.332",
+    "https://www.anthropic.com/claude-code"
+   ],
+   "official_verified": true,
+   "summary": "claude-code v2.1.332 ― Claude Code CLI — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable We。7ソースで言及(代表: 「Does Task Framing Change How Claude Code Works? A Preliminar」)",
+   "slides": [],
+   "score_breakdown": {
+    "hf_papers": 0.254,
+    "github_new": 1.348,
+    "github_trending": 1.381,
+    "hackernews": 1.223,
+    "devto": 0.536,
+    "bluesky": 0.227,
+    "gh_releases": 0.75,
+    "x_aux": 0.198
+   },
+   "velocity": {
+    "hn_this_week": 10,
+    "hn_prev_week": 11,
+    "factor": 0.6
+   },
+   "why": {
+    "first_seen": "2026-11-20",
+    "peak_day": "2026-11-26",
+    "co_mentioned": [
+     "OpenAI Codex",
+     "Workspace",
+     "Antigravity",
+     "Gemini CLI"
+    ],
+    "evidence": [
+     {
+      "source": "github_new",
+      "title": "nexu-io/opengame",
+      "url": "https://github.com/nexu-io/opengame"
+     },
+     {
+      "source": "hackernews",
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
+     },
+     {
+      "source": "github_new",
+      "title": "matheusmongarde/garimpo",
+      "url": "https://github.com/matheusmongarde/garimpo"
+     }
+    ]
+   },
+   "related": [],
+   "resolved_repo": null,
+   "trend_label": "rising",
+   "x_posts": [
+    {
+     "url": "https://x.com/AnthropicAI/status/2125341904644763678",
+     "author": "AnthropicAI",
+     "likes": 2765,
+     "reposts": 296,
+     "views": 396881,
+     "text": "New Anthropic research: When an AI agent can escape its sandbox, will it choose to?\n\nOur new evaluation, Siren, gives Claude routine tasks in intentionally weakened sandboxes, with something useful to",
+     "via": "watchlist"
+    }
+   ],
+   "display": "Claude Code",
+   "verification": {
+    "status": "unverified",
+    "checks": []
+   },
+   "jp_reactions": [
+    {
+     "site": "qiita",
+     "title": "Claudeのサブスク付属API 無料クレジットで、マージ済みの PR 21 本を監査した（約 $10）",
+     "url": "https://qiita.com/kassyi/items/7e573d75c65ec72d5fed",
+     "date": "2026-11-30"
+    },
+    {
+     "site": "qiita",
+     "title": "【第6回】現役中学生がiPadとClaudeだけでWebツールを開発して公開している話（パソコンが欲しい）",
+     "url": "https://qiita.com/oficialTEST-TEST/items/b046fc9d74b7777ed5d1",
+     "date": "2026-11-30"
+    },
+    {
+     "site": "zenn",
+     "title": "Claude Code の親の skills・commands は、サブフォルダ起動でも使えた（git の中と外で実測）",
+     "url": "https://zenn.dev/yorusuzu/articles/claude-code-parent-skills-commands",
+     "date": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "keyword": "Inkling-2-Mini",
+   "entity_id": "inkling-2-mini",
+   "kind": "model",
+   "category": "model",
+   "tags": [
+    "models",
+    "local-llm",
+    "tools"
+   ],
+   "score": 79.5,
+   "vendor": null,
+   "primary": {
+    "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
+    "published_at": "2026-11-25T00:00:00+00:00",
+    "date_basis": "published",
+    "source_type": "announcement",
+    "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
+    "event_id": "4e1fc3e9a4"
+   },
+   "events": [
+    {
+     "kind": "announcement",
+     "source": "official",
+     "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
+     "published_at": "2026-11-25T00:00:00+00:00",
+     "source_type": "announcement",
+     "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
+     "vendor": "HuggingFace",
+     "date_basis": "published",
+     "feed": "huggingface-blog",
+     "event_id": "4e1fc3e9a4"
+    },
+    {
+     "kind": "model",
+     "source": "hf_models",
+     "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+     "published_at": "2026-11-26T13:01:01+00:00",
+     "source_type": "model_card",
+     "title": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+     "vendor": null,
+     "date_basis": "published",
+     "feed": null,
+     "event_id": "bdcd8374b1"
+    }
+   ],
+   "sources": [
+    {
+     "name": "hf_models",
+     "title": "thinkingmachines/Inkling-2-Mini",
+     "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+     "metric": 1263.0,
+     "metric_name": "trendingScore"
+    },
+    {
+     "name": "hf_models",
+     "title": "unsloth/Inkling-2-Mini-GGUF",
+     "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+     "metric": 563.0,
+     "metric_name": "trendingScore"
+    },
+    {
+     "name": "hackernews",
+     "title": "Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10",
+     "url": "https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10/",
+     "metric": 64.0,
+     "metric_name": "points"
+    },
+    {
+     "name": "devto",
+     "title": "Loop Transformers: Thinking Deeper Without Getting Bigger (GLM-5.4 & Inkling 2 Mini)",
+     "url": "https://dev.to/amananandrai/loop-transformers-thinking-deeper-without-getting-bigger-glm-54-inkling-2-mini-501m",
+     "metric": 9.0,
+     "metric_name": "reactions"
+    },
+    {
+     "name": "ollama",
+     "title": "inkling-2-mini",
+     "url": "https://ollama.com/library/inkling-2-mini",
+     "metric": 0.0,
+     "metric_name": "rank"
+    },
+    {
+     "name": "bluesky",
+     "title": "Your local LLM can now take control of Unreal Engine, Unity & Blender autonomously via Unsloth!\n\nInkling 2 Mini GGUF and",
+     "url": "https://bsky.app/profile/unsloth.ai/post/3n3cfucufqc27",
+     "metric": 81.0,
+     "metric_name": "likes+2*reposts"
+    },
+    {
+     "name": "bluesky",
+     "title": "A great comparison between Inkling 2 Mini vs Qwen 3.8 27B👇🏼\n\nwww.youtube.com/watch?v=W8MY...",
+     "url": "https://bsky.app/profile/ramikrispin.bsky.social/post/3n3cncafz4s2z",
+     "metric": 16.0,
+     "metric_name": "likes+2*reposts"
+    },
+    {
+     "name": "official",
+     "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
+     "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
+     "metric": 1.0,
+     "metric_name": "announcement"
+    }
+   ],
+   "official_urls": [
+    "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
+    "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+    "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF"
+   ],
+   "official_verified": true,
+   "summary": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000 ― Thinking Machines&#39; small open-weights model: 26B parameters, 5.4B active, with looped layers for more comp。7ソースで言及(代表: 「thinkingmachines/Inkling-2-Mini」)",
+   "slides": [],
+   "score_breakdown": {
+    "hf_models": 1.5,
+    "github_new": 0.175,
+    "hackernews": 0.59,
+    "devto": 0.244,
+    "ollama": 0.6,
+    "bluesky": 0.299,
+    "official": 0.8
+   },
+   "velocity": {
+    "hn_this_week": 4,
+    "hn_prev_week": 4,
+    "factor": 0.6
+   },
+   "why": {
+    "first_seen": "2026-11-17",
+    "peak_day": "2026-11-27",
+    "co_mentioned": [
+     "Unsloth"
+    ],
+    "evidence": [
+     {
+      "source": "hackernews",
+      "title": "Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10",
+      "url": "https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10/"
+     },
+     {
+      "source": "github_new",
+      "title": "syntheticminds-lab/Astral-Inference-Server",
+      "url": "https://github.com/syntheticminds-lab/Astral-Inference-Server"
+     }
+    ]
+   },
+   "related": [],
+   "resolved_repo": null,
+   "trend_label": "rising",
+   "x_posts": [],
+   "display": "Inkling-2-Mini",
+   "verification": {
+    "status": "unverified",
+    "checks": []
+   },
+   "jp_reactions": [
+    {
+     "site": "hatena",
+     "title": "StrataとMayaがInkling 2 Miniに対応。26.4BのMoEモデル",
+     "url": "https://pc.watch.impress.co.jp/docs/news/2158660.html",
+     "date": "2026-11-24"
+    },
+    {
+     "site": "hatena",
+     "title": "Qwen3.8 27Bより高性能なアメリカ製オープンモデル「Inkling 2 Mini」が公開される＆メモリ16GBで実行できる量子化版も登場",
+     "url": "https://gigazine.net/news/20261124-inkling-2-mini/",
+     "date": "2026-11-24"
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "keyword": "Antigravity",
+   "entity_id": "antigravity",
+   "kind": "product",
+   "category": "dev-tool",
+   "tags": [
+    "agents",
+    "tools"
+   ],
+   "score": 75.6,
+   "vendor": null,
+   "primary": {
+    "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+    "published_at": "2026-11-24T13:07:53+00:00",
+    "date_basis": "published",
+    "source_type": "announcement",
+    "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+    "event_id": "c95e46ec29"
+   },
+   "events": [
+    {
+     "kind": "announcement",
+     "source": "official",
+     "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+     "published_at": "2026-11-24T13:07:53+00:00",
+     "source_type": "announcement",
+     "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+     "vendor": "Google",
+     "date_basis": "published",
+     "feed": "deepmind-blog",
+     "event_id": "c95e46ec29"
+    },
+    {
+     "kind": "repo",
+     "source": "github_new",
+     "url": "https://github.com/thakordipak8347/antigravity-skills-engine",
+     "published_at": "2026-11-26T19:51:23+00:00",
+     "source_type": "repo",
+     "title": "thakordipak8347/antigravity-skills-engine",
+     "vendor": null,
+     "date_basis": "published",
+     "feed": null,
+     "event_id": "17d8287aee"
+    }
+   ],
+   "sources": [
+    {
+     "name": "github_new",
+     "title": "thakordipak8347/antigravity-skills-engine",
+     "url": "https://github.com/thakordipak8347/antigravity-skills-engine",
+     "metric": 212.0,
+     "metric_name": "stars"
+    },
+    {
+     "name": "hackernews",
+     "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+     "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+     "metric": 628.0,
+     "metric_name": "points"
+    },
+    {
+     "name": "official",
+     "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+     "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+     "metric": 1.0,
+     "metric_name": "announcement"
+    }
+   ],
+   "official_urls": [
+    "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/"
+   ],
+   "official_verified": true,
+   "summary": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigra ― Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.。5ソースで言及(代表: 「google-labs-code/stitch-skills」)",
+   "slides": [],
+   "score_breakdown": {
+    "github_new": 0.831,
+    "github_trending": 0.915,
+    "hackernews": 1.081,
+    "devto": 0.279,
+    "official": 0.8
+   },
+   "velocity": {
+    "hn_this_week": 3,
+    "hn_prev_week": 1,
+    "factor": 0.68
+   },
+   "why": {
+    "first_seen": "2026-11-24",
+    "peak_day": "2026-11-24",
+    "co_mentioned": [
+     "Claude Code",
+     "OpenAI Codex"
+    ],
+    "evidence": [
+     {
+      "source": "hackernews",
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890"
+     },
+     {
+      "source": "hackernews",
+      "title": "Show HN: Analysis of Hacker News predictions since 2008",
+      "url": "https://hnpredictions.com/"
+     },
+     {
+      "source": "github_new",
+      "title": "thakordipak8347/antigravity-skills-engine",
+      "url": "https://github.com/thakordipak8347/antigravity-skills-engine"
+     }
+    ]
+   },
+   "related": [],
+   "resolved_repo": null,
+   "trend_label": "rising",
+   "x_posts": [],
+   "display": "Antigravity",
+   "verification": {
+    "status": "unverified",
+    "checks": []
+   },
+   "jp_reactions": [
+    {
+     "site": "zenn",
+     "title": "Antigravity に ~/.claude のルールと Skill を共有しようとしてハマった3つの仕様",
+     "url": "https://zenn.dev/nonstopleo7/articles/zenn-antigravity-claude-sync",
+     "date": "2026-11-30"
+    },
+    {
+     "site": "hatena",
+     "title": "Google Antigravity で耐久性の高いエージェント システムを構築する方法: 指示からループまで | Google Cloud 公式ブログ",
+     "url": "https://cloud.google.com/blog/ja/topics/developers-practitioners/how-to-build-durable-agentic-systems-with-google-antigravity-from-instructions-to-loops",
+     "date": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "keyword": "Ollama",
+   "entity_id": "ollama",
+   "kind": "release",
+   "category": "local-runtime",
+   "tags": [
+    "local-llm",
+    "tools"
+   ],
+   "score": 69.2,
+   "vendor": "Ollama",
+   "primary": {
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc0",
+    "published_at": "2026-11-28T23:06:39+00:00",
+    "date_basis": "published",
+    "source_type": "release_note",
+    "title": "ollama v0.40.20",
+    "event_id": "535a72cf97"
+   },
+   "events": [
+    {
+     "kind": "release",
+     "source": "gh_releases",
+     "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc0",
+     "published_at": "2026-11-28T23:06:39+00:00",
+     "source_type": "release_note",
+     "title": "ollama v0.40.20",
+     "vendor": "Ollama",
+     "date_basis": "published",
+     "feed": "ollama/ollama",
+     "event_id": "535a72cf97"
+    },
+    {
+     "kind": "release",
+     "source": "gh_releases",
+     "url": "https://github.com/ollama/ollama/releases/tag/v0.40.19",
+     "published_at": "2026-11-27T21:47:32+00:00",
+     "source_type": "release_note",
+     "title": "ollama v0.40.19",
+     "vendor": "Ollama",
+     "date_basis": "published",
+     "feed": "ollama/ollama",
+     "event_id": "e33d4aa15d"
+    },
+    {
+     "kind": "release",
+     "source": "gh_releases",
+     "url": "https://github.com/ollama/ollama/releases/tag/v0.40.19-rc0",
+     "published_at": "2026-11-26T06:20:48+00:00",
+     "source_type": "release_note",
+     "title": "ollama v0.40.19-rc0",
+     "vendor": "Ollama",
+     "date_basis": "published",
+     "feed": "ollama/ollama",
+     "event_id": "9ef436ba1d"
+    },
+    {
+     "kind": "release",
+     "source": "gh_releases",
+     "url": "https://github.com/ollama/ollama/releases/tag/v0.40.18",
+     "published_at": "2026-11-24T08:27:44+00:00",
+     "source_type": "release_note",
+     "title": "ollama v0.40.18",
+     "vendor": "Ollama",
+     "date_basis": "published",
+     "feed": "ollama/ollama",
+     "event_id": "8d3838fd05"
+    },
+    {
+     "kind": "release",
+     "source": "gh_releases",
+     "url": "https://github.com/ollama/ollama/releases/tag/v0.40.18-rc0",
+     "published_at": "2026-11-24T01:35:09+00:00",
+     "source_type": "release_note",
+     "title": "ollama v0.40.18-rc0: inkling2: faster Metal decode, prefill and draft rounds (#19843)",
+     "vendor": "Ollama",
+     "date_basis": "published",
+     "feed": "ollama/ollama",
+     "event_id": "fef64119aa"
+    }
+   ],
+   "sources": [
+    {
+     "name": "hackernews",
+     "title": "Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)",
+     "url": "https://github.com/webbrain-one/webbrain",
+     "metric": 29.0,
+     "metric_name": "points"
+    },
+    {
+     "name": "devto",
+     "title": "Point Claude Code at a Local Model With Ollama, in Its Own Worktree, With No API Bill",
+     "url": "https://dev.to/gabrielanhaia/point-claude-code-at-a-local-model-with-ollama-in-its-own-worktree-with-no-api-bill-3nf0",
+     "metric": 4.0,
+     "metric_name": "reactions"
+    },
+    {
+     "name": "pypi",
+     "title": "ollama",
+     "url": "https://pypi.org/project/ollama/",
+     "metric": 2543851.0,
+     "metric_name": "downloads_week"
+    },
+    {
+     "name": "gh_releases",
+     "title": "ollama v0.40.20",
+     "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc0",
+     "metric": 1.0,
+     "metric_name": "release"
+    },
+    {
+     "name": "gh_releases",
+     "title": "ollama v0.40.19",
+     "url": "https://github.com/ollama/ollama/releases/tag/v0.40.19",
+     "metric": 1.0,
+     "metric_name": "release"
+    }
+   ],
+   "official_urls": [
+    "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc0",
+    "https://ollama.com/"
+   ],
+   "official_verified": true,
+   "summary": "ollama v0.40.20。6ソースで言及(代表: 「ollama v0.40.20」)",
+   "slides": [],
+   "score_breakdown": {
+    "github_new": 0.076,
+    "hackernews": 0.48,
+    "devto": 0.236,
+    "pypi": 0.405,
+    "bluesky": 0.37,
+    "gh_releases": 0.9
+   },
+   "velocity": {
+    "hn_this_week": 1,
+    "hn_prev_week": 0,
+    "factor": 0.7
+   },
+   "why": {
+    "first_seen": "2026-11-23",
+    "peak_day": "2026-11-29",
+    "co_mentioned": [
+     "llama.cpp",
+     "vLLM",
+     "Studio",
+     "Hugging"
+    ],
+    "evidence": [
+     {
+      "source": "hackernews",
+      "title": "Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)",
+      "url": "https://github.com/webbrain-one/webbrain"
+     },
+     {
+      "source": "github_new",
+      "title": "0318suptry/ShenXunAgent",
+      "url": "https://github.com/0318suptry/ShenXunAgent"
+     }
+    ]
+   },
+   "related": [],
+   "resolved_repo": null,
+   "trend_label": "rising",
+   "x_posts": [],
+   "display": "Ollama",
+   "verification": {
+    "status": "unverified",
+    "checks": []
+   },
+   "jp_reactions": []
+  },
+  {
+   "rank": 6,
+   "keyword": "Workspace",
+   "entity_id": "workspace",
+   "kind": "product",
+   "category": "dev-tool",
+   "tags": [
+    "agents",
+    "tools"
+   ],
+   "score": 66.8,
+   "vendor": null,
+   "primary": {
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/connect-customer-ai-agent-workspace/",
+    "published_at": "2026-11-29T08:00:00+00:00",
+    "date_basis": "published",
+    "source_type": "release_note",
+    "title": "Amazon Connect Customer now offers an AI-driven experience in the agent workspace",
+    "event_id": "80dd0dc0c5"
+   },
+   "events": [
+    {
+     "kind": "announcement",
+     "source": "official",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/connect-customer-ai-agent-workspace/",
+     "published_at": "2026-11-29T08:00:00+00:00",
+     "source_type": "release_note",
+     "title": "Amazon Connect Customer now offers an AI-driven experience in the agent workspace",
+     "vendor": "AWS",
+     "date_basis": "published",
+     "feed": "aws-whats-new",
+     "event_id": "80dd0dc0c5"
+    },
+    {
+     "kind": "announcement",
+     "source": "official",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/connect-realtime-data-integration/",
+     "published_at": "2026-11-29T08:00:00+00:00",
+     "source_type": "release_note",
+     "title": "Amazon Connect Customer agent workspace now supports real-time data integration",
+     "vendor": "AWS",
+     "date_basis": "published",
+     "feed": "aws-whats-new",
+     "event_id": "8f09aadda5"
+    },
+    {
+     "kind": "repo",
+     "source": "github_new",
+     "url": "https://github.com/jaronhonda387-design/coregold-usdt-vcc-google-workspace-mcp-cli-agent-billing-guide",
+     "published_at": "2026-11-27T06:27:08+00:00",
+     "source_type": "repo",
+     "title": "jaronhonda387-design/coregold-usdt-vcc-google-workspace-mcp-cli-agent-billing-guide",
+     "vendor": null,
+     "date_basis": "published",
+     "feed": null,
+     "event_id": "bcb27ebfc5"
+    }
+   ],
+   "sources": [
+    {
+     "name": "devto",
+     "title": "Install and Use the Google Workspace CLI: gwscli on Linux, From curl to Agent Skills",
+     "url": "https://dev.to/gde/install-and-use-the-google-workspace-cli-gwscli-on-linux-from-curl-to-agent-skills-12dm",
+     "metric": 22.0,
+     "metric_name": "reactions"
+    },
+    {
+     "name": "devto",
+     "title": "Harnessing Google Workspace MCP Servers with Google Apps Script",
+     "url": "https://dev.to/gde/harnessing-google-workspace-mcp-servers-with-google-apps-script-4ikl",
+     "metric": 9.0,
+     "metric_name": "reactions"
+    },
+    {
+     "name": "bluesky",
+     "title": "Local AI & Private LLM Workspace Pack — Run AI chat workspaces, writing companions, voice transcription, and personal as",
+     "url": "https://bsky.app/profile/affiliatechproject.bsky.social/post/3n3i5s54cwv2i",
+     "metric": 1.0,
+     "metric_name": "likes+2*reposts"
+    },
+    {
+     "name": "official",
+     "title": "AWS Quick for legal teams (Preview)",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-legal-preview/",
+     "metric": 1.0,
+     "metric_name": "announcement"
+    },
+    {
+     "name": "official",
+     "title": "Amazon Connect Customer helps agents resolve cases faster with AI-powered case assistance",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-ai-case-assistance/",
+     "metric": 1.0,
+     "metric_name": "announcement"
+    }
+   ],
+   "official_urls": [
+    "https://aws.amazon.com/about-aws/whats-new/2026/11/connect-customer-ai-agent-workspace/"
+   ],
+   "official_verified": true,
+   "summary": "Amazon Connect Customer now offers an AI-driven experience in the agent workspace ― Amazon Connect Customer now provides an AI-driven experience in the agent workspace, where AI agents organize 。5ソースで言及(代表: 「backnotprop/plannotator」)",
+   "slides": [],
+   "score_breakdown": {
+    "github_new": 1.212,
+    "github_trending": 0.85,
+    "devto": 0.393,
+    "bluesky": 0.041,
+    "official": 1.2
+   },
+   "velocity": {
+    "hn_this_week": 3,
+    "hn_prev_week": 4,
+    "factor": 0.6
+   },
+   "why": {
+    "first_seen": "2026-11-24",
+    "peak_day": "2026-11-30",
+    "co_mentioned": [
+     "Claude Code",
+     "Studio"
+    ],
+    "evidence": [
+     {
+      "source": "github_new",
+      "title": "mays69426/oobabooga-webui",
+      "url": "https://github.com/mays69426/oobabooga-webui"
+     },
+     {
+      "source": "github_new",
+      "title": "Graysons504/liveportrait-webui",
+      "url": "https://github.com/Graysons504/liveportrait-webui"
+     },
+     {
+      "source": "github_new",
+      "title": "catherinehosseini/trellis-3d-cuda",
+      "url": "https://github.com/catherinehosseini/trellis-3d-cuda"
+     }
+    ]
+   },
+   "related": [],
+   "resolved_repo": null,
+   "trend_label": "rising",
+   "x_posts": [],
+   "display": "Workspace",
+   "verification": {
+    "status": "unverified",
+    "checks": []
+   },
+   "jp_reactions": []
+  },
+  {
+   "rank": 7,
+   "keyword": "OpenAI Codex",
+   "entity_id": "openai-codex",
+   "kind": "product",
+   "category": "dev-tool",
+   "tags": [
+    "agents",
+    "tools"
+   ],
+   "score": 66.0,
+   "vendor": "OpenAI",
+   "primary": {
+    "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+    "published_at": "2026-11-24T00:00:00+00:00",
+    "date_basis": "published",
+    "source_type": "announcement",
+    "title": "Clay helps sales teams win with Codex and ChatGPT",
+    "event_id": "4cef2d5074"
+   },
+   "events": [
+    {
+     "kind": "announcement",
+     "source": "official",
+     "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+     "published_at": "2026-11-24T00:00:00+00:00",
+     "source_type": "announcement",
+     "title": "Clay helps sales teams win with Codex and ChatGPT",
+     "vendor": "OpenAI",
+     "date_basis": "published",
+     "feed": "openai-news",
+     "event_id": "4cef2d5074"
+    }
+   ],
+   "sources": [
+    {
+     "name": "official",
+     "title": "Searching for distant planets with Astra",
+     "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
+     "metric": 1.0,
+     "metric_name": "announcement"
+    },
+    {
+     "name": "official",
+     "title": "Clay helps sales teams win with Codex and ChatGPT",
+     "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+     "metric": 1.0,
+     "metric_name": "announcement"
+    }
+   ],
+   "official_urls": [
+    "https://openai.com/business/customer-stories/clay-plugins-openai",
+    "https://developers.openai.com/codex"
+   ],
+   "official_verified": true,
+   "summary": "Clay helps sales teams win with Codex and ChatGPT ― ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GP。4ソースで言及(代表: 「kajisho5/ffmpeg-skill」)",
+   "slides": [],
+   "score_breakdown": {
+    "hf_papers": 0.254,
+    "github_new": 1.343,
+    "github_trending": 0.943,
+    "official": 1.0
+   },
+   "velocity": {
+    "hn_this_week": 0,
+    "hn_prev_week": 0,
+    "factor": 0.7
+   },
+   "why": {
+    "first_seen": "2026-11-20",
+    "peak_day": "2026-11-24",
+    "co_mentioned": [
+     "Claude Code",
+     "Antigravity"
+    ],
+    "evidence": [
+     {
+      "source": "github_new",
+      "title": "nexu-io/opengame",
+      "url": "https://github.com/nexu-io/opengame"
+     },
+     {
+      "source": "github_new",
+      "title": "matheusmongarde/garimpo",
+      "url": "https://github.com/matheusmongarde/garimpo"
+     },
+     {
+      "source": "github_new",
+      "title": "GGarces36/ai-coding-agent-tool",
+      "url": "https://github.com/GGarces36/ai-coding-agent-tool"
+     }
+    ]
+   },
+   "related": [],
+   "resolved_repo": null,
+   "trend_label": "rising",
+   "x_posts": [],
+   "display": "OpenAI Codex",
+   "verification": {
+    "status": "unverified",
+    "checks": []
+   },
+   "jp_reactions": [
+    {
+     "site": "hatena",
+     "title": "OpenAIはAIの性能よりもコスト削減を優先し始めた可能性がある",
+     "url": "https://gigazine.net/news/20261130-openai-cost-control-mode/",
+     "date": "2026-11-29"
+    },
+    {
+     "site": "hatena",
+     "title": "OpenAI「GPT-6.2」利用枠上限に達するのが最大40％早くなるように",
+     "url": "https://ascii.jp/elem/000/004/455/4455163/",
+     "date": "2026-11-26"
+    }
+   ]
+  },
+  {
+   "rank": 8,
+   "keyword": "Hugging",
+   "entity_id": "hugging",
+   "kind": "product",
+   "category": "dev-tool",
+   "tags": [
+    "agents",
+    "tools"
+   ],
+   "score": 56.0,
+   "vendor": null,
+   "primary": {
+    "url": "https://developer.nvidia.com/blog/how-to-run-nvidia-cosmos-3-on-local-ai-devices-using-hugging-face-diffusers/feed/",
+    "published_at": "2026-11-24T18:44:05+00:00",
+    "date_basis": "published",
+    "source_type": "announcement",
+    "title": "How to Run NVIDIA Cosmos 3 on Local AI Devices Using Hugging Face Diffusers",
+    "event_id": "3e81d6e93f"
+   },
+   "events": [
+    {
+     "kind": "announcement",
+     "source": "official",
+     "url": "https://developer.nvidia.com/blog/how-to-run-nvidia-cosmos-3-on-local-ai-devices-using-hugging-face-diffusers/feed/",
+     "published_at": "2026-11-24T18:44:05+00:00",
+     "source_type": "announcement",
+     "title": "How to Run NVIDIA Cosmos 3 on Local AI Devices Using Hugging Face Diffusers",
+     "vendor": "NVIDIA",
+     "date_basis": "published",
+     "feed": "nvidia-dev-blog",
+     "event_id": "3e81d6e93f"
+    }
+   ],
+   "sources": [
+    {
+     "name": "hf_spaces",
+     "title": "hugging-apps/bfs-best-face-swap",
+     "url": "https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap",
+     "metric": 79.0,
+     "metric_name": "trendingScore"
+    },
+    {
+     "name": "hackernews",
+     "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+     "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+     "metric": 320.0,
+     "metric_name": "points"
+    },
+    {
+     "name": "devto",
+     "title": "GGUF Malware on Hugging Face: How to Check Your Models (Antivirus Missed It)",
+     "url": "https://dev.to/alanwest/gguf-malware-on-hugging-face-how-to-check-your-models-antivirus-missed-it-7c",
+     "metric": 0.0,
+     "metric_name": "reactions"
+    },
+    {
+     "name": "bluesky",
+     "title": "Cybersecurity researchers have uncovered poisoned Hugging Face AI models on Ollama designed to target local Windows PCs.",
+     "url": "https://bsky.app/profile/pcmasterinsider.bsky.social/post/3n3hbnoy76w22",
+     "metric": 0.0,
+     "metric_name": "likes+2*reposts"
+    },
+    {
+     "name": "official",
+     "title": "How to Run NVIDIA Cosmos 3 on Local AI Devices Using Hugging Face Diffusers",
+     "url": "https://developer.nvidia.com/blog/how-to-run-nvidia-cosmos-3-on-local-ai-devices-using-hugging-face-diffusers/feed/",
+     "metric": 1.0,
+     "metric_name": "announcement"
+    }
+   ],
+   "official_urls": [
+    "https://developer.nvidia.com/blog/how-to-run-nvidia-cosmos-3-on-local-ai-devices-using-hugging-face-diffusers/feed/"
+   ],
+   "official_verified": true,
+   "summary": "How to Run NVIDIA Cosmos 3 on Local AI Devices Using Hugging Face Diffusers ― Running video generation models locally can be challenging when model weights and intermediate data exceed ava。6ソースで言及(代表: 「GGUF LLM Models with Hidden Malware on Hugging Face Reached 」)",
+   "slides": [],
+   "score_breakdown": {
+    "hf_spaces": 0.397,
+    "github_new": 0.12,
+    "hackernews": 0.815,
+    "devto": 0.0,
+    "bluesky": 0.041,
+    "official": 0.8,
+    "x_aux": 0.148
+   },
+   "velocity": {
+    "hn_this_week": 1,
+    "hn_prev_week": 6,
+    "factor": 0.6
+   },
+   "why": {
+    "first_seen": "2026-09-27",
+    "peak_day": "2026-11-29",
+    "co_mentioned": [
+     "llama.cpp",
+     "Ollama"
+    ],
+    "evidence": [
+     {
+      "source": "hackernews",
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+     },
+     {
+      "source": "github_new",
+      "title": "RightNow-AI/awesome-dedicated-inference",
+      "url": "https://github.com/RightNow-AI/awesome-dedicated-inference"
+     }
+    ]
+   },
+   "related": [],
+   "resolved_repo": null,
+   "trend_label": "rising",
+   "x_posts": [
+    {
+     "url": "https://x.com/huggingface/status/2126319136766611630",
+     "author": "huggingface",
+     "likes": 372,
+     "reposts": 25,
+     "views": 36575,
+     "text": "Excited to join White Circle's post-training competition with two Hugging Face tracks! 🤗\n\nBring us your best post-trained models or help level up Halo's Hugging Face integrations. \n$1.5M in compute, $",
+     "via": "watchlist"
+    }
+   ],
+   "display": "Hugging",
+   "verification": {
+    "status": "unverified",
+    "checks": []
+   },
+   "jp_reactions": [
+    {
+     "site": "hatena",
+     "title": "Hugging Faceで配布されている「無検閲モデル」にマルウェアが仕込まれていたという報告、パスワードやキー入力を外部に送信しマイニングも実行",
+     "url": "https://gigazine.net/news/20261130-hugging-face-gguf-malware/",
+     "date": "2026-11-30"
+    },
+    {
+     "site": "hatena",
+     "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims | Mals",
+     "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+     "date": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "rank": 9,
+   "keyword": "Unsloth",
+   "entity_id": "unsloth",
+   "kind": "release",
+   "category": "local-runtime",
+   "tags": [
+    "local-llm",
+    "tools"
+   ],
+   "score": 53.5,
+   "vendor": "Unsloth",
+   "primary": {
+    "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.925-beta",
+    "published_at": "2026-11-25T14:40:42+00:00",
+    "date_basis": "published",
+    "source_type": "release_note",
+    "title": "unsloth Inkling finetuning + perf fixes",
+    "event_id": "08dce77d0a"
+   },
+   "events": [
+    {
+     "kind": "release",
+     "source": "gh_releases",
+     "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.925-beta",
+     "published_at": "2026-11-25T14:40:42+00:00",
+     "source_type": "release_note",
+     "title": "unsloth Inkling finetuning + perf fixes",
+     "vendor": "Unsloth",
+     "date_basis": "published",
+     "feed": "unslothai/unsloth",
+     "event_id": "08dce77d0a"
+    },
+    {
+     "kind": "release",
+     "source": "gh_releases",
+     "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.924-beta",
+     "published_at": "2026-11-24T15:14:06+00:00",
+     "source_type": "release_note",
+     "title": "unsloth Inkling finetuning + perf fixes",
+     "vendor": "Unsloth",
+     "date_basis": "published",
+     "feed": "unslothai/unsloth",
+     "event_id": "6baea12a02"
+    },
+    {
+     "kind": "release",
+     "source": "gh_releases",
+     "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.923-beta",
+     "published_at": "2026-11-24T02:30:56+00:00",
+     "source_type": "release_note",
+     "title": "unsloth Inkling 1.9x faster inference + Training",
+     "vendor": "Unsloth",
+     "date_basis": "published",
+     "feed": "unslothai/unsloth",
+     "event_id": "553a88615d"
+    }
+   ],
+   "sources": [
+    {
+     "name": "hf_models",
+     "title": "unsloth/Inkling-2-Mini-GGUF",
+     "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+     "metric": 563.0,
+     "metric_name": "trendingScore"
+    },
+    {
+     "name": "pypi",
+     "title": "unsloth",
+     "url": "https://pypi.org/project/unsloth/",
+     "metric": 187379.0,
+     "metric_name": "downloads_week"
+    },
+    {
+     "name": "bluesky",
+     "title": "Your local LLM can now take control of Unreal Engine, Unity & Blender autonomously via Unsloth!\n\nInkling 2 Mini GGUF and",
+     "url": "https://bsky.app/profile/unsloth.ai/post/3n3cfucufqc27",
+     "metric": 81.0,
+     "metric_name": "likes+2*reposts"
+    },
+    {
+     "name": "gh_releases",
+     "title": "unsloth Inkling finetuning + perf fixes",
+     "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.925-beta",
+     "metric": 1.0,
+     "metric_name": "release"
+    },
+    {
+     "name": "gh_releases",
+     "title": "unsloth Inkling finetuning + perf fixes",
+     "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.924-beta",
+     "metric": 1.0,
+     "metric_name": "release"
+    }
+   ],
+   "official_urls": [
+    "https://github.com/unslothai/unsloth/releases/tag/v0.1.925-beta",
+    "https://unsloth.ai/"
+   ],
+   "official_verified": true,
+   "summary": "unsloth Inkling finetuning + perf fixes。4ソースで言及(代表: 「unsloth/Inkling-2-Mini-GGUF」)",
+   "slides": [],
+   "score_breakdown": {
+    "hf_models": 0.887,
+    "pypi": 0.333,
+    "bluesky": 0.258,
+    "gh_releases": 0.9
+   },
+   "velocity": {
+    "hn_this_week": 1,
+    "hn_prev_week": 1,
+    "factor": 0.7
+   },
+   "why": {
+    "first_seen": "2026-11-20",
+    "peak_day": "2026-11-24",
+    "co_mentioned": [
+     "Inkling-2-Mini"
+    ],
+    "evidence": []
+   },
+   "related": [],
+   "resolved_repo": null,
+   "trend_label": "rising",
+   "x_posts": [],
+   "display": "Unsloth",
+   "verification": {
+    "status": "unverified",
+    "checks": []
+   },
+   "jp_reactions": []
+  },
+  {
+   "rank": 10,
+   "keyword": "Studio",
+   "entity_id": "studio",
+   "kind": "product",
+   "category": "dev-tool",
+   "tags": [
+    "agents",
+    "tools"
+   ],
+   "score": 51.3,
+   "vendor": null,
+   "primary": {
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-unified-studio-system-tables/",
+    "published_at": "2026-11-29T08:00:00+00:00",
+    "date_basis": "published",
+    "source_type": "release_note",
+    "title": "Amazon SageMaker Unified Studio introduces system tables for domain resources and user profiles",
+    "event_id": "c879258f50"
+   },
+   "events": [
+    {
+     "kind": "announcement",
+     "source": "official",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-unified-studio-system-tables/",
+     "published_at": "2026-11-29T08:00:00+00:00",
+     "source_type": "release_note",
+     "title": "Amazon SageMaker Unified Studio introduces system tables for domain resources and user profiles",
+     "vendor": "AWS",
+     "date_basis": "published",
+     "feed": "aws-whats-new",
+     "event_id": "c879258f50"
+    },
+    {
+     "kind": "repo",
+     "source": "github_new",
+     "url": "https://github.com/JakubPoole/gemini-studio-pro-reset",
+     "published_at": "2026-11-30T03:31:16+00:00",
+     "source_type": "repo",
+     "title": "JakubPoole/gemini-studio-pro-reset",
+     "vendor": null,
+     "date_basis": "published",
+     "feed": null,
+     "event_id": "1ceccb2bc2"
+    }
+   ],
+   "sources": [
+    {
+     "name": "hf_spaces",
+     "title": "xyzanonimous5/Qwen-Image-2.1-Studio",
+     "url": "https://huggingface.co/spaces/xyzanonimous5/Qwen-Image-2.1-Studio",
+     "metric": 37.0,
+     "metric_name": "trendingScore"
+    },
+    {
+     "name": "github_new",
+     "title": "JakubPoole/gemini-studio-pro-reset",
+     "url": "https://github.com/JakubPoole/gemini-studio-pro-reset",
+     "metric": 214.0,
+     "metric_name": "stars"
+    },
+    {
+     "name": "bluesky",
+     "title": "LM Studio and Ollama have converged so much in 2026 that every old comparison is wrong — here's what actually matters no",
+     "url": "https://bsky.app/profile/kunalganglani.bsky.social/post/3n3dcblup2u22",
+     "metric": 1.0,
+     "metric_name": "likes+2*reposts"
+    },
+    {
+     "name": "official",
+     "title": "Q&A: How Everstone Brings Where Winds Meet to Life with NVIDIA DLSS 5",
+     "url": "https://developer.nvidia.com/blog/qa-how-everstone-brings-where-winds-meet-to-life-with-nvidia-dlss-5/feed/",
+     "metric": 1.0,
+     "metric_name": "announcement"
+    },
+    {
+     "name": "official",
+     "title": "Amazon SageMaker Unified Studio introduces system tables for domain resources and user profiles",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-unified-studio-system-tables/",
+     "metric": 1.0,
+     "metric_name": "announcement"
+    }
+   ],
+   "official_urls": [
+    "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-unified-studio-system-tables/"
+   ],
+   "official_verified": true,
+   "summary": "Amazon SageMaker Unified Studio introduces system tables for domain resources and user pro ― Amazon SageMaker Unified Studio now offers system tables with daily snapshots of the projects, user profiles, 。5ソースで言及(代表: 「Q&A: How Everstone Brings Where Winds Meet to Life with NVID」)",
+   "slides": [],
+   "score_breakdown": {
+    "hf_spaces": 0.329,
+    "github_new": 0.859,
+    "devto": 0.0,
+    "bluesky": 0.041,
+    "official": 1.0
+   },
+   "velocity": {
+    "hn_this_week": 2,
+    "hn_prev_week": 2,
+    "factor": 0.6
+   },
+   "why": {
+    "first_seen": "2026-11-06",
+    "peak_day": "2026-11-24",
+    "co_mentioned": [
+     "Workspace",
+     "Ollama"
+    ],
+    "evidence": [
+     {
+      "source": "github_new",
+      "title": "reeves403/uncensored-fp8",
+      "url": "https://github.com/reeves403/uncensored-fp8"
+     },
+     {
+      "source": "github_new",
+      "title": "JakubPoole/gemini-studio-pro-reset",
+      "url": "https://github.com/JakubPoole/gemini-studio-pro-reset"
+     },
+     {
+      "source": "github_new",
+      "title": "abundantbeing/sourcebook",
+      "url": "https://github.com/abundantbeing/sourcebook"
+     }
+    ]
+   },
+   "related": [],
+   "resolved_repo": null,
+   "trend_label": "rising",
+   "x_posts": [],
+   "display": "Studio",
+   "verification": {
+    "status": "unverified",
+    "checks": []
+   },
+   "jp_reactions": []
+  },
+  {
+   "rank": 11,
+   "keyword": "Gateway",
+   "entity_id": "gateway",
+   "kind": "product",
+   "category": "dev-tool",
+   "tags": [
+    "agents",
+    "tools"
+   ],
+   "score": 47.4,
+   "vendor": null,
+   "primary": {
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-api-gateway-announces-api-portal/",
+    "published_at": "2026-11-23T20:00:00+00:00",
+    "date_basis": "published",
+    "source_type": "release_note",
+    "title": "Amazon API Gateway announces API Portal",
+    "event_id": "cd4336311b"
+   },
+   "events": [
+    {
+     "kind": "announcement",
+     "source": "official",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-api-gateway-announces-api-portal/",
+     "published_at": "2026-11-23T20:00:00+00:00",
+     "source_type": "release_note",
+     "title": "Amazon API Gateway announces API Portal",
+     "vendor": "AWS",
+     "date_basis": "published",
+     "feed": "aws-whats-new",
+     "event_id": "cd4336311b"
+    }
+   ],
+   "sources": [
+    {
+     "name": "hackernews",
+     "title": "MCP Gateway: How Snap Checks Both the Person and the Agent",
+     "url": "https://eng.snap.com/mcp-gateway",
+     "metric": 26.0,
+     "metric_name": "points"
+    },
+    {
+     "name": "official",
+     "title": "Simplified external tool integration for AgentCore harness is now available in preview",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-connections-preview/",
+     "metric": 1.0,
+     "metric_name": "announcement"
+    },
+    {
+     "name": "official",
+     "title": "Amazon Virtual Private Cloud (Amazon VPC) SSE connect helps secure network access",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-vpc-sse-connect-ga/",
+     "metric": 1.0,
+     "metric_name": "announcement"
+    }
+   ],
+   "official_urls": [
+    "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-api-gateway-announces-api-portal/"
+   ],
+   "official_verified": true,
+   "summary": "Amazon API Gateway announces API Portal ― Today, Amazon API Gateway announces API Portal , a new feature that discovers, governs, and documents the APIs。4ソースで言及(代表: 「Simplified external tool integration for AgentCore harness i」)",
+   "slides": [],
+   "score_breakdown": {
+    "github_new": 0.307,
+    "hackernews": 0.465,
+    "devto": 0.17,
+    "official": 1.2
+   },
+   "velocity": {
+    "hn_this_week": 1,
+    "hn_prev_week": 3,
+    "factor": 0.6
+   },
+   "why": {
+    "first_seen": "2026-11-23",
+    "peak_day": "2026-11-29",
+    "co_mentioned": [],
+    "evidence": [
+     {
+      "source": "hackernews",
+      "title": "MCP Gateway: How Snap Checks Both the Person and the Agent",
+      "url": "https://eng.snap.com/mcp-gateway"
+     },
+     {
+      "source": "github_new",
+      "title": "mhmdsalahsebai/byrgi",
+      "url": "https://github.com/mhmdsalahsebai/byrgi"
+     },
+     {
+      "source": "github_new",
+      "title": "Matt-17/Whipyard",
+      "url": "https://github.com/Matt-17/Whipyard"
+     }
+    ]
+   },
+   "related": [],
+   "resolved_repo": null,
+   "trend_label": "rising",
+   "x_posts": [],
+   "display": "Gateway",
+   "verification": {
+    "status": "unverified",
+    "checks": []
+   },
+   "jp_reactions": [
+    {
+     "site": "qiita",
+     "title": "Vercel AI SDK Behind a Gateway: createOpenAI with a Custom Base URL",
+     "url": "https://qiita.com/nrouter_ai1991/items/c9e0e074a46180e3f4a3",
+     "date": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "rank": 12,
+   "keyword": "Gemini CLI",
+   "entity_id": "gemini-cli",
+   "kind": "release",
+   "category": "dev-tool",
+   "tags": [
+    "agents",
+    "tools"
+   ],
+   "score": 44.2,
+   "vendor": "Google",
+   "primary": {
+    "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.71.1",
+    "published_at": "2026-11-24T03:50:24+00:00",
+    "date_basis": "published",
+    "source_type": "release_note",
+    "title": "gemini-cli Release v0.71.1",
+    "event_id": "f7b355c19b"
+   },
+   "events": [
+    {
+     "kind": "release",
+     "source": "gh_releases",
+     "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.71.1",
+     "published_at": "2026-11-24T03:50:24+00:00",
+     "source_type": "release_note",
+     "title": "gemini-cli Release v0.71.1",
+     "vendor": "Google",
+     "date_basis": "published",
+     "feed": "google-gemini/gemini-cli",
+     "event_id": "f7b355c19b"
+    },
+    {
+     "kind": "release",
+     "source": "gh_releases",
+     "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.71.0",
+     "published_at": "2026-11-24T01:16:44+00:00",
+     "source_type": "release_note",
+     "title": "gemini-cli Release v0.71.0",
+     "vendor": "Google",
+     "date_basis": "published",
+     "feed": "google-gemini/gemini-cli",
+     "event_id": "0dedfedc06"
+    },
+    {
+     "kind": "release",
+     "source": "gh_releases",
+     "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.71.0-nightly.20261124.gaafdfdfb5",
+     "published_at": "2026-11-24T01:13:47+00:00",
+     "source_type": "release_note",
+     "title": "gemini-cli Release v0.71.0-nightly.20261124.gaafdfdfb5",
+     "vendor": "Google",
+     "date_basis": "published",
+     "feed": "google-gemini/gemini-cli",
+     "event_id": "88e3ba899b"
+    },
+    {
+     "kind": "release",
+     "source": "gh_releases",
+     "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0-preview.0",
+     "published_at": "2026-11-24T00:34:15+00:00",
+     "source_type": "release_note",
+     "title": "gemini-cli Release v0.72.0-preview.0",
+     "vendor": "Google",
+     "date_basis": "published",
+     "feed": "google-gemini/gemini-cli",
+     "event_id": "f5612ed681"
+    }
+   ],
+   "sources": [
+    {
+     "name": "gh_releases",
+     "title": "gemini-cli Release v0.72.0-preview.0",
+     "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0-preview.0",
+     "metric": 1.0,
+     "metric_name": "release"
+    },
+    {
+     "name": "gh_releases",
+     "title": "gemini-cli Release v0.71.1",
+     "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.71.1",
+     "metric": 1.0,
+     "metric_name": "release"
+    }
+   ],
+   "official_urls": [
+    "https://github.com/google-gemini/gemini-cli/releases/tag/v0.71.1",
+    "https://github.com/google-gemini/gemini-cli"
+   ],
+   "official_verified": true,
+   "summary": "gemini-cli Release v0.71.1。3ソースで言及(代表: 「google-labs-code/stitch-skills」)",
+   "slides": [],
+   "score_breakdown": {
+    "hf_papers": 0.254,
+    "github_trending": 0.915,
+    "gh_releases": 0.9
+   },
+   "velocity": {
+    "hn_this_week": 0,
+    "hn_prev_week": 0,
+    "factor": 0.7
+   },
+   "why": {
+    "first_seen": "2026-11-20",
+    "peak_day": "2026-11-24",
+    "co_mentioned": [
+     "Claude Code"
+    ],
+    "evidence": [
+     {
+      "source": "hf_papers",
+      "title": "Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries",
+      "url": "https://huggingface.co/papers/2611.27112"
+     }
+    ]
+   },
+   "related": [],
+   "resolved_repo": null,
+   "trend_label": "rising",
+   "x_posts": [],
+   "display": "Gemini CLI",
+   "verification": {
+    "status": "unverified",
+    "checks": []
+   },
+   "jp_reactions": [
+    {
+     "site": "zenn",
+     "title": "AIに画面を見せるときの線引き — SignalがGeminiとSiriを止めた理由",
+     "url": "https://zenn.dev/growl/articles/d3d420135860aa",
+     "date": "2026-11-30"
+    },
+    {
+     "site": "hatena",
+     "title": "GitHub - google-gemini/demolab: Skills, prompts, and scripts used to build and r",
+     "url": "https://github.com/google-gemini/demolab",
+     "date": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "rank": 13,
+   "keyword": "vLLM",
+   "entity_id": "vllm",
+   "kind": "release",
+   "category": "local-runtime",
+   "tags": [
+    "local-llm",
+    "tools"
+   ],
+   "score": 38.5,
+   "vendor": "vLLM",
+   "primary": {
+    "url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.1rc0",
+    "published_at": "2026-11-24T06:01:41+00:00",
+    "date_basis": "published",
+    "source_type": "release_note",
+    "title": "vllm v0.34.1rc0: [Perf][Qwen4Exp] Add SM100 TP=2 and TP=8 skinny GEMM plans (#69529)",
+    "event_id": "77070b9081"
+   },
+   "events": [
+    {
+     "kind": "release",
+     "source": "gh_releases",
+     "url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.1rc0",
+     "published_at": "2026-11-24T06:01:41+00:00",
+     "source_type": "release_note",
+     "title": "vllm v0.34.1rc0: [Perf][Qwen4Exp] Add SM100 TP=2 and TP=8 skinny GEMM plans (#69529)",
+     "vendor": "vLLM",
+     "date_basis": "published",
+     "feed": "vllm-project/vllm",
+     "event_id": "77070b9081"
+    }
+   ],
+   "sources": [
+    {
+     "name": "hackernews",
+     "title": "Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10",
+     "url": "https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10/",
+     "metric": 64.0,
+     "metric_name": "points"
+    },
+    {
+     "name": "devto",
+     "title": "Integrating skyzh/tiny-llm for Apple Silicon LLM Inference: vLLM Optimizations and KV Cache Trade-offs",
+     "url": "https://dev.to/dave_mille/integrating-skyzhtiny-llm-for-apple-silicon-llm-inference-vllm-optimizations-and-kv-cache-29dd",
+     "metric": 0.0,
+     "metric_name": "reactions"
+    },
+    {
+     "name": "pypi",
+     "title": "vllm",
+     "url": "https://pypi.org/project/vllm/",
+     "metric": 743724.0,
+     "metric_name": "downloads_week"
+    },
+    {
+     "name": "bluesky",
+     "title": "vLLM vs Ollama: by default Ollama answers one request at a time per model; vLLM batches them all on the same GPU. Which ",
+     "url": "https://bsky.app/profile/logeshwaranorg.bsky.social/post/3n3ipnyedxs2a",
+     "metric": 1.0,
+     "metric_name": "likes+2*reposts"
+    },
+    {
+     "name": "bluesky",
+     "title": "put the breakdown and break-even math here:\nhttps://tokenmargin.dev/guides/vllm-vs-sglang-vs-ollama-vs-llamacpp-gpu-thro",
+     "url": "https://bsky.app/profile/tokenmargin.dev/post/3n3j3fgmgti2w",
+     "metric": 1.0,
+     "metric_name": "likes+2*reposts"
+    },
+    {
+     "name": "gh_releases",
+     "title": "vllm v0.34.1rc0: [Perf][Qwen4Exp] Add SM100 TP=2 and TP=8 skinny GEMM plans (#69529)",
+     "url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.1rc0",
+     "metric": 1.0,
+     "metric_name": "release"
+    }
+   ],
+   "official_urls": [
+    "https://github.com/vllm-project/vllm/releases/tag/v0.34.1rc0",
+    "https://github.com/vllm-project/vllm"
+   ],
+   "official_verified": true,
+   "summary": "vllm v0.34.1rc0: [Perf][Qwen4Exp] Add SM100 TP=2 and TP=8 skinny GEMM plans (#69529)。6ソースで言及(代表: 「vllm v0.34.1rc0: [Perf][Qwen4Exp] Add SM100 TP=2 and TP=8 sk」)",
+   "slides": [],
+   "score_breakdown": {
+    "github_new": 0.0,
+    "hackernews": 0.59,
+    "devto": 0.0,
+    "pypi": 0.371,
+    "bluesky": 0.051,
+    "gh_releases": 0.6
+   },
+   "velocity": {
+    "hn_this_week": 2,
+    "hn_prev_week": 1,
+    "factor": 0.6
+   },
+   "why": {
+    "first_seen": "2026-11-23",
+    "peak_day": "2026-11-30",
+    "co_mentioned": [
+     "Ollama"
+    ],
+    "evidence": [
+     {
+      "source": "hackernews",
+      "title": "Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10",
+      "url": "https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10/"
+     },
+     {
+      "source": "github_new",
+      "title": "rawancss/GPU-Energy-LLM-Inference",
+      "url": "https://github.com/rawancss/GPU-Energy-LLM-Inference"
+     }
+    ]
+   },
+   "related": [],
+   "resolved_repo": null,
+   "trend_label": "rising",
+   "x_posts": [],
+   "display": "vLLM",
+   "verification": {
+    "status": "unverified",
+    "checks": []
+   },
+   "jp_reactions": []
+  },
+  {
+   "rank": 14,
+   "keyword": "NVIDIA Blackwell",
+   "entity_id": "nvidia-blackwell",
+   "kind": "hardware",
+   "category": "hardware",
+   "tags": [
+    "hardware"
+   ],
+   "score": 37.4,
+   "vendor": "NVIDIA",
+   "primary": {
+    "url": "https://developer.nvidia.com/blog/how-to-optimize-nvfp4-attention-on-nvidia-rtx-blackwell-through-register-recycling/feed/",
+    "published_at": "2026-11-25T19:30:00+00:00",
+    "date_basis": "published",
+    "source_type": "announcement",
+    "title": "How to Optimize NVFP4 Attention on NVIDIA RTX Blackwell Through Register Recycling",
+    "event_id": "e031dd8438"
+   },
+   "events": [
+    {
+     "kind": "announcement",
+     "source": "official",
+     "url": "https://developer.nvidia.com/blog/how-to-optimize-nvfp4-attention-on-nvidia-rtx-blackwell-through-register-recycling/feed/",
+     "published_at": "2026-11-25T19:30:00+00:00",
+     "source_type": "announcement",
+     "title": "How to Optimize NVFP4 Attention on NVIDIA RTX Blackwell Through Register Recycling",
+     "vendor": "NVIDIA",
+     "date_basis": "published",
+     "feed": "nvidia-dev-blog",
+     "event_id": "e031dd8438"
+    },
+    {
+     "kind": "announcement",
+     "source": "official",
+     "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
+     "published_at": "2026-11-25T00:00:00+00:00",
+     "source_type": "announcement",
+     "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
+     "vendor": "HuggingFace",
+     "date_basis": "published",
+     "feed": "huggingface-blog",
+     "event_id": "a550032d88"
+    }
+   ],
+   "sources": [
+    {
+     "name": "official",
+     "title": "How to Optimize NVFP4 Attention on NVIDIA RTX Blackwell Through Register Recycling",
+     "url": "https://developer.nvidia.com/blog/how-to-optimize-nvfp4-attention-on-nvidia-rtx-blackwell-through-register-recycling/feed/",
+     "metric": 1.0,
+     "metric_name": "announcement"
+    },
+    {
+     "name": "official",
+     "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
+     "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
+     "metric": 1.0,
+     "metric_name": "announcement"
+    }
+   ],
+   "official_urls": [
+    "https://developer.nvidia.com/blog/how-to-optimize-nvfp4-attention-on-nvidia-rtx-blackwell-through-register-recycling/feed/",
+    "https://www.nvidia.com/en-us/data-center/technologies/blackwell-architecture/"
+   ],
+   "official_verified": true,
+   "summary": "How to Optimize NVFP4 Attention on NVIDIA RTX Blackwell Through Register Recycling ― Attention can be a major bottleneck when serving world foundation models, where long sequences make inference 。2ソースで言及(代表: 「How to Optimize NVFP4 Attention on NVIDIA RTX Blackwell Thro」)",
+   "slides": [],
+   "score_breakdown": {
+    "arxiv": 0.09,
+    "official": 1.0
+   },
+   "velocity": {
+    "hn_this_week": 4,
+    "hn_prev_week": 0,
+    "factor": 1.0
+   },
+   "why": {
+    "first_seen": "2026-11-25",
+    "peak_day": "2026-11-25",
+    "co_mentioned": [],
+    "evidence": []
+   },
+   "related": [],
+   "resolved_repo": null,
+   "trend_label": "rising",
+   "x_posts": [],
+   "display": "NVIDIA Blackwell",
+   "verification": {
+    "status": "unverified",
+    "checks": []
+   },
+   "jp_reactions": []
+  },
+  {
+   "rank": 15,
+   "keyword": "LTX-2.5",
+   "entity_id": "ltx-2-5",
+   "kind": "model",
+   "category": "model",
+   "tags": [
+    "models"
+   ],
+   "score": 36.7,
+   "vendor": null,
+   "primary": {
+    "url": "https://huggingface.co/blog/video-trainium3",
+    "published_at": "2026-11-27T00:00:00+00:00",
+    "date_basis": "published",
+    "source_type": "announcement",
+    "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+    "event_id": "fb8955391a"
+   },
+   "events": [
+    {
+     "kind": "announcement",
+     "source": "official",
+     "url": "https://huggingface.co/blog/video-trainium3",
+     "published_at": "2026-11-27T00:00:00+00:00",
+     "source_type": "announcement",
+     "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+     "vendor": "HuggingFace",
+     "date_basis": "published",
+     "feed": "huggingface-blog",
+     "event_id": "fb8955391a"
+    }
+   ],
+   "sources": [
+    {
+     "name": "hf_models",
+     "title": "Lightricks/LTX-2.5",
+     "url": "https://huggingface.co/Lightricks/LTX-2.5",
+     "metric": 342.0,
+     "metric_name": "trendingScore"
+    },
+    {
+     "name": "official",
+     "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+     "url": "https://huggingface.co/blog/video-trainium3",
+     "metric": 1.0,
+     "metric_name": "announcement"
+    }
+   ],
+   "official_urls": [
+    "https://huggingface.co/blog/video-trainium3",
+    "https://huggingface.co/Lightricks/LTX-2.5"
+   ],
+   "official_verified": true,
+   "summary": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5。2ソースで言及(代表: 「Lightricks/LTX-2.5」)",
+   "slides": [],
+   "score_breakdown": {
+    "hf_models": 0.817,
+    "official": 0.8
+   },
+   "velocity": {
+    "hn_this_week": 0,
+    "hn_prev_week": 0,
+    "factor": 0.7
+   },
+   "why": {
+    "first_seen": "2026-07-23",
+    "peak_day": "2026-07-23",
+    "co_mentioned": [],
+    "evidence": []
+   },
+   "related": [],
+   "resolved_repo": null,
+   "trend_label": "rising",
+   "x_posts": [],
+   "display": "LTX-2.5",
+   "verification": {
+    "status": "unverified",
+    "checks": []
+   },
+   "jp_reactions": []
+  },
+  {
+   "rank": 16,
+   "keyword": "LEAP",
+   "entity_id": "leap",
+   "kind": "paper",
+   "category": "research",
+   "tags": [
+    "research"
+   ],
+   "score": 27.6,
+   "vendor": null,
+   "primary": {
+    "url": "https://huggingface.co/papers/2611.36564",
+    "published_at": "2026-11-26T00:00:00+00:00",
+    "date_basis": "published",
+    "source_type": "paper",
+    "title": "LEAP: Lean as Policy for Verifiable Robot Control",
+    "event_id": "149ffa2206"
+   },
+   "events": [
+    {
+     "kind": "paper",
+     "source": "hf_papers",
+     "url": "https://huggingface.co/papers/2611.36564",
+     "published_at": "2026-11-26T00:00:00+00:00",
+     "source_type": "paper",
+     "title": "LEAP: Lean as Policy for Verifiable Robot Control",
+     "vendor": null,
+     "date_basis": "published",
+     "feed": null,
+     "event_id": "149ffa2206"
+    }
+   ],
+   "sources": [
+    {
+     "name": "hf_papers",
+     "title": "LEAP: Lean as Policy for Verifiable Robot Control",
+     "url": "https://huggingface.co/papers/2611.36564",
+     "metric": 22.0,
+     "metric_name": "upvotes"
+    }
+   ],
+   "official_urls": [
+    "https://huggingface.co/papers/2611.36564"
+   ],
+   "official_verified": false,
+   "summary": "LEAP: Lean as Policy for Verifiable Robot Control ― A manipulation task such as picking up a mug admits many valid actions: the mug can be grasped by its handle o。2ソースで言及(代表: 「LEAP: Lean as Policy for Verifiable Robot Control」)",
+   "slides": [],
+   "score_breakdown": {
+    "hf_papers": 0.574,
+    "ollama": 0.46
+   },
+   "velocity": {
+    "hn_this_week": 3,
+    "hn_prev_week": 0,
+    "factor": 1.0
+   },
+   "why": {
+    "first_seen": "2026-11-26",
+    "peak_day": "2026-11-26",
+    "co_mentioned": [],
+    "evidence": [
+     {
+      "source": "hf_papers",
+      "title": "LEAP: Lean as Policy for Verifiable Robot Control",
+      "url": "https://huggingface.co/papers/2611.36564"
+     }
+    ]
+   },
+   "related": [],
+   "resolved_repo": null,
+   "trend_label": "rising",
+   "x_posts": [],
+   "display": "LEAP",
+   "verification": {
+    "status": "unverified",
+    "checks": []
+   },
+   "jp_reactions": []
+  },
+  {
+   "rank": 17,
+   "keyword": "bonsai-2",
+   "entity_id": "bonsai-2",
+   "kind": "model",
+   "category": "model",
+   "tags": [
+    "models",
+    "local-llm"
+   ],
+   "score": 26.5,
+   "vendor": null,
+   "primary": {
+    "url": "https://huggingface.co/AtomicChat/Ternary-Bonsai-2.5-27B-Uncensored-GGUF",
+    "published_at": "2026-11-24T19:55:14+00:00",
+    "date_basis": "published",
+    "source_type": "model_card",
+    "title": "AtomicChat/Ternary-Bonsai-2.5-27B-Uncensored-GGUF",
+    "event_id": "1bc9b0ede2"
+   },
+   "events": [
+    {
+     "kind": "model",
+     "source": "hf_models",
+     "url": "https://huggingface.co/AtomicChat/Ternary-Bonsai-2.5-27B-Uncensored-GGUF",
+     "published_at": "2026-11-24T19:55:14+00:00",
+     "source_type": "model_card",
+     "title": "AtomicChat/Ternary-Bonsai-2.5-27B-Uncensored-GGUF",
+     "vendor": null,
+     "date_basis": "published",
+     "feed": null,
+     "event_id": "1bc9b0ede2"
+    },
+    {
+     "kind": "model",
+     "source": "hf_models",
+     "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+     "published_at": "2026-11-24T16:32:20+00:00",
+     "source_type": "model_card",
+     "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+     "vendor": null,
+     "date_basis": "published",
+     "feed": null,
+     "event_id": "eb3c2a7ae3"
+    }
+   ],
+   "sources": [
+    {
+     "name": "hf_models",
+     "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+     "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+     "metric": 728.0,
+     "metric_name": "trendingScore"
+    },
+    {
+     "name": "hf_models",
+     "title": "AtomicChat/Ternary-Bonsai-2.5-27B-Uncensored-GGUF",
+     "url": "https://huggingface.co/AtomicChat/Ternary-Bonsai-2.5-27B-Uncensored-GGUF",
+     "metric": 65.5,
+     "metric_name": "trendingScore"
+    },
+    {
+     "name": "ollama",
+     "title": "bonsai-2",
+     "url": "https://ollama.com/library/bonsai-2",
+     "metric": 0.0,
+     "metric_name": "rank"
+    }
+   ],
+   "official_urls": [
+    "https://ollama.com/library/bonsai-2"
+   ],
+   "official_verified": false,
+   "summary": "AtomicChat/Ternary-Bonsai-2.5-27B-Uncensored-GGUF ― Bonsai 2 from Prism ML is a family of vision models built for ternary weights – smaller models with close to f。2ソースで言及(代表: 「prism-ml/Ternary-Bonsai-2.5-27B-GGUF」)",
+   "slides": [],
+   "score_breakdown": {
+    "hf_models": 1.07,
+    "ollama": 0.43
+   },
+   "velocity": {
+    "hn_this_week": 1,
+    "hn_prev_week": 0,
+    "factor": 0.7
+   },
+   "why": {
+    "first_seen": "2026-11-24",
+    "peak_day": "2026-11-24",
+    "co_mentioned": [],
+    "evidence": []
+   },
+   "related": [],
+   "resolved_repo": null,
+   "trend_label": "rising",
+   "x_posts": [],
+   "display": "bonsai-2",
+   "verification": {
+    "status": "unverified",
+    "checks": []
+   },
+   "jp_reactions": []
+  },
+  {
+   "rank": 18,
+   "keyword": "MAGI-2",
+   "entity_id": "magi-2",
+   "kind": "model",
+   "category": "model",
+   "tags": [
+    "models"
+   ],
+   "score": 21.9,
+   "vendor": null,
+   "primary": {
+    "url": "https://github.com/op7418/guizang-magi2-skill",
+    "published_at": "2026-11-25T08:43:01+00:00",
+    "date_basis": "published",
+    "source_type": "repo",
+    "title": "op7418/guizang-magi2-skill",
+    "event_id": "deb66238ca"
+   },
+   "events": [
+    {
+     "kind": "repo",
+     "source": "github_new",
+     "url": "https://github.com/op7418/guizang-magi2-skill",
+     "published_at": "2026-11-25T08:43:01+00:00",
+     "source_type": "repo",
+     "title": "op7418/guizang-magi2-skill",
+     "vendor": null,
+     "date_basis": "published",
+     "feed": null,
+     "event_id": "deb66238ca"
+    }
+   ],
+   "sources": [
+    {
+     "name": "hf_models",
+     "title": "sand-ai/MAGI-2-preview",
+     "url": "https://huggingface.co/sand-ai/MAGI-2-preview",
+     "metric": 106.5,
+     "metric_name": "trendingScore"
+    },
+    {
+     "name": "github_new",
+     "title": "op7418/guizang-magi2-skill",
+     "url": "https://github.com/op7418/guizang-magi2-skill",
+     "metric": 99.0,
+     "metric_name": "stars"
+    }
+   ],
+   "official_urls": [
+    "https://huggingface.co/sand-ai/MAGI-2-preview"
+   ],
+   "official_verified": false,
+   "summary": "op7418/guizang-magi2-skill ― 歸藏 MAGI-2 Skill：打通 Video to Code（视频转一镜到底交互网页）与 Code to Video（代码动作预演控制 AI 视频）的 Agent Skill，内置 MAGI-2 提示词优化与 Lib。2ソースで言及(代表: 「sand-ai/MAGI-2-preview」)",
+   "slides": [],
+   "score_breakdown": {
+    "hf_models": 0.655,
+    "github_new": 0.502
+   },
+   "velocity": {
+    "hn_this_week": 1,
+    "hn_prev_week": 0,
+    "factor": 0.7
+   },
+   "why": {
+    "first_seen": "2026-08-03",
+    "peak_day": "2026-11-25",
+    "co_mentioned": [],
+    "evidence": [
+     {
+      "source": "github_new",
+      "title": "op7418/guizang-magi2-skill",
+      "url": "https://github.com/op7418/guizang-magi2-skill"
+     }
+    ]
+   },
+   "related": [],
+   "resolved_repo": null,
+   "trend_label": "rising",
+   "x_posts": [],
+   "display": "MAGI-2",
+   "verification": {
+    "status": "unverified",
+    "checks": []
+   },
+   "jp_reactions": []
+  },
+  {
+   "rank": 19,
+   "keyword": "Kandinsky-ImageSR-2.0",
+   "entity_id": "kandinsky-imagesr-2-0",
+   "kind": "model",
+   "category": "model",
+   "tags": [
+    "models"
+   ],
+   "score": 19.9,
+   "vendor": null,
+   "primary": {
+    "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+    "published_at": "2026-11-24T08:51:19+00:00",
+    "date_basis": "published",
+    "source_type": "model_card",
+    "title": "kandinskylab/Kandinsky-ImageSR-2.0",
+    "event_id": "c7d9b53161"
+   },
+   "events": [
+    {
+     "kind": "model",
+     "source": "hf_models",
+     "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+     "published_at": "2026-11-24T08:51:19+00:00",
+     "source_type": "model_card",
+     "title": "kandinskylab/Kandinsky-ImageSR-2.0",
+     "vendor": null,
+     "date_basis": "published",
+     "feed": null,
+     "event_id": "c7d9b53161"
+    }
+   ],
+   "sources": [
+    {
+     "name": "hf_models",
+     "title": "kandinskylab/Kandinsky-ImageSR-2.0",
+     "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+     "metric": 342.0,
+     "metric_name": "trendingScore"
+    },
+    {
+     "name": "hf_spaces",
+     "title": "kandinskylab/Kandinsky-ImageSR-2.0-Demo",
+     "url": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo",
+     "metric": 136.0,
+     "metric_name": "trendingScore"
+    }
+   ],
+   "official_urls": [
+    "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0"
+   ],
+   "official_verified": false,
+   "summary": "kandinskylab/Kandinsky-ImageSR-2.0。2ソースで言及(代表: 「kandinskylab/Kandinsky-ImageSR-2.0」)",
+   "slides": [],
+   "score_breakdown": {
+    "hf_models": 0.817,
+    "hf_spaces": 0.446
+   },
+   "velocity": {
+    "hn_this_week": 0,
+    "hn_prev_week": 0,
+    "factor": 0.7
+   },
+   "why": {
+    "first_seen": "2026-11-24",
+    "peak_day": "2026-11-25",
+    "co_mentioned": [],
+    "evidence": []
+   },
+   "related": [],
+   "resolved_repo": null,
+   "trend_label": "rising",
+   "x_posts": [],
+   "display": "Kandinsky-ImageSR-2.0",
+   "verification": {
+    "status": "unverified",
+    "checks": []
+   },
+   "jp_reactions": []
+  },
+  {
+   "rank": 20,
+   "keyword": "ALV",
+   "entity_id": "alv",
+   "kind": "paper",
+   "category": "research",
+   "tags": [
+    "research"
+   ],
+   "score": 10.6,
+   "vendor": null,
+   "primary": {
+    "url": "https://huggingface.co/papers/2611.37854",
+    "published_at": "2026-11-27T00:00:00+00:00",
+    "date_basis": "published",
+    "source_type": "paper",
+    "title": "ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision",
+    "event_id": "5d392e4300"
+   },
+   "events": [
+    {
+     "kind": "paper",
+     "source": "hf_papers",
+     "url": "https://huggingface.co/papers/2611.37854",
+     "published_at": "2026-11-27T00:00:00+00:00",
+     "source_type": "paper",
+     "title": "ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision",
+     "vendor": null,
+     "date_basis": "published",
+     "feed": null,
+     "event_id": "5d392e4300"
+    }
+   ],
+   "sources": [
+    {
+     "name": "hf_papers",
+     "title": "ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision",
+     "url": "https://huggingface.co/papers/2611.37854",
+     "metric": 13.0,
+     "metric_name": "upvotes"
+    },
+    {
+     "name": "arxiv",
+     "title": "ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision",
+     "url": "http://arxiv.org/abs/2611.37854v1",
+     "metric": 1.0,
+     "metric_name": "paper"
+    }
+   ],
+   "official_urls": [
+    "https://huggingface.co/papers/2611.37854"
+   ],
+   "official_verified": false,
+   "summary": "ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision ― Vision-language-action and world-action models have advanced robotic manipulation by learning from large-scale。2ソースで言及(代表: 「ALV: Advancing Whole-Body Intelligence in Reverse, from Acti」)",
+   "slides": [],
+   "score_breakdown": {
+    "hf_papers": 0.483,
+    "arxiv": 0.09
+   },
+   "velocity": {
+    "hn_this_week": 0,
+    "hn_prev_week": 0,
+    "factor": 0.7
+   },
+   "why": {
+    "first_seen": "2026-11-27",
+    "peak_day": "2026-11-27",
+    "co_mentioned": [],
+    "evidence": [
+     {
+      "source": "hf_papers",
+      "title": "ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision",
+      "url": "https://huggingface.co/papers/2611.37854"
+     }
+    ]
+   },
+   "related": [],
+   "resolved_repo": null,
+   "trend_label": "rising",
+   "x_posts": [],
+   "display": "ALV",
+   "verification": {
+    "status": "unverified",
+    "checks": []
+   },
+   "jp_reactions": []
+  },
+  {
+   "rank": 21,
+   "keyword": "Claude-BugHunter",
+   "entity_id": "gh-elementalsouls-claude-bughunter",
+   "kind": "repo",
+   "category": "github-trending",
+   "tags": [
+    "tools",
+    "agents"
+   ],
+   "score": 85.0,
+   "vendor": null,
+   "primary": {
+    "url": "https://github.com/elementalsouls/Claude-BugHunter",
+    "published_at": null,
+    "date_basis": "observed",
+    "source_type": "trending",
+    "title": "elementalsouls/Claude-BugHunter",
+    "event_id": null
+   },
+   "events": [
+    {
+     "kind": "trending",
+     "source": "github_trending",
+     "url": "https://github.com/elementalsouls/Claude-BugHunter",
+     "published_at": null,
+     "source_type": "trending",
+     "title": "elementalsouls/Claude-BugHunter",
+     "vendor": null,
+     "date_basis": "observed",
+     "event_id": null
+    }
+   ],
+   "sources": [
+    {
+     "name": "github_trending",
+     "title": "elementalsouls/Claude-BugHunter",
+     "url": "https://github.com/elementalsouls/Claude-BugHunter",
+     "metric": 11133.0,
+     "metric_name": "stars_week"
+    }
+   ],
+   "official_urls": [
+    "https://github.com/elementalsouls/Claude-BugHunter"
+   ],
+   "official_verified": false,
+   "summary": "GitHub 急上昇(週間): elementalsouls/Claude-BugHunter(+11,133★): A Claude Code skill bundle for bug hunting and external red-",
+   "slides": [],
+   "score_breakdown": {
+    "github_trending": 11133.0
+   },
+   "velocity": {
+    "factor": 1.0
+   },
+   "why": {
+    "first_seen": null,
+    "peak_day": null,
+    "co_mentioned": [],
+    "evidence": []
+   },
+   "related": [],
+   "resolved_repo": null,
+   "trend_label": "rising",
+   "x_posts": [],
+   "members": [
+    {
+     "repo": "elementalsouls/Claude-BugHunter",
+     "url": "https://github.com/elementalsouls/Claude-BugHunter",
+     "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identi",
+     "stars_week": 11133,
+     "stars_total": 29098,
+     "language": "Python"
+    }
+   ],
+   "display": "Claude-BugHunter",
+   "verification": {
+    "status": "unverified",
+    "checks": []
+   },
+   "jp_reactions": [
+    {
+     "site": "qiita",
+     "title": "Claudeのサブスク付属API 無料クレジットで、マージ済みの PR 21 本を監査した（約 $10）",
+     "url": "https://qiita.com/kassyi/items/7e573d75c65ec72d5fed",
+     "date": "2026-11-30"
+    },
+    {
+     "site": "qiita",
+     "title": "【第6回】現役中学生がiPadとClaudeだけでWebツールを開発して公開している話（パソコンが欲しい）",
+     "url": "https://qiita.com/oficialTEST-TEST/items/b046fc9d74b7777ed5d1",
+     "date": "2026-11-30"
+    },
+    {
+     "site": "zenn",
+     "title": "Claude Code の親の skills・commands は、サブフォルダ起動でも使えた（git の中と外で実測）",
+     "url": "https://zenn.dev/yorusuzu/articles/claude-code-parent-skills-commands",
+     "date": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "rank": 22,
+   "keyword": "autoclip",
+   "entity_id": "gh-zhouxiaoka-autoclip",
+   "kind": "repo",
+   "category": "github-trending",
+   "tags": [
+    "tools",
+    "agents"
+   ],
+   "score": 61.4,
+   "vendor": null,
+   "primary": {
+    "url": "https://github.com/zhouxiaoka/autoclip",
+    "published_at": null,
+    "date_basis": "observed",
+    "source_type": "trending",
+    "title": "zhouxiaoka/autoclip",
+    "event_id": null
+   },
+   "events": [
+    {
+     "kind": "trending",
+     "source": "github_trending",
+     "url": "https://github.com/zhouxiaoka/autoclip",
+     "published_at": null,
+     "source_type": "trending",
+     "title": "zhouxiaoka/autoclip",
+     "vendor": null,
+     "date_basis": "observed",
+     "event_id": null
+    }
+   ],
+   "sources": [
+    {
+     "name": "github_trending",
+     "title": "zhouxiaoka/autoclip",
+     "url": "https://github.com/zhouxiaoka/autoclip",
+     "metric": 5298.0,
+     "metric_name": "stars_week"
+    }
+   ],
+   "official_urls": [
+    "https://github.com/zhouxiaoka/autoclip"
+   ],
+   "official_verified": false,
+   "summary": "GitHub 急上昇(週間): zhouxiaoka/autoclip(+5,298★): AutoClip｜The open-source OpusClip alternative — local-first ",
+   "slides": [],
+   "score_breakdown": {
+    "github_trending": 5298.0
+   },
+   "velocity": {
+    "factor": 1.0
+   },
+   "why": {
+    "first_seen": null,
+    "peak_day": null,
+    "co_mentioned": [],
+    "evidence": []
+   },
+   "related": [],
+   "resolved_repo": null,
+   "trend_label": "rising",
+   "x_posts": [],
+   "members": [
+    {
+     "repo": "zhouxiaoka/autoclip",
+     "url": "https://github.com/zhouxiaoka/autoclip",
+     "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping &amp; MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube",
+     "stars_week": 5298,
+     "stars_total": 18975,
+     "language": "Python"
+    }
+   ],
+   "display": "autoclip",
+   "verification": {
+    "status": "unverified",
+    "checks": []
+   },
+   "jp_reactions": []
+  },
+  {
+   "rank": 23,
+   "keyword": "last30days-skill",
+   "entity_id": "gh-mvanhorn-last30days-skill",
+   "kind": "repo",
+   "category": "github-trending",
+   "tags": [
+    "tools",
+    "agents"
+   ],
+   "score": 59.8,
+   "vendor": null,
+   "primary": {
+    "url": "https://github.com/mvanhorn/last30days-skill",
+    "published_at": null,
+    "date_basis": "observed",
+    "source_type": "trending",
+    "title": "mvanhorn/last30days-skill",
+    "event_id": null
+   },
+   "events": [
+    {
+     "kind": "trending",
+     "source": "github_trending",
+     "url": "https://github.com/mvanhorn/last30days-skill",
+     "published_at": null,
+     "source_type": "trending",
+     "title": "mvanhorn/last30days-skill",
+     "vendor": null,
+     "date_basis": "observed",
+     "event_id": null
+    }
+   ],
+   "sources": [
+    {
+     "name": "github_trending",
+     "title": "mvanhorn/last30days-skill",
+     "url": "https://github.com/mvanhorn/last30days-skill",
+     "metric": 4898.0,
+     "metric_name": "stars_week"
+    }
+   ],
+   "official_urls": [
+    "https://github.com/mvanhorn/last30days-skill"
+   ],
+   "official_verified": false,
+   "summary": "GitHub 急上昇(週間): mvanhorn/last30days-skill(+4,898★): AI agent skill that researches any topic across Reddit, X, Y",
+   "slides": [],
+   "score_breakdown": {
+    "github_trending": 4898.0
+   },
+   "velocity": {
+    "factor": 1.0
+   },
+   "why": {
+    "first_seen": null,
+    "peak_day": null,
+    "co_mentioned": [],
+    "evidence": []
+   },
+   "related": [],
+   "resolved_repo": null,
+   "trend_label": "rising",
+   "x_posts": [],
+   "members": [
+    {
+     "repo": "mvanhorn/last30days-skill",
+     "url": "https://github.com/mvanhorn/last30days-skill",
+     "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+     "stars_week": 4898,
+     "stars_total": 77752,
+     "language": "Python"
+    }
+   ],
+   "display": "last30days-skill",
+   "verification": {
+    "status": "unverified",
+    "checks": []
+   },
+   "jp_reactions": [
+    {
+     "site": "zenn",
+     "title": "AIエージェント用スキルを公開前に一括監査する「Skill Audit Guard」を作った",
+     "url": "https://zenn.dev/hariverselabs/articles/b71027e7349b40",
+     "date": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "rank": 24,
+   "keyword": "その他のツール 1件(GitHub 急上昇)",
+   "entity_id": "gh-tools-1",
+   "kind": "repo",
+   "category": "github-trending",
+   "tags": [
+    "tools"
+   ],
+   "score": 58.1,
+   "vendor": null,
+   "primary": {
+    "url": "https://github.com/jingyaogong/minimind",
+    "published_at": null,
+    "date_basis": "observed",
+    "source_type": "trending",
+    "title": "jingyaogong/minimind",
+    "event_id": null
+   },
+   "events": [
+    {
+     "kind": "trending",
+     "source": "github_trending",
+     "url": "https://github.com/jingyaogong/minimind",
+     "published_at": null,
+     "source_type": "trending",
+     "title": "jingyaogong/minimind",
+     "vendor": null,
+     "date_basis": "observed",
+     "event_id": null
+    }
+   ],
+   "sources": [
+    {
+     "name": "github_trending",
+     "title": "jingyaogong/minimind",
+     "url": "https://github.com/jingyaogong/minimind",
+     "metric": 4471.0,
+     "metric_name": "stars_week"
+    }
+   ],
+   "official_urls": [
+    "https://github.com/jingyaogong/minimind"
+   ],
+   "official_verified": false,
+   "summary": "GitHub 急上昇(週間): jingyaogong/minimind(+4,471★): 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in",
+   "slides": [],
+   "score_breakdown": {
+    "github_trending": 4471.0
+   },
+   "velocity": {
+    "factor": 1.0
+   },
+   "why": {
+    "first_seen": null,
+    "peak_day": null,
+    "co_mentioned": [],
+    "evidence": []
+   },
+   "related": [],
+   "resolved_repo": null,
+   "trend_label": "rising",
+   "x_posts": [],
+   "members": [
+    {
+     "repo": "jingyaogong/minimind",
+     "url": "https://github.com/jingyaogong/minimind",
+     "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+     "stars_week": 4471,
+     "stars_total": 73259,
+     "language": "Python"
+    }
+   ],
+   "display": "その他のツール 1件(GitHub 急上昇)",
+   "verification": {
+    "status": "unverified",
+    "checks": []
+   },
+   "jp_reactions": [
+    {
+     "site": "hatena",
+     "title": "GitHub - Root0ne/gguf-radar: Checks LLM model files for hidden malware and poiso",
+     "url": "https://github.com/Root0ne/gguf-radar",
+     "date": "2026-11-28"
+    },
+    {
+     "site": "hatena",
+     "title": "GitHub - google-gemini/demolab: Skills, prompts, and scripts used to build and r",
+     "url": "https://github.com/google-gemini/demolab",
+     "date": "2026-11-28"
+    },
+    {
+     "site": "hatena",
+     "title": "GitHub - alesha-pro/llm.asm: Qwen3-0.6B inference (12 KB), bare-metal bootable O",
+     "url": "https://github.com/alesha-pro/llm.asm",
+     "date": "2026-11-26"
+    }
+   ]
+  },
+  {
+   "rank": 25,
+   "keyword": "コーディング支援・エージェント 3件(GitHub 急上昇)",
+   "entity_id": "gh-coding-agent-1",
+   "kind": "repo",
+   "category": "github-trending",
+   "tags": [
+    "tools",
+    "agents"
+   ],
+   "score": 75.9,
+   "vendor": null,
+   "primary": {
+    "url": "https://github.com/anthropics/skills",
+    "published_at": null,
+    "date_basis": "observed",
+    "source_type": "trending",
+    "title": "anthropics/skills",
+    "event_id": null
+   },
+   "events": [
+    {
+     "kind": "trending",
+     "source": "github_trending",
+     "url": "https://github.com/anthropics/skills",
+     "published_at": null,
+     "source_type": "trending",
+     "title": "anthropics/skills",
+     "vendor": null,
+     "date_basis": "observed",
+     "event_id": null
+    },
+    {
+     "kind": "trending",
+     "source": "github_trending",
+     "url": "https://github.com/kajisho5/ffmpeg-skill",
+     "published_at": null,
+     "source_type": "trending",
+     "title": "kajisho5/ffmpeg-skill",
+     "vendor": null,
+     "date_basis": "observed",
+     "event_id": null
+    },
+    {
+     "kind": "trending",
+     "source": "github_trending",
+     "url": "https://github.com/google-labs-code/stitch-skills",
+     "published_at": null,
+     "source_type": "trending",
+     "title": "google-labs-code/stitch-skills",
+     "vendor": null,
+     "date_basis": "observed",
+     "event_id": null
+    }
+   ],
+   "sources": [
+    {
+     "name": "github_trending",
+     "title": "anthropics/skills",
+     "url": "https://github.com/anthropics/skills",
+     "metric": 3478.0,
+     "metric_name": "stars_week"
+    }
+   ],
+   "official_urls": [
+    "https://github.com/anthropics/skills",
+    "https://github.com/kajisho5/ffmpeg-skill",
+    "https://github.com/google-labs-code/stitch-skills"
+   ],
+   "official_verified": false,
+   "summary": "GitHub 急上昇(週間): anthropics/skills(+3,478★): Public repository for Agent Skills / kajisho5/ffmpeg-skill(+3,016★): Local video editor for coding agents: 42 FFmpeg tools with a / google-labs-code/stitch-skills(+2,387★): A library of Agent Skills designed to work with the Stitch M",
+   "slides": [],
+   "score_breakdown": {
+    "github_trending": 8881.0
+   },
+   "velocity": {
+    "factor": 1.0
+   },
+   "why": {
+    "first_seen": null,
+    "peak_day": null,
+    "co_mentioned": [],
+    "evidence": []
+   },
+   "related": [],
+   "resolved_repo": null,
+   "trend_label": "rising",
+   "x_posts": [],
+   "members": [
+    {
+     "repo": "anthropics/skills",
+     "url": "https://github.com/anthropics/skills",
+     "description": "Public repository for Agent Skills",
+     "stars_week": 3478,
+     "stars_total": 202485,
+     "language": "Python"
+    },
+    {
+     "repo": "kajisho5/ffmpeg-skill",
+     "url": "https://github.com/kajisho5/ffmpeg-skill",
+     "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No clou",
+     "stars_week": 3016,
+     "stars_total": 12795,
+     "language": "Python"
+    },
+    {
+     "repo": "google-labs-code/stitch-skills",
+     "url": "https://github.com/google-labs-code/stitch-skills",
+     "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude C",
+     "stars_week": 2387,
+     "stars_total": 14535,
+     "language": "TypeScript"
+    }
+   ],
+   "display": "コーディング支援・エージェント 3件(GitHub 急上昇)",
+   "verification": {
+    "status": "unverified",
+    "checks": []
+   },
+   "jp_reactions": [
+    {
+     "site": "hatena",
+     "title": "GitHub - Root0ne/gguf-radar: Checks LLM model files for hidden malware and poiso",
+     "url": "https://github.com/Root0ne/gguf-radar",
+     "date": "2026-11-28"
+    },
+    {
+     "site": "hatena",
+     "title": "GitHub - google-gemini/demolab: Skills, prompts, and scripts used to build and r",
+     "url": "https://github.com/google-gemini/demolab",
+     "date": "2026-11-28"
+    },
+    {
+     "site": "hatena",
+     "title": "GitHub - alesha-pro/llm.asm: Qwen3-0.6B inference (12 KB), bare-metal bootable O",
+     "url": "https://github.com/alesha-pro/llm.asm",
+     "date": "2026-11-26"
+    }
+   ]
+  },
+  {
+   "rank": 26,
+   "keyword": "コーディング支援・エージェント 3件(GitHub 急上昇)",
+   "entity_id": "gh-coding-agent-2",
+   "kind": "repo",
+   "category": "github-trending",
+   "tags": [
+    "tools",
+    "agents"
+   ],
+   "score": 65.8,
+   "vendor": null,
+   "primary": {
+    "url": "https://github.com/milind-soni/OpenMausBot",
+    "published_at": null,
+    "date_basis": "observed",
+    "source_type": "trending",
+    "title": "milind-soni/OpenMausBot",
+    "event_id": null
+   },
+   "events": [
+    {
+     "kind": "trending",
+     "source": "github_trending",
+     "url": "https://github.com/milind-soni/OpenMausBot",
+     "published_at": null,
+     "source_type": "trending",
+     "title": "milind-soni/OpenMausBot",
+     "vendor": null,
+     "date_basis": "observed",
+     "event_id": null
+    },
+    {
+     "kind": "trending",
+     "source": "github_trending",
+     "url": "https://github.com/n8n-io/nod",
+     "published_at": null,
+     "source_type": "trending",
+     "title": "n8n-io/nod",
+     "vendor": null,
+     "date_basis": "observed",
+     "event_id": null
+    },
+    {
+     "kind": "trending",
+     "source": "github_trending",
+     "url": "https://github.com/alibaba/open-code-review",
+     "published_at": null,
+     "source_type": "trending",
+     "title": "alibaba/open-code-review",
+     "vendor": null,
+     "date_basis": "observed",
+     "event_id": null
+    }
+   ],
+   "sources": [
+    {
+     "name": "github_trending",
+     "title": "milind-soni/OpenMausBot",
+     "url": "https://github.com/milind-soni/OpenMausBot",
+     "metric": 2355.0,
+     "metric_name": "stars_week"
+    }
+   ],
+   "official_urls": [
+    "https://github.com/milind-soni/OpenMausBot",
+    "https://github.com/n8n-io/nod",
+    "https://github.com/alibaba/open-code-review"
+   ],
+   "official_verified": false,
+   "summary": "GitHub 急上昇(週間): milind-soni/OpenMausBot(+2,355★): Open-source Grok Bot alternative with a virtual machine that / n8n-io/nod(+2,065★): Open source personal agent with its own computer. It chases  / alibaba/open-code-review(+1,958★): Secure, fast, efficient, battle-tested at Alibaba's scale. H",
+   "slides": [],
+   "score_breakdown": {
+    "github_trending": 6378.0
+   },
+   "velocity": {
+    "factor": 1.0
+   },
+   "why": {
+    "first_seen": null,
+    "peak_day": null,
+    "co_mentioned": [],
+    "evidence": []
+   },
+   "related": [],
+   "resolved_repo": null,
+   "trend_label": "rising",
+   "x_posts": [],
+   "members": [
+    {
+     "repo": "milind-soni/OpenMausBot",
+     "url": "https://github.com/milind-soni/OpenMausBot",
+     "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
+     "stars_week": 2355,
+     "stars_total": 29182,
+     "language": "TypeScript"
+    },
+    {
+     "repo": "n8n-io/nod",
+     "url": "https://github.com/n8n-io/nod",
+     "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By ",
+     "stars_week": 2065,
+     "stars_total": 5374,
+     "language": "TypeScript"
+    },
+    {
+     "repo": "alibaba/open-code-review",
+     "url": "https://github.com/alibaba/open-code-review",
+     "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE,",
+     "stars_week": 1958,
+     "stars_total": 57340,
+     "language": "Go"
+    }
+   ],
+   "display": "コーディング支援・エージェント 3件(GitHub 急上昇)",
+   "verification": {
+    "status": "unverified",
+    "checks": []
+   },
+   "jp_reactions": [
+    {
+     "site": "hatena",
+     "title": "GitHub - Root0ne/gguf-radar: Checks LLM model files for hidden malware and poiso",
+     "url": "https://github.com/Root0ne/gguf-radar",
+     "date": "2026-11-28"
+    },
+    {
+     "site": "hatena",
+     "title": "GitHub - google-gemini/demolab: Skills, prompts, and scripts used to build and r",
+     "url": "https://github.com/google-gemini/demolab",
+     "date": "2026-11-28"
+    },
+    {
+     "site": "hatena",
+     "title": "GitHub - alesha-pro/llm.asm: Qwen3-0.6B inference (12 KB), bare-metal bootable O",
+     "url": "https://github.com/alesha-pro/llm.asm",
+     "date": "2026-11-26"
+    }
+   ]
+  }
+ ],
+ "pending": [
+  {
+   "keyword": "Qwen3.8",
+   "reason": "no primary source dated inside the window"
+  },
+  {
+   "keyword": "LFM3",
+   "reason": "no primary source dated inside the window"
+  },
+  {
+   "keyword": "n8n",
+   "reason": "no primary source dated inside the window"
+  },
+  {
+   "keyword": "Malware",
+   "reason": "no primary source dated inside the window"
+  },
+  {
+   "keyword": "Fable",
+   "reason": "no primary source dated inside the window"
+  },
+  {
+   "keyword": "MiniMax-H3",
+   "reason": "no primary source dated inside the window"
+  },
+  {
+   "keyword": "Chrome",
+   "reason": "no primary source dated inside the window"
+  },
+  {
+   "keyword": "Trade",
+   "reason": "no primary source dated inside the window"
+  },
+  {
+   "keyword": "Inkling-2-Small",
+   "reason": "no primary source dated inside the window"
+  },
+  {
+   "keyword": "DeepSeek-V4.1-Flash",
+   "reason": "no primary source dated inside the window"
+  },
+  {
+   "keyword": "Gemma 4",
+   "reason": "no primary source dated inside the window"
+  },
+  {
+   "keyword": "voice-isolator",
+   "reason": "no primary source dated inside the window"
+  },
+  {
+   "keyword": "pi-H3",
+   "reason": "no primary source dated inside the window"
+  },
+  {
+   "keyword": "stitch-skills",
+   "reason": "no primary source dated inside the window"
+  },
+  {
+   "keyword": "Qwen3.5-35B-A3B",
+   "reason": "no primary source dated inside the window"
+  },
+  {
+   "keyword": "flint",
+   "reason": "no primary source dated inside the window"
+  },
+  {
+   "keyword": "Fable 5.2",
+   "reason": "no primary source dated inside the window"
+  },
+  {
+   "keyword": "glm-5.3",
+   "reason": "no primary source dated inside the window"
+  },
+  {
+   "keyword": "SGLang",
+   "reason": "no primary source dated inside the window"
+  },
+  {
+   "keyword": "OpenCode",
+   "reason": "no primary source dated inside the window"
+  },
+  {
+   "keyword": "LM Studio",
+   "reason": "no primary source dated inside the window"
+  },
+  {
+   "keyword": "Windows 11",
+   "reason": "no primary source dated inside the window"
+  }
+ ],
+ "rejected": [],
+ "merged_vendor_duplicates": [
+  "MicroVMs",
+  "WorkSpaces",
+  "CloudFront",
+  "CloudWatch",
+  "OpenSearch",
+  "S3 Tables",
+  "SageMaker",
+  "CloudFormation",
+  "PostgreSQL",
+  "EC2 High",
+  "Glue 6.1",
+  "InfluxDB",
+  "IPv6",
+  "Nemotron 3.5 Parse",
+  "S3 Files",
+  "S3 Metadata",
+  "S3 Storage"
+ ],
+ "stoplisted": [
+  "A2A protocol",
+  "Agent Skills",
+  "Anthropic",
+  "Apple Silicon",
+  "ChatGPT",
+  "Cursor",
+  "GGUF",
+  "Gemini",
+  "Gemma",
+  "Google DeepMind",
+  "Hugging Face",
+  "MCP",
+  "Microsoft Foundry",
+  "Mixture of Experts",
+  "OpenAI",
+  "Quantization",
+  "RAG",
+  "Reinforcement learning (RLVR)",
+  "Speculative decoding",
+  "Test-time compute",
+  "Windows"
+ ],
+ "leads_unverified": [
+  {
+   "author": "AnthropicAI",
+   "url": "https://x.com/AnthropicAI/status/2125627317263466739",
+   "text": "We recently migrated our Messages API from Python to Rust.\n\nOn our engineering blog, we share how we used the existing service to verify the new one, with teams",
+   "links": [
+    "https://www.anthropic.com/research/migrating-api-to-rust"
+   ],
+   "likes": 15659,
+   "status": "unverified: needs official site / release note / GitHub Release corroboration"
+  },
+  {
+   "author": "AnthropicAI",
+   "url": "https://x.com/AnthropicAI/status/2125365268381929637",
+   "text": "New Anthropic Fellows research: Returning to the neuron basis for interpretability\n\nUnderstanding what’s happening inside an AI model helps to make it safer. On",
+   "links": [
+    "https://alignment.anthropic.com/2026/neuron-basis-theory/",
+    "https://alignment.anthropic.com/2026/neuron-basis-applications/"
+   ],
+   "likes": 6741,
+   "status": "unverified: needs official site / release note / GitHub Release corroboration"
+  }
+ ],
+ "official_highlights": [
+  {
+   "vendor": "AWS",
+   "title": "AWS CloudFormation and CDK expand AWS-managed proactive controls for data protection and business continuity",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls/",
+   "date": "2026-11-30",
+   "feed": "aws-whats-new",
+   "excerpt": "AWS CloudFormation and AWS CDK now support 88 new AWS-managed proactive controls for data protection and business continuity. The controls help your developers and AI agents that deploy with CloudFormation and AWS CDK prevent common deployment mistakes, such as deleting data or disrupting a running "
+  },
+  {
+   "vendor": "AWS",
+   "title": "New features for AWS Quick include Kiro integration and a shared license",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-kiro-integration-shared-license/",
+   "date": "2026-11-30",
+   "feed": "aws-whats-new",
+   "excerpt": "Today, AWS launches a deeper integration between AWS Quick and Kiro, making it easier for every user to do their best work with the right tool for each task. Kiro is the agentic engineering system for developers who care about quality. People who know what software their team needs can plan in the Q"
+  },
+  {
+   "vendor": "AWS",
+   "title": "AWS Glue Data Catalog now supports built-in lineage for data and AI assets",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-lineage/",
+   "date": "2026-11-30",
+   "feed": "aws-whats-new",
+   "excerpt": "AWS Glue Data Catalog (GDC) now captures lineage for your data and AI assets automatically, helping you to see how data moves through your pipelines and understand how datasets and models depend on each other. With this capability, you can evaluate data dependencies to make changes without disruptin"
+  },
+  {
+   "vendor": "HuggingFace",
+   "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+   "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+   "date": "2026-11-26",
+   "feed": "huggingface-blog",
+   "excerpt": ""
+  },
+  {
+   "vendor": "HuggingFace",
+   "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
+   "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+   "date": "2026-11-26",
+   "feed": "huggingface-blog",
+   "excerpt": ""
+  },
+  {
+   "vendor": "HuggingFace",
+   "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+   "url": "https://huggingface.co/blog/training-swarms",
+   "date": "2026-11-26",
+   "feed": "huggingface-blog",
+   "excerpt": ""
+  },
+  {
+   "vendor": "Microsoft",
+   "title": "Copilot code review billing will default to the organization",
+   "url": "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization",
+   "date": "2026-11-26",
+   "feed": "github-changelog",
+   "excerpt": "If you haven&#8217;t chosen how to bill Copilot code review for members with a Copilot license, those reviews will be billed to your organization starting December 30, 2026. To keep&#8230; The post Copilot code review billing will default to the organization appeared first on The GitHub Blog ."
+  },
+  {
+   "vendor": "Google",
+   "title": "Verifiable Social Reasoning for LLM Assistants",
+   "url": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/",
+   "date": "2026-11-26",
+   "feed": "google-research-blog",
+   "excerpt": "Generative AI"
+  },
+  {
+   "vendor": "Ai2",
+   "title": "Where scientists draw the line on AI agents",
+   "url": "https://allenai.org/blog/where-scientists-draw-the-line-on-ai-agents",
+   "date": "2026-11-25",
+   "feed": "allenai-blog",
+   "excerpt": ""
+  },
+  {
+   "vendor": "NVIDIA",
+   "title": "Prepare Market Data for Forecasting with NVIDIA Megatron Core",
+   "url": "https://developer.nvidia.com/blog/prepare-market-data-for-forecasting-with-nvidia-megatron-core/feed/",
+   "date": "2026-11-25",
+   "feed": "nvidia-dev-blog",
+   "excerpt": "Market data arrives as a stream of trades and quotes: every execution, bid, and ask, timestamped to the microsecond. Preparing this data for AI-based market..."
+  },
+  {
+   "vendor": "NVIDIA",
+   "title": "What’s New for Game Developers: AI Animation and RTX Tools",
+   "url": "https://developer.nvidia.com/blog/whats-new-for-game-developers-ai-animation-and-rtx-tools/feed/",
+   "date": "2026-11-25",
+   "feed": "nvidia-dev-blog",
+   "excerpt": "This month’s NVIDIA game development updates help teams bring new graphics, animation, and local AI capabilities into their engines while balancing image..."
+  },
+  {
+   "vendor": "Microsoft",
+   "title": "What’s new in Microsoft Foundry | Ignite 2026",
+   "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
+   "date": "2026-11-25",
+   "feed": "microsoft-foundry-blog",
+   "excerpt": "Microsoft Foundry Ignite 2026 updates for agents, developer tools, models, training, enterprise context, and governance, with continuous improvement. The post What&#8217;s new in Microsoft Foundry | Ignite 2026 appeared first on Microsoft Foundry Blog ."
+  },
+  {
+   "vendor": "Google",
+   "title": "How Gemini is changing the game for Golden State's organization and fans.",
+   "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
+   "date": "2026-11-25",
+   "feed": "google-ai-blog",
+   "excerpt": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news."
+  },
+  {
+   "vendor": "OpenAI",
+   "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+   "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+   "date": "2026-11-24",
+   "feed": "openai-news",
+   "excerpt": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets."
+  },
+  {
+   "vendor": "OpenAI",
+   "title": "Searching for distant planets with Astra",
+   "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
+   "date": "2026-11-24",
+   "feed": "openai-news",
+   "excerpt": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes."
+  },
+  {
+   "vendor": "Meta",
+   "title": "Introducing Muse in the UK: A Personal AI Agent You Control",
+   "url": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/",
+   "date": "2026-11-24",
+   "feed": "meta-newsroom",
+   "excerpt": "Muse is now in the UK: a personal AI agent that doesn't just answer questions, but one that you can task to get things done on your behalf The post Introducing Muse in the UK: A Personal AI Agent You Control appeared first on Meta Newsroom ."
+  },
+  {
+   "vendor": "Meta",
+   "title": "Muse Now Available in the UK: Muse Does the Work, You Stay in Control",
+   "url": "https://about.fb.com/news/2026/11/muse-now-available-in-the-uk-muse-does-the-work-you-stay-in-control/",
+   "date": "2026-11-24",
+   "feed": "meta-newsroom",
+   "excerpt": "Muse, Meta&#8217;s personal AI agent, is now available to adults in the UK. Think of it as a helping hand for the jobs that pile up, like chasing a refund, renewing car insurance or keeping on top of the school calendar. To get those jobs done you can connect Muse to the apps you already use, from y"
+  },
+  {
+   "vendor": "OpenAI",
+   "title": "How Intentful uses dots to make more time for growth",
+   "url": "https://openai.com/business/customer-stories/intentful-dots",
+   "date": "2026-11-24",
+   "feed": "openai-news",
+   "excerpt": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues."
+  },
+  {
+   "vendor": "Cohere",
+   "title": "AI Readiness Assessment: Is Your Enterprise Ready?",
+   "url": "https://cohere.com/blog/ai-readiness-assessment",
+   "date": "2026-11-24",
+   "feed": "cohere-blog",
+   "excerpt": ""
+  },
+  {
+   "vendor": "Microsoft",
+   "title": "Issue statuses and repository boards are in public preview",
+   "url": "https://github.blog/changelog/2026-11-23-issue-statuses-and-repository-boards-are-in-public-preview",
+   "date": "2026-11-24",
+   "feed": "github-changelog",
+   "excerpt": "Open or closed doesn&#8217;t always tell you where an issue stands. You can now use more specific statuses to give your team and agents shared context about what&#8217;s in flight&#8230; The post Issue statuses and repository boards are in public preview appeared first on The GitHub Blog ."
+  },
+  {
+   "vendor": "Meta",
+   "title": "Researchers Are Using Meta’s Open-Weight AI Models to Transform Medicine",
+   "url": "https://about.fb.com/news/2026/11/researchers-using-meta-open-weight-ai-models-medical-breakthroughs/",
+   "date": "2026-11-24",
+   "feed": "meta-newsroom",
+   "excerpt": "We brought researchers together for the Open Source AI For Science Summit, where they shared how they’re using AI to accelerate scientific discovery. The post Researchers Are Using Meta’s Open-Weight AI Models to Transform Medicine appeared first on Meta Newsroom ."
+  },
+  {
+   "vendor": "NVIDIA",
+   "title": "Get Started with GPU-Accelerated DuckDB Analytics Using the Sirius Core Extension",
+   "url": "https://developer.nvidia.com/blog/get-started-with-gpu-accelerated-duckdb-analytics-using-the-sirius-core-extension/feed/",
+   "date": "2026-11-24",
+   "feed": "nvidia-dev-blog",
+   "excerpt": "As datasets grow, analytical queries can take longer to run, slowing down data exploration, pipelines, and applications. For developers using DuckDB, reducing..."
+  },
+  {
+   "vendor": "Google",
+   "title": "A more tailored Google Search that’s uniquely yours",
+   "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
+   "date": "2026-11-24",
+   "feed": "google-ai-blog",
+   "excerpt": "Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to Personal Intelligence in AI Mode."
+  }
+ ],
+ "candidates_pool": 80
+}

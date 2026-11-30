@@ -1,0 +1,196 @@
+{
+ "week": "2026-W49",
+ "generated_at": "2026-11-30T08:14:29Z",
+ "metric": "stars gained this week (github.com/trending, AI-filtered)",
+ "pages_ok": 5,
+ "pages_total": 5,
+ "excluded_count": 21,
+ "items": [
+  {
+   "rank": 1,
+   "repo": "elementalsouls/Claude-BugHunter",
+   "url": "https://github.com/elementalsouls/Claude-BugHunter",
+   "stars_week": 11133,
+   "stars_total": 29098,
+   "language": "Python",
+   "topics": [
+    "ai-security",
+    "anthropic",
+    "application-security",
+    "bug-bounty",
+    "bugbounty",
+    "bugcrowd",
+    "claude",
+    "claude-code"
+   ],
+   "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identi",
+   "one_liner": null,
+   "tag": "coding-agent"
+  },
+  {
+   "rank": 2,
+   "repo": "zhouxiaoka/autoclip",
+   "url": "https://github.com/zhouxiaoka/autoclip",
+   "stars_week": 5298,
+   "stars_total": 18975,
+   "language": "Python",
+   "topics": [
+    "ai-agent",
+    "ai-video-editor",
+    "claude-code",
+    "content-repurposing",
+    "desktop-app",
+    "douyin",
+    "instagram-reels",
+    "local-first"
+   ],
+   "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping &amp; MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube",
+   "one_liner": null,
+   "tag": "coding-agent"
+  },
+  {
+   "rank": 3,
+   "repo": "mvanhorn/last30days-skill",
+   "url": "https://github.com/mvanhorn/last30days-skill",
+   "stars_week": 4898,
+   "stars_total": 77752,
+   "language": "Python",
+   "topics": [
+    "agent-skills",
+    "artificial-intelligence",
+    "automation",
+    "bot",
+    "command-line",
+    "data-science",
+    "dsh",
+    "dsh-plugin"
+   ],
+   "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+   "one_liner": null,
+   "tag": "coding-agent"
+  },
+  {
+   "rank": 4,
+   "repo": "jingyaogong/minimind",
+   "url": "https://github.com/jingyaogong/minimind",
+   "stars_week": 4471,
+   "stars_total": 73259,
+   "language": "Python",
+   "topics": [
+    "artificial-intelligence",
+    "large-language-model"
+   ],
+   "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+   "one_liner": null,
+   "tag": "tools"
+  },
+  {
+   "rank": 5,
+   "repo": "anthropics/skills",
+   "url": "https://github.com/anthropics/skills",
+   "stars_week": 3478,
+   "stars_total": 202485,
+   "language": "Python",
+   "topics": [
+    "agent-skills"
+   ],
+   "description": "Public repository for Agent Skills",
+   "one_liner": null,
+   "tag": "coding-agent"
+  },
+  {
+   "rank": 6,
+   "repo": "kajisho5/ffmpeg-skill",
+   "url": "https://github.com/kajisho5/ffmpeg-skill",
+   "stars_week": 3016,
+   "stars_total": 12795,
+   "language": "Python",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "audio-processing",
+    "captions",
+    "claude-code",
+    "codex",
+    "coding-agent",
+    "cursor"
+   ],
+   "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No clou",
+   "one_liner": null,
+   "tag": "coding-agent"
+  },
+  {
+   "rank": 7,
+   "repo": "google-labs-code/stitch-skills",
+   "url": "https://github.com/google-labs-code/stitch-skills",
+   "stars_week": 2387,
+   "stars_total": 14535,
+   "language": "TypeScript",
+   "topics": [],
+   "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude C",
+   "one_liner": null,
+   "tag": "coding-agent"
+  },
+  {
+   "rank": 8,
+   "repo": "milind-soni/OpenMausBot",
+   "url": "https://github.com/milind-soni/OpenMausBot",
+   "stars_week": 2355,
+   "stars_total": 29182,
+   "language": "TypeScript",
+   "topics": [
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "computer-use",
+    "docker",
+    "electron",
+    "grok",
+    "grok-bot"
+   ],
+   "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
+   "one_liner": null,
+   "tag": "coding-agent"
+  },
+  {
+   "rank": 9,
+   "repo": "n8n-io/nod",
+   "url": "https://github.com/n8n-io/nod",
+   "stars_week": 2065,
+   "stars_total": 5374,
+   "language": "TypeScript",
+   "topics": [
+    "agents",
+    "ai-agent",
+    "ai-assistant",
+    "anthropic",
+    "automation",
+    "browser-automation",
+    "computer-use",
+    "electron"
+   ],
+   "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By ",
+   "one_liner": null,
+   "tag": "coding-agent"
+  },
+  {
+   "rank": 10,
+   "repo": "alibaba/open-code-review",
+   "url": "https://github.com/alibaba/open-code-review",
+   "stars_week": 1958,
+   "stars_total": 57340,
+   "language": "Go",
+   "topics": [
+    "agent",
+    "agent-skills",
+    "code-review",
+    "code-review-assistant",
+    "harness",
+    "repository-level-context"
+   ],
+   "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE,",
+   "one_liner": null,
+   "tag": "coding-agent"
+  }
+ ]
+}

@@ -111,11 +111,12 @@ def plan_cards(items):
         leftovers = []
     groups = [(tag, chunk) for tag, v in by_tag.items() for chunk in _chunks(sorted(v, key=lambda i: i["rank"]))]
     if leftovers:
-        if groups:
-            smallest = min(range(len(groups)), key=lambda n: len(groups[n][1]))
+        roomy = [n for n in range(len(groups)) if len(groups[n][1]) < GROUP_MAX]
+        if roomy:
+            smallest = min(roomy, key=lambda n: len(groups[n][1]))
             groups[smallest] = (groups[smallest][0], sorted(groups[smallest][1] + [leftovers[0]], key=lambda i: i["rank"]))
-        else:
-            groups = [(leftovers[0]["tag"], leftovers)]
+        else:  # every group is already full: a card of its own beats overflowing GROUP_MAX (which fails the weekly run)
+            groups.append((leftovers[0]["tag"], leftovers))
     seen = {}
     for tag, chunk in sorted(groups, key=lambda g: g[1][0]["rank"]):
         seen[tag] = seen.get(tag, 0) + 1

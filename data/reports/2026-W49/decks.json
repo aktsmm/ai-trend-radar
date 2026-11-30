@@ -1,0 +1,119 @@
+{
+  "inkling-2-mini": {
+    "overview": {
+      "takeaway": "Inkling 2 Mini は、手元で動かせる約 26B の小型オープンモデル。",
+      "stat": {"value": "100 万トークン", "label": "文脈の長さ"},
+      "steps": ["Ollama で入れる", "ollama run で起動", "コードや画像を渡す"],
+      "changes": ["32GB 以上の Mac や 1 枚の GPU で試せる", "RTX PRO 6000 で 190.6 tok/s の測定"],
+      "facts": [
+        {"k": "開発元", "v": "Thinking Machines"},
+        {"k": "規模", "v": "約 26B、中間 12 層を 3 回"},
+        {"k": "入力", "v": "テキストと画像"},
+        {"k": "ライセンス", "v": "Apache 2.0"}
+      ],
+      "refs": ["s1", "s2"]
+    },
+    "impact": {
+      "audience": "手元の PC や GPU で高性能なオープンモデルを試したい開発者",
+      "benefits": ["コーディングやツール利用向けの選択肢が手元に増える", "Apache 2.0 で、業務利用を検討しやすい"],
+      "how_to": ["ollama run inkling-2-mini を実行する", "高速化は vLLM nightly と投機的デコードを試す"],
+      "caveats": ["点数は発表の数字。自分の用途で確かめる", "速度は RTX PRO 6000 での測定で、環境で変わる"],
+      "terms": [
+        {"t": "MoE", "d": "一部の専門家だけを使うモデル構造"},
+        {"t": "投機的デコード", "d": "先に予想した語を検証し、生成を速くする方法"}
+      ],
+      "refs": ["s1", "s2"]
+    },
+    "sources": [
+      {"id": "s1", "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000", "publisher": "Hugging Face", "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb", "date": "2026-11-25"},
+      {"id": "s2", "title": "inkling-2-mini", "publisher": "Ollama", "url": "https://ollama.com/library/inkling-2-mini"}
+    ]
+  },
+  "ltx-2-5": {
+    "overview": {
+      "takeaway": "LTX-2.5 が AWS の Trainium3 で、10 秒の動画を 22〜23 秒で作れた。",
+      "stat": {"value": "22〜23 秒", "label": "10 秒の動画の生成時間"},
+      "steps": ["ショットを JSON で書く", "diffusers で生成", "つないで 1 本に"],
+      "changes": ["最初の動作版は 5 分 20 秒だった", "前のショットの絵から続けて作れる"],
+      "facts": [
+        {"k": "モデル", "v": "LTX-2.5(Lightricks)"},
+        {"k": "機器", "v": "Trainium3 の半分"},
+        {"k": "解像度", "v": "2048×1024、音付き"},
+        {"k": "ライブラリ", "v": "diffusers"}
+      ],
+      "refs": ["s1"]
+    },
+    "impact": {
+      "audience": "動画生成の基盤や AWS のチップに関心がある開発者",
+      "benefits": ["動画生成の処理時間の目安がつかめる", "ショット連結の方法とコードが公開されている"],
+      "how_to": ["dacorvo/video-generation のコードを見る", "ショットごとに長めの指示文を書く"],
+      "caveats": ["短期間の 1 人の実験で、Trainium3 の機器が前提", "LTX 側の速度の数字は測定条件が不明"],
+      "terms": [
+        {"t": "Trainium3", "d": "AWS が作った AI 用のチップ"},
+        {"t": "diffusers", "d": "画像や動画の生成モデルを動かす Hugging Face のライブラリ"}
+      ],
+      "refs": ["s1"]
+    },
+    "sources": [
+      {"id": "s1", "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5", "publisher": "Hugging Face", "url": "https://huggingface.co/blog/video-trainium3", "date": "2026-11-27"}
+    ]
+  },
+  "gh-zhouxiaoka-autoclip": {
+    "overview": {
+      "takeaway": "AutoClip は、長い動画から字幕付きの短い動画を作るオープンソースのアプリ。",
+      "stat": {"value": "5,298", "label": "今週の増加スター(GitHub Trending)"},
+      "steps": ["リンクか録画を入れる", "見どころを自動で選ぶ", "字幕付きで書き出す"],
+      "changes": ["字幕、表紙、投稿文まで自動で作る", "Ollama なら完全にオフラインで動く"],
+      "facts": [
+        {"k": "公開元", "v": "zhouxiaoka"},
+        {"k": "ライセンス", "v": "MIT"},
+        {"k": "対応", "v": "デスクトップ、CLI、MCP"},
+        {"k": "言語", "v": "Python"}
+      ],
+      "refs": ["s1"]
+    },
+    "impact": {
+      "audience": "動画を短くして発信したい人、編集を自動化したい開発者",
+      "benefits": ["月額なしで、手元で切り出しと書き出しができる", "エージェントから MCP で切り出しを頼める"],
+      "how_to": ["Releases から Mac か Windows 用を入れる", "または uvx autoclip-mcp を実行する"],
+      "caveats": ["スターは注目度で、品質や安全性の保証ではない", "クラウドの AI を使うなら API キーが要る"],
+      "terms": [
+        {"t": "MCP", "d": "AI が外部ツールにつながるための共通の決まり"},
+        {"t": "ローカルファースト", "d": "処理を自分の PC の中で行う考え方"}
+      ],
+      "refs": ["s1"]
+    },
+    "sources": [
+      {"id": "s1", "title": "zhouxiaoka/autoclip", "publisher": "GitHub", "url": "https://github.com/zhouxiaoka/autoclip"}
+    ]
+  },
+  "gh-mvanhorn-last30days-skill": {
+    "overview": {
+      "takeaway": "last30days は、直近 30 日の話題を多くの場から集めて要約するスキル。",
+      "stat": {"value": "4,898", "label": "今週の増加スター(GitHub Trending)"},
+      "steps": ["スキルを入れる", "話題を指定", "要約を読む"],
+      "changes": ["反応の数で情報を採点する", "Reddit や HN などは設定なしで使える"],
+      "facts": [
+        {"k": "公開元", "v": "mvanhorn"},
+        {"k": "種類", "v": "エージェント用スキル"},
+        {"k": "対応", "v": "Claude Code、Codex ほか"},
+        {"k": "言語", "v": "Python"}
+      ],
+      "refs": ["s1"]
+    },
+    "impact": {
+      "audience": "最新の話題を素早く調べたい人、調査を任せたい開発者",
+      "benefits": ["会議や商談の前に、直近 1 か月の動きを短時間で調べられる", "コミュニティの反応ごと情報を集められる"],
+      "how_to": ["Claude Code は /plugin marketplace add で入れる", "他は npx skills add mvanhorn/last30days-skill -g"],
+      "caveats": ["スターは注目度で、品質や安全性の保証ではない", "X などは API キーやログインが要り、権限は慎重に決める"],
+      "terms": [
+        {"t": "スキル", "d": "エージェントに手順を教える追加の機能"},
+        {"t": "Polymarket", "d": "出来事の結果にお金を賭ける予測市場"}
+      ],
+      "refs": ["s1"]
+    },
+    "sources": [
+      {"id": "s1", "title": "mvanhorn/last30days-skill", "publisher": "GitHub", "url": "https://github.com/mvanhorn/last30days-skill"}
+    ]
+  }
+}

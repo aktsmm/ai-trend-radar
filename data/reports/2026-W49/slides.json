@@ -1,0 +1,68 @@
+{
+  "inkling-2-mini": [
+    {
+      "title": "Inkling 2 Mini、手元で動く小型モデル",
+      "diagram_type": "infographic",
+      "icon": "chip",
+      "stat": {"value": "100 万トークン", "label": "文脈の長さ(約 26B パラメータ)"},
+      "steps": ["Ollama で入れる", "ollama run で起動", "コードや画像を渡す"],
+      "points": [
+        {"h": "何が起きた", "t": "Thinking Machines の小型オープンウェイトモデルが公開された"},
+        {"h": "何が変わる", "t": "32GB 以上の Mac や 1 枚の GPU で、長い文脈のモデルを試せる"},
+        {"h": "嬉しいこと", "t": "Apache 2.0 で、コーディングやツール利用に使える"},
+        {"h": "注意", "t": "点数や速度は発表と測定の数字。自分の環境で確かめる"}
+      ],
+      "official_url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
+      "source_date": "2026-11-25"
+    }
+  ],
+  "ltx-2-5": [
+    {
+      "title": "LTX-2.5 を Trainium3 で動画生成",
+      "diagram_type": "infographic",
+      "icon": "image",
+      "stat": {"value": "22〜23 秒", "label": "10 秒の動画(音付き)の生成時間"},
+      "steps": ["ショットを JSON で書く", "diffusers で生成", "つないで 1 本に"],
+      "points": [
+        {"h": "何が起きた", "t": "HF が LTX-2.5 を AWS の Trainium3 で動かした実験を公開した"},
+        {"h": "何が変わる", "t": "最初は 5 分 20 秒だった生成が、工夫で大きく短くなった"},
+        {"h": "嬉しいこと", "t": "前のショットの最後の絵から続ける方法で、同じ被写体の短編を作れる"},
+        {"h": "注意", "t": "短期間の 1 人の実験。Trainium3 の機器が前提"}
+      ],
+      "official_url": "https://huggingface.co/blog/video-trainium3",
+      "source_date": "2026-11-27"
+    }
+  ],
+  "gh-zhouxiaoka-autoclip": [
+    {
+      "title": "AutoClip、長い動画を短い動画に",
+      "diagram_type": "infographic",
+      "icon": "image",
+      "stat": {"value": "5,298", "label": "今週の増加スター(GitHub Trending)"},
+      "steps": ["リンクか録画を入れる", "見どころを自動で選ぶ", "字幕付きで書き出す"],
+      "points": [
+        {"h": "何が起きた", "t": "動画を短く切り出すオープンソースのアプリが急上昇した"},
+        {"h": "何が変わる", "t": "字幕、表紙、投稿文まで、手元で自動で作れる"},
+        {"h": "嬉しいこと", "t": "MIT ライセンスで月額なし。Ollama ならオフラインでも動く"},
+        {"h": "注意", "t": "スターは注目度で、品質や安全性の保証ではない"}
+      ],
+      "official_url": "https://github.com/zhouxiaoka/autoclip"
+    }
+  ],
+  "gh-mvanhorn-last30days-skill": [
+    {
+      "title": "last30days、直近 30 日の話題を調べる",
+      "diagram_type": "infographic",
+      "icon": "spark",
+      "stat": {"value": "4,898", "label": "今週の増加スター(GitHub Trending)"},
+      "steps": ["スキルを入れる", "話題を指定", "要約を読む"],
+      "points": [
+        {"h": "何が起きた", "t": "多くの情報源を調べるエージェント用スキルが急上昇した"},
+        {"h": "何が変わる", "t": "Reddit や HN などの反応を、1 つの要約で読める"},
+        {"h": "嬉しいこと", "t": "Reddit、HN、GitHub などは設定なしで使える"},
+        {"h": "注意", "t": "スターは注目度で、品質や安全性の保証ではない"}
+      ],
+      "official_url": "https://github.com/mvanhorn/last30days-skill"
+    }
+  ]
+}

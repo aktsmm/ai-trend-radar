@@ -1,0 +1,127 @@
+{
+  "week": "2026-W49",
+  "selected_on": "2026-11-30",
+  "selection_policy": "候補6件のうち、一次情報の本文を確認できた4件(model 2 / github-trending 2)を掲載。bonsai-2 は開発元 Prism ML のページを取得できず、Claude-BugHunter は攻撃的セキュリティ用のため見送り。",
+  "entities": {
+    "inkling-2-mini": {
+      "selection_reason": "model 代表。Thinking Machines の小型オープンウェイトモデル Inkling 2 Mini を、Hugging Face が 1 枚の GPU での高速化事例として公開し、Ollama でも配布が始まった。",
+      "verification_status": "partially_verified",
+      "official_urls": [
+        "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
+        "https://ollama.com/library/inkling-2-mini"
+      ],
+      "display": "Thinking Machines Inkling 2 Mini",
+      "checks": [
+        {
+          "mcp_name": "page-capture",
+          "tool": "fetch",
+          "query": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
+          "evidence_urls": [
+            "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb"
+          ],
+          "evidence_published_at": "2026-11-25",
+          "result": "約 26B パラメータ、100 万トークンの文脈、層を繰り返す MoE 構造、vLLM と投機的デコードで単一ユーザーの生成が 136 から 190.6 tok/s になった測定を確認(開発元のページではなく Hugging Face の記事)",
+          "retrieved_at": "2026-11-30T17:20:00+09:00"
+        },
+        {
+          "mcp_name": "page-capture",
+          "tool": "fetch",
+          "query": "ollama inkling-2-mini",
+          "evidence_urls": [
+            "https://ollama.com/library/inkling-2-mini"
+          ],
+          "evidence_published_at": null,
+          "result": "Apache 2.0、32GB 以上の Mac で動くこと、コーディングやツール利用の発表ベンチマーク、ollama run での起動方法を確認",
+          "retrieved_at": "2026-11-30T17:20:00+09:00"
+        }
+      ]
+    },
+    "ltx-2-5": {
+      "selection_reason": "model 代表。Hugging Face が、Lightricks の動画・音声生成モデル LTX-2.5 を AWS の Trainium3 で動かし、10 秒の動画を 22〜23 秒で作った実験を公開した。",
+      "verification_status": "partially_verified",
+      "official_urls": [
+        "https://huggingface.co/blog/video-trainium3"
+      ],
+      "display": "LTX-2.5 on Trainium3",
+      "checks": [
+        {
+          "mcp_name": "page-capture",
+          "tool": "fetch",
+          "query": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+          "evidence_urls": [
+            "https://huggingface.co/blog/video-trainium3"
+          ],
+          "evidence_published_at": "2026-11-27",
+          "result": "trn3.48xlarge の半分で 2048×1024 の 10 秒クリップ(音付き)が 22〜23 秒、最初の動作版は 5 分 20 秒だったこと、diffusers と複数ショットの連結の仕組みを確認(Lightricks 自身のページは未確認)",
+          "retrieved_at": "2026-11-30T17:20:00+09:00"
+        }
+      ]
+    },
+    "gh-zhouxiaoka-autoclip": {
+      "selection_reason": "GitHub 急上昇のリポジトリ。動画や配信の録画から、字幕付きの短い動画を自動で作るオープンソースのデスクトップアプリ。",
+      "verification_status": "partially_verified",
+      "category": "github-trending",
+      "kind": "repo",
+      "display": "zhouxiaoka/autoclip",
+      "official_urls": [
+        "https://github.com/zhouxiaoka/autoclip"
+      ],
+      "checks": [
+        {
+          "mcp_name": "page-capture",
+          "tool": "fetch",
+          "query": "zhouxiaoka/autoclip README",
+          "evidence_urls": [
+            "https://github.com/zhouxiaoka/autoclip"
+          ],
+          "result": "MIT ライセンス、手元で切り出しと書き出しを行うこと、Ollama や LM Studio での完全オフライン実行、MCP と CLI、デスクトップ版の導入手順を README で確認",
+          "retrieved_at": "2026-11-30T17:20:00+09:00"
+        }
+      ]
+    },
+    "gh-mvanhorn-last30days-skill": {
+      "selection_reason": "GitHub 急上昇のリポジトリ。Reddit や X、YouTube などを横断して直近 30 日の話題を調べ、要約を作る AI エージェント用スキル。",
+      "verification_status": "partially_verified",
+      "category": "github-trending",
+      "kind": "repo",
+      "display": "last30days-skill",
+      "official_urls": [
+        "https://github.com/mvanhorn/last30days-skill"
+      ],
+      "checks": [
+        {
+          "mcp_name": "page-capture",
+          "tool": "fetch",
+          "query": "mvanhorn/last30days-skill README",
+          "evidence_urls": [
+            "https://github.com/mvanhorn/last30days-skill"
+          ],
+          "result": "調べる情報源の一覧、Claude Code などへの導入コマンド、設定なしで使える範囲と API キーなどが要る範囲を README で確認",
+          "retrieved_at": "2026-11-30T17:20:00+09:00"
+        }
+      ]
+    }
+  },
+  "url_checks": {
+    "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb": {
+      "status": 200,
+      "checked_at": "2026-11-30T08:16:25.934946+00:00"
+    },
+    "https://ollama.com/library/inkling-2-mini": {
+      "status": 200,
+      "checked_at": "2026-11-30T08:16:26.211222+00:00"
+    },
+    "https://huggingface.co/blog/video-trainium3": {
+      "status": 200,
+      "checked_at": "2026-11-30T08:16:26.467629+00:00"
+    },
+    "https://github.com/zhouxiaoka/autoclip": {
+      "status": 200,
+      "checked_at": "2026-11-30T08:16:28.302795+00:00"
+    },
+    "https://github.com/mvanhorn/last30days-skill": {
+      "status": 200,
+      "checked_at": "2026-11-30T08:16:28.412119+00:00"
+    }
+  }
+}

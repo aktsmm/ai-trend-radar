@@ -1,0 +1,26 @@
+[
+  {
+    "term": "CLI",
+    "kind": "基礎",
+    "short": "文字の命令で操作するアプリの形",
+    "explain": "画面のボタンではなく、ターミナルに命令を打って操作する方式。手順を自動化しやすく、AI エージェントやスクリプトからも呼び出せる。",
+    "entity": "gh-zhouxiaoka-autoclip",
+    "ref": "https://github.com/zhouxiaoka/autoclip"
+  },
+  {
+    "term": "ローカルファースト",
+    "kind": "基礎",
+    "short": "処理や保存をまず自分の PC で行う考え方",
+    "explain": "データをクラウドに送らず、手元の PC で処理する設計の考え方。通信や月額の費用を抑えやすく、情報が外に出にくい。",
+    "entity": "gh-zhouxiaoka-autoclip",
+    "ref": "https://github.com/zhouxiaoka/autoclip"
+  },
+  {
+    "term": "予測市場",
+    "kind": "仕組み",
+    "short": "出来事の結果に賭けて確率を見る市場",
+    "explain": "選挙や発売など将来の出来事に、お金を賭けて売買する市場。取引の値段が参加者の見込みの確率として読めるため、予測の材料に使われる。",
+    "entity": "gh-mvanhorn-last30days-skill",
+    "ref": "https://github.com/mvanhorn/last30days-skill"
+  }
+]

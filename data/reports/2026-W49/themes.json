@@ -1,0 +1,40 @@
+[
+  {
+    "id": "models-on-own-hardware",
+    "title": "手元や特定のチップで動かす実験",
+    "confidence": "low",
+    "summary": "Inkling 2 Mini と LTX-2.5 の 2 件で、モデルをどの機器でどれだけ速く動かせるかを測る記事が目立った。",
+    "background": [
+      "Hugging Face の記事が、RTX PRO 6000 と Trainium3 という別々の機器での速度を示している。",
+      "モデルの性能だけでなく、動かす機器の選択に関心が移っているのかもしれない(見立て)。"
+    ],
+    "entities": ["inkling-2-mini", "ltx-2-5"],
+    "signals": [
+      {"entity": "inkling-2-mini", "note": "RTX PRO 6000 1 枚で単一ユーザーの生成が 136 から 190.6 tok/s になった"},
+      {"entity": "ltx-2-5", "note": "Trainium3 の半分で 10 秒の動画を 22〜23 秒で生成した"}
+    ],
+    "refs": [
+      "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
+      "https://huggingface.co/blog/video-trainium3"
+    ]
+  },
+  {
+    "id": "agent-tools-for-work",
+    "title": "エージェントに任せる作業の道具",
+    "confidence": "low",
+    "summary": "AutoClip と last30days が、動画の切り出しや調査といった作業をエージェントや手元のアプリに任せる道具として GitHub で急上昇した。",
+    "background": [
+      "AutoClip は MCP と CLI を備え、last30days は多くのエージェントに入れられるスキルである。",
+      "決まった作業を AI に任せたい需要が背景にあるかもしれない(見立て)。"
+    ],
+    "entities": ["gh-zhouxiaoka-autoclip", "gh-mvanhorn-last30days-skill"],
+    "signals": [
+      {"entity": "gh-zhouxiaoka-autoclip", "note": "AI エージェントから使うための MCP と CLI がある"},
+      {"entity": "gh-mvanhorn-last30days-skill", "note": "Claude Code、Codex、Cursor など多くのエージェントに入れられる"}
+    ],
+    "refs": [
+      "https://github.com/zhouxiaoka/autoclip",
+      "https://github.com/mvanhorn/last30days-skill"
+    ]
+  }
+]

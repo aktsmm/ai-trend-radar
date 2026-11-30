@@ -126,3 +126,22 @@ jobs:
           elif [ -n "$open" ]; then
             gh issue close -R "$REPO" "$open" --comment "radar が回復しました。"
           fi
+      - name: Weekly report freshness (the daily run succeeds without the weekly step, so a stuck report is invisible to the radar checks above)
+        env:
+          MAX_REPORT_HOURS: "130"   # reports run Mon and Thu 00:30 JST (gaps of 3 and 4 days); allow a late schedule
+        run: |
+          want=$(gh api "repos/$REPO/contents/data/trends.json" -H "Accept: application/vnd.github.raw" --jq '.last_successful_report_at' 2>/dev/null || true)
+          title="[watchdog] 週次レポートが更新されていません"
+          open=$(gh issue list -R "$REPO" --state open --search "\"$title\" in:title" --json number --jq '.[0].number // empty')
+          if [ -z "$want" ]; then echo "last_successful_report_at unreadable; skipping"; exit 0; fi
+          age_h=$(( ($(date +%s) - $(date -d "$want" +%s)) / 3600 ))
+          echo "last weekly report ${want} (${age_h} h ago)"
+          if [ "$age_h" -gt "$MAX_REPORT_HOURS" ]; then
+            read last_concl last_status < <(gh run list -R "$REPO" --workflow radar.yml --limit 1 --json conclusion,status --jq '.[0] | "\(.conclusion // "none") \(.status)"')
+            # a dropped schedule is worth one dispatch; a run that failed on its own would only fail again, so that is left to the issue
+            if [ "$last_status" = "completed" ] && [ "$last_concl" != "failure" ]; then echo "re-dispatching radar to produce the missed weekly report"; gh workflow run radar.yml -R "$REPO" || true; fi
+            body=$(printf "最後の週次レポート生成: %s(%s 時間前、上限 %s 時間)。radar の日次実行は成功していても、週次工程が失敗またはスキップされ続けている可能性があります。\n\n直近の radar 実行: %s/%s\nActions の radar(Weekly report 工程)のログを確認してください。\n" "$want" "$age_h" "$MAX_REPORT_HOURS" "$last_concl" "$last_status")
+            [ -z "$open" ] && { gh issue create -R "$REPO" --title "$title" --body "$body" || true; } || echo "issue #$open already open"
+          elif [ -n "$open" ]; then
+            gh issue close -R "$REPO" "$open" --comment "週次レポートが更新されました。"
+          fi

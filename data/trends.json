@@ -1041,12 +1041,46 @@
    ],
    "official_urls": [
     "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
-    "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-    "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF"
+    "https://ollama.com/library/inkling-2-mini"
    ],
    "official_verified": true,
    "summary": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000 ― Thinking Machines&#39; small open-weights model: 26B parameters, 5.4B active, with looped layers for more comp。7ソースで言及(代表: 「thinkingmachines/Inkling-2-Mini」)",
-   "slides": [],
+   "slides": [
+    {
+     "title": "Inkling 2 Mini、手元で動く小型モデル",
+     "diagram_type": "infographic",
+     "icon": "chip",
+     "stat": {
+      "value": "100 万トークン",
+      "label": "文脈の長さ(約 26B パラメータ)"
+     },
+     "steps": [
+      "Ollama で入れる",
+      "ollama run で起動",
+      "コードや画像を渡す"
+     ],
+     "points": [
+      {
+       "h": "何が起きた",
+       "t": "Thinking Machines の小型オープンウェイトモデルが公開された"
+      },
+      {
+       "h": "何が変わる",
+       "t": "32GB 以上の Mac や 1 枚の GPU で、長い文脈のモデルを試せる"
+      },
+      {
+       "h": "嬉しいこと",
+       "t": "Apache 2.0 で、コーディングやツール利用に使える"
+      },
+      {
+       "h": "注意",
+       "t": "点数や速度は発表と測定の数字。自分の環境で確かめる"
+      }
+     ],
+     "official_url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
+     "source_date": "2026-11-25"
+    }
+   ],
    "score_breakdown": {
     "hf_models": 1.5,
     "github_new": 0.175,
@@ -1084,10 +1118,34 @@
    "resolved_repo": null,
    "trend_label": "rising",
    "x_posts": [],
-   "display": "Inkling-2-Mini",
+   "display": "Thinking Machines Inkling 2 Mini",
    "verification": {
-    "status": "unverified",
-    "checks": []
+    "status": "partially_verified",
+    "checks": [
+     {
+      "mcp_name": "page-capture",
+      "tool": "fetch",
+      "query": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
+      "evidence_urls": [
+       "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb"
+      ],
+      "evidence_published_at": "2026-11-25",
+      "result": "約 26B パラメータ、100 万トークンの文脈、層を繰り返す MoE 構造、vLLM と投機的デコードで単一ユーザーの生成が 136 から 190.6 tok/s になった測定を確認(開発元のページではなく Hugging Face の記事)",
+      "retrieved_at": "2026-11-30T17:20:00+09:00"
+     },
+     {
+      "mcp_name": "page-capture",
+      "tool": "fetch",
+      "query": "ollama inkling-2-mini",
+      "evidence_urls": [
+       "https://ollama.com/library/inkling-2-mini"
+      ],
+      "evidence_published_at": null,
+      "result": "Apache 2.0、32GB 以上の Mac で動くこと、コーディングやツール利用の発表ベンチマーク、ollama run での起動方法を確認",
+      "retrieved_at": "2026-11-30T17:20:00+09:00"
+     }
+    ],
+    "selection_reason": "model 代表。Thinking Machines の小型オープンウェイトモデル Inkling 2 Mini を、Hugging Face が 1 枚の GPU での高速化事例として公開し、Ollama でも配布が始まった。"
    },
    "jp_reactions": [
     {
@@ -1102,7 +1160,122 @@
      "url": "https://gigazine.net/news/20261124-inkling-2-mini/",
      "date": "2026-11-24"
     }
-   ]
+   ],
+   "url_checks": {
+    "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb": {
+     "status": 200,
+     "checked_at": "2026-11-30T16:00:48.341301+00:00"
+    },
+    "https://ollama.com/library/inkling-2-mini": {
+     "status": 200,
+     "checked_at": "2026-11-30T16:00:48.341301+00:00"
+    }
+   },
+   "digest": {
+    "summary": [
+     "Thinking Machines の小型オープンウェイトモデル Inkling 2 Mini が公開された。約 26B パラメータで、画像も入力でき、文脈の長さは 100 万トークン。",
+     "中間の 12 層を 3 回繰り返して使う MoE 構造で、1 つの単語に対して 48 層ぶんの計算をする。ライセンスは Apache 2.0 と書かれている。",
+     "Hugging Face は、RTX PRO 6000 1 枚で vLLM と投機的デコードを使い、単一ユーザーの生成速度を 136 から 190.6 tok/s に上げた測定を公開した。"
+    ],
+    "why_trending": "Hugging Face の記事、Ollama、Hacker News、dev.to で同時に話題になり、手元で動かす例が相次いだ。",
+    "what_changes": [
+     "32GB 以上の Mac や 1 枚の GPU で、100 万トークンの文脈を扱うモデルを試せる",
+     "ollama run inkling-2-mini で、すぐに起動できる"
+    ],
+    "benefits": [
+     "コーディングやツール利用の用途で、手元に置ける選択肢が増える",
+     "Apache 2.0 のため、業務での利用を検討しやすい"
+    ],
+    "caveats": [
+     "ベンチマークの点数は Ollama のページにある発表の数字で、自分の用途で確かめる",
+     "速度の数字は RTX PRO 6000 での測定で、環境が違えば変わる。開発元のページは未確認"
+    ],
+    "audience": "手元の PC や GPU で高性能なオープンモデルを試したい開発者"
+   },
+   "deck": {
+    "overview": {
+     "takeaway": "Inkling 2 Mini は、手元で動かせる約 26B の小型オープンモデル。",
+     "stat": {
+      "value": "100 万トークン",
+      "label": "文脈の長さ"
+     },
+     "steps": [
+      "Ollama で入れる",
+      "ollama run で起動",
+      "コードや画像を渡す"
+     ],
+     "changes": [
+      "32GB 以上の Mac や 1 枚の GPU で試せる",
+      "RTX PRO 6000 で 190.6 tok/s の測定"
+     ],
+     "facts": [
+      {
+       "k": "開発元",
+       "v": "Thinking Machines"
+      },
+      {
+       "k": "規模",
+       "v": "約 26B、中間 12 層を 3 回"
+      },
+      {
+       "k": "入力",
+       "v": "テキストと画像"
+      },
+      {
+       "k": "ライセンス",
+       "v": "Apache 2.0"
+      }
+     ],
+     "refs": [
+      "s1",
+      "s2"
+     ]
+    },
+    "impact": {
+     "audience": "手元の PC や GPU で高性能なオープンモデルを試したい開発者",
+     "benefits": [
+      "コーディングやツール利用向けの選択肢が手元に増える",
+      "Apache 2.0 で、業務利用を検討しやすい"
+     ],
+     "how_to": [
+      "ollama run inkling-2-mini を実行する",
+      "高速化は vLLM nightly と投機的デコードを試す"
+     ],
+     "caveats": [
+      "点数は発表の数字。自分の用途で確かめる",
+      "速度は RTX PRO 6000 での測定で、環境で変わる"
+     ],
+     "terms": [
+      {
+       "t": "MoE",
+       "d": "一部の専門家だけを使うモデル構造"
+      },
+      {
+       "t": "投機的デコード",
+       "d": "先に予想した語を検証し、生成を速くする方法"
+      }
+     ],
+     "refs": [
+      "s1",
+      "s2"
+     ]
+    },
+    "sources": [
+     {
+      "id": "s1",
+      "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
+      "publisher": "Hugging Face",
+      "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
+      "date": "2026-11-25"
+     },
+     {
+      "id": "s2",
+      "title": "inkling-2-mini",
+      "publisher": "Ollama",
+      "url": "https://ollama.com/library/inkling-2-mini"
+     }
+    ]
+   }
   },
   {
    "rank": 4,
@@ -2619,12 +2792,46 @@
     }
    ],
    "official_urls": [
-    "https://huggingface.co/blog/video-trainium3",
-    "https://huggingface.co/Lightricks/LTX-2.5"
+    "https://huggingface.co/blog/video-trainium3"
    ],
    "official_verified": true,
    "summary": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5。2ソースで言及(代表: 「Lightricks/LTX-2.5」)",
-   "slides": [],
+   "slides": [
+    {
+     "title": "LTX-2.5 を Trainium3 で動画生成",
+     "diagram_type": "infographic",
+     "icon": "image",
+     "stat": {
+      "value": "22〜23 秒",
+      "label": "10 秒の動画(音付き)の生成時間"
+     },
+     "steps": [
+      "ショットを JSON で書く",
+      "diffusers で生成",
+      "つないで 1 本に"
+     ],
+     "points": [
+      {
+       "h": "何が起きた",
+       "t": "HF が LTX-2.5 を AWS の Trainium3 で動かした実験を公開した"
+      },
+      {
+       "h": "何が変わる",
+       "t": "最初は 5 分 20 秒だった生成が、工夫で大きく短くなった"
+      },
+      {
+       "h": "嬉しいこと",
+       "t": "前のショットの最後の絵から続ける方法で、同じ被写体の短編を作れる"
+      },
+      {
+       "h": "注意",
+       "t": "短期間の 1 人の実験。Trainium3 の機器が前提"
+      }
+     ],
+     "official_url": "https://huggingface.co/blog/video-trainium3",
+     "source_date": "2026-11-27"
+    }
+   ],
    "score_breakdown": {
     "hf_models": 0.817,
     "official": 0.8
@@ -2644,12 +2851,128 @@
    "resolved_repo": null,
    "trend_label": "rising",
    "x_posts": [],
-   "display": "LTX-2.5",
+   "display": "LTX-2.5 on Trainium3",
    "verification": {
-    "status": "unverified",
-    "checks": []
+    "status": "partially_verified",
+    "checks": [
+     {
+      "mcp_name": "page-capture",
+      "tool": "fetch",
+      "query": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+      "evidence_urls": [
+       "https://huggingface.co/blog/video-trainium3"
+      ],
+      "evidence_published_at": "2026-11-27",
+      "result": "trn3.48xlarge の半分で 2048×1024 の 10 秒クリップ(音付き)が 22〜23 秒、最初の動作版は 5 分 20 秒だったこと、diffusers と複数ショットの連結の仕組みを確認(Lightricks 自身のページは未確認)",
+      "retrieved_at": "2026-11-30T17:20:00+09:00"
+     }
+    ],
+    "selection_reason": "model 代表。Hugging Face が、Lightricks の動画・音声生成モデル LTX-2.5 を AWS の Trainium3 で動かし、10 秒の動画を 22〜23 秒で作った実験を公開した。"
    },
-   "jp_reactions": []
+   "jp_reactions": [],
+   "url_checks": {
+    "https://huggingface.co/blog/video-trainium3": {
+     "status": 200,
+     "checked_at": "2026-11-30T16:00:48.341301+00:00"
+    }
+   },
+   "digest": {
+    "summary": [
+     "Hugging Face が、Lightricks の動画と音声を同時に作るモデル LTX-2.5 を、AWS の Trainium3 マシンで動かした実験を公開した。",
+     "マシンの半分を使い、2048×1024 の 10 秒の動画(音付き)を、モデルを読み込んだ後 22〜23 秒で作れた。最初に動いた版は 5 分 20 秒だった。",
+     "台本のように、ショットごとの指示を並べた JSON から短い映画を作り、前後のショットをつなぐ手順も紹介している。"
+    ],
+    "why_trending": "AWS の新しい AI チップ上で、動画生成が実用的な速さになった例として注目された。",
+    "what_changes": [
+     "Trainium3 でも diffusers を使って動画生成を試せることが示された",
+     "ショットを連結して、同じ被写体の短編を作る方法が分かる"
+    ],
+    "benefits": [
+     "動画生成の処理時間の目安がつかめる",
+     "コードは dacorvo/video-generation で公開されている"
+    ],
+    "caveats": [
+     "短期間の 1 人の実験で、Trainium3 の機器を借りた環境が前提",
+     "LTX 側の速度の数字は LTX の発表で、測定条件は書かれていない"
+    ],
+    "audience": "動画生成の基盤や AWS のチップに関心がある開発者"
+   },
+   "deck": {
+    "overview": {
+     "takeaway": "LTX-2.5 が AWS の Trainium3 で、10 秒の動画を 22〜23 秒で作れた。",
+     "stat": {
+      "value": "22〜23 秒",
+      "label": "10 秒の動画の生成時間"
+     },
+     "steps": [
+      "ショットを JSON で書く",
+      "diffusers で生成",
+      "つないで 1 本に"
+     ],
+     "changes": [
+      "最初の動作版は 5 分 20 秒だった",
+      "前のショットの絵から続けて作れる"
+     ],
+     "facts": [
+      {
+       "k": "モデル",
+       "v": "LTX-2.5(Lightricks)"
+      },
+      {
+       "k": "機器",
+       "v": "Trainium3 の半分"
+      },
+      {
+       "k": "解像度",
+       "v": "2048×1024、音付き"
+      },
+      {
+       "k": "ライブラリ",
+       "v": "diffusers"
+      }
+     ],
+     "refs": [
+      "s1"
+     ]
+    },
+    "impact": {
+     "audience": "動画生成の基盤や AWS のチップに関心がある開発者",
+     "benefits": [
+      "動画生成の処理時間の目安がつかめる",
+      "ショット連結の方法とコードが公開されている"
+     ],
+     "how_to": [
+      "dacorvo/video-generation のコードを見る",
+      "ショットごとに長めの指示文を書く"
+     ],
+     "caveats": [
+      "短期間の 1 人の実験で、Trainium3 の機器が前提",
+      "LTX 側の速度の数字は測定条件が不明"
+     ],
+     "terms": [
+      {
+       "t": "Trainium3",
+       "d": "AWS が作った AI 用のチップ"
+      },
+      {
+       "t": "diffusers",
+       "d": "画像や動画の生成モデルを動かす Hugging Face のライブラリ"
+      }
+     ],
+     "refs": [
+      "s1"
+     ]
+    },
+    "sources": [
+     {
+      "id": "s1",
+      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+      "publisher": "Hugging Face",
+      "url": "https://huggingface.co/blog/video-trainium3",
+      "date": "2026-11-27"
+     }
+    ]
+   }
   },
   {
    "rank": 16,
@@ -3232,9 +3555,43 @@
    "official_urls": [
     "https://github.com/zhouxiaoka/autoclip"
    ],
-   "official_verified": false,
+   "official_verified": true,
    "summary": "GitHub 急上昇(週間): zhouxiaoka/autoclip(+5,298★): AutoClip｜The open-source OpusClip alternative — local-first ",
-   "slides": [],
+   "slides": [
+    {
+     "title": "AutoClip、長い動画を短い動画に",
+     "diagram_type": "infographic",
+     "icon": "image",
+     "stat": {
+      "value": "5,298",
+      "label": "今週の増加スター(GitHub Trending)"
+     },
+     "steps": [
+      "リンクか録画を入れる",
+      "見どころを自動で選ぶ",
+      "字幕付きで書き出す"
+     ],
+     "points": [
+      {
+       "h": "何が起きた",
+       "t": "動画を短く切り出すオープンソースのアプリが急上昇した"
+      },
+      {
+       "h": "何が変わる",
+       "t": "字幕、表紙、投稿文まで、手元で自動で作れる"
+      },
+      {
+       "h": "嬉しいこと",
+       "t": "MIT ライセンスで月額なし。Ollama ならオフラインでも動く"
+      },
+      {
+       "h": "注意",
+       "t": "スターは注目度で、品質や安全性の保証ではない"
+      }
+     ],
+     "official_url": "https://github.com/zhouxiaoka/autoclip"
+    }
+   ],
    "score_breakdown": {
     "github_trending": 5298.0
    },
@@ -3261,12 +3618,126 @@
      "language": "Python"
     }
    ],
-   "display": "autoclip",
+   "display": "zhouxiaoka/autoclip",
    "verification": {
-    "status": "unverified",
-    "checks": []
+    "status": "partially_verified",
+    "checks": [
+     {
+      "mcp_name": "page-capture",
+      "tool": "fetch",
+      "query": "zhouxiaoka/autoclip README",
+      "evidence_urls": [
+       "https://github.com/zhouxiaoka/autoclip"
+      ],
+      "result": "MIT ライセンス、手元で切り出しと書き出しを行うこと、Ollama や LM Studio での完全オフライン実行、MCP と CLI、デスクトップ版の導入手順を README で確認",
+      "retrieved_at": "2026-11-30T17:20:00+09:00"
+     }
+    ],
+    "selection_reason": "GitHub 急上昇のリポジトリ。動画や配信の録画から、字幕付きの短い動画を自動で作るオープンソースのデスクトップアプリ。"
    },
-   "jp_reactions": []
+   "jp_reactions": [],
+   "url_checks": {
+    "https://github.com/zhouxiaoka/autoclip": {
+     "status": 200,
+     "checked_at": "2026-11-30T16:00:48.341301+00:00"
+    }
+   },
+   "digest": {
+    "summary": [
+     "AutoClip は、動画のリンクやファイル、配信の録画から、見どころを見つけて字幕付きの縦型動画などを自動で作るオープンソースのアプリ。",
+     "切り出しと書き出しは自分の PC で行い、Ollama や LM Studio と Whisper などを使えば、完全にオフラインで動かせると説明されている。",
+     "AI エージェントから使うための MCP と CLI もある。MIT ライセンス。"
+    ],
+    "why_trending": "有料サービス OpusClip の代わりになるオープンソースとして、GitHub Trending で急に伸びた。",
+    "what_changes": [
+     "長い動画から短い動画を作る作業を、月額なしで自動化できる",
+     "Claude Code などのエージェントから、動画の切り出しを頼める"
+    ],
+    "benefits": [
+     "字幕、表紙、投稿用の文章まで 1 つのアプリで作れる",
+     "動画をアップロードする待ち行列がなく、手元で完結する"
+    ],
+    "caveats": [
+     "今週の増加スター 5,298(GitHub Trending)は注目度で、品質や安全性の保証ではない",
+     "クラウドの AI を使う場合は API キーが要る。元の動画の著作権は元の作者にある"
+    ],
+    "audience": "ポッドキャストや配信を短い動画にして発信したい人、動画編集を自動化したい開発者"
+   },
+   "deck": {
+    "overview": {
+     "takeaway": "AutoClip は、長い動画から字幕付きの短い動画を作るオープンソースのアプリ。",
+     "stat": {
+      "value": "5,298",
+      "label": "今週の増加スター(GitHub Trending)"
+     },
+     "steps": [
+      "リンクか録画を入れる",
+      "見どころを自動で選ぶ",
+      "字幕付きで書き出す"
+     ],
+     "changes": [
+      "字幕、表紙、投稿文まで自動で作る",
+      "Ollama なら完全にオフラインで動く"
+     ],
+     "facts": [
+      {
+       "k": "公開元",
+       "v": "zhouxiaoka"
+      },
+      {
+       "k": "ライセンス",
+       "v": "MIT"
+      },
+      {
+       "k": "対応",
+       "v": "デスクトップ、CLI、MCP"
+      },
+      {
+       "k": "言語",
+       "v": "Python"
+      }
+     ],
+     "refs": [
+      "s1"
+     ]
+    },
+    "impact": {
+     "audience": "動画を短くして発信したい人、編集を自動化したい開発者",
+     "benefits": [
+      "月額なしで、手元で切り出しと書き出しができる",
+      "エージェントから MCP で切り出しを頼める"
+     ],
+     "how_to": [
+      "Releases から Mac か Windows 用を入れる",
+      "または uvx autoclip-mcp を実行する"
+     ],
+     "caveats": [
+      "スターは注目度で、品質や安全性の保証ではない",
+      "クラウドの AI を使うなら API キーが要る"
+     ],
+     "terms": [
+      {
+       "t": "MCP",
+       "d": "AI が外部ツールにつながるための共通の決まり"
+      },
+      {
+       "t": "ローカルファースト",
+       "d": "処理を自分の PC の中で行う考え方"
+      }
+     ],
+     "refs": [
+      "s1"
+     ]
+    },
+    "sources": [
+     {
+      "id": "s1",
+      "title": "zhouxiaoka/autoclip",
+      "publisher": "GitHub",
+      "url": "https://github.com/zhouxiaoka/autoclip"
+     }
+    ]
+   }
   },
   {
    "rank": 23,
@@ -3313,9 +3784,43 @@
    "official_urls": [
     "https://github.com/mvanhorn/last30days-skill"
    ],
-   "official_verified": false,
+   "official_verified": true,
    "summary": "GitHub 急上昇(週間): mvanhorn/last30days-skill(+4,898★): AI agent skill that researches any topic across Reddit, X, Y",
-   "slides": [],
+   "slides": [
+    {
+     "title": "last30days、直近 30 日の話題を調べる",
+     "diagram_type": "infographic",
+     "icon": "spark",
+     "stat": {
+      "value": "4,898",
+      "label": "今週の増加スター(GitHub Trending)"
+     },
+     "steps": [
+      "スキルを入れる",
+      "話題を指定",
+      "要約を読む"
+     ],
+     "points": [
+      {
+       "h": "何が起きた",
+       "t": "多くの情報源を調べるエージェント用スキルが急上昇した"
+      },
+      {
+       "h": "何が変わる",
+       "t": "Reddit や HN などの反応を、1 つの要約で読める"
+      },
+      {
+       "h": "嬉しいこと",
+       "t": "Reddit、HN、GitHub などは設定なしで使える"
+      },
+      {
+       "h": "注意",
+       "t": "スターは注目度で、品質や安全性の保証ではない"
+      }
+     ],
+     "official_url": "https://github.com/mvanhorn/last30days-skill"
+    }
+   ],
    "score_breakdown": {
     "github_trending": 4898.0
    },
@@ -3344,8 +3849,20 @@
    ],
    "display": "last30days-skill",
    "verification": {
-    "status": "unverified",
-    "checks": []
+    "status": "partially_verified",
+    "checks": [
+     {
+      "mcp_name": "page-capture",
+      "tool": "fetch",
+      "query": "mvanhorn/last30days-skill README",
+      "evidence_urls": [
+       "https://github.com/mvanhorn/last30days-skill"
+      ],
+      "result": "調べる情報源の一覧、Claude Code などへの導入コマンド、設定なしで使える範囲と API キーなどが要る範囲を README で確認",
+      "retrieved_at": "2026-11-30T17:20:00+09:00"
+     }
+    ],
+    "selection_reason": "GitHub 急上昇のリポジトリ。Reddit や X、YouTube などを横断して直近 30 日の話題を調べ、要約を作る AI エージェント用スキル。"
    },
    "jp_reactions": [
     {
@@ -3354,7 +3871,109 @@
      "url": "https://zenn.dev/hariverselabs/articles/b71027e7349b40",
      "date": "2026-11-30"
     }
-   ]
+   ],
+   "url_checks": {
+    "https://github.com/mvanhorn/last30days-skill": {
+     "status": 200,
+     "checked_at": "2026-11-30T16:00:48.341301+00:00"
+    }
+   },
+   "digest": {
+    "summary": [
+     "last30days は、Reddit、X、YouTube、Hacker News、Polymarket などを並行して調べ、直近 30 日の話題を 1 つの要約にまとめる AI エージェント用スキル。",
+     "反応の数(upvote、いいね、賭け市場のオッズなど)で情報を採点し、編集者ではなく人々の関心を基準にすると説明されている。",
+     "Claude Code のほか、Codex、Cursor、Gemini CLI など多くのエージェントに入れられる。"
+    ],
+    "why_trending": "エージェントに最新の話題を調べさせる道具として、GitHub Trending で大きく伸びた。",
+    "what_changes": [
+     "会議や商談の前に、相手や会社の直近 1 か月の動きを短時間で調べられる",
+     "新しいツールの情報を、コミュニティの反応ごと集められる"
+    ],
+    "benefits": [
+     "Reddit、HN、Polymarket、GitHub は設定なしで使えると書かれている",
+     "対応エージェントなら、1 つのコマンドで導入できる"
+    ],
+    "caveats": [
+     "今週の増加スター 4,898(GitHub Trending)は注目度で、品質や安全性の保証ではない",
+     "X や TikTok などは API キーやログインが要り、ログイン情報を渡す範囲は慎重に決める"
+    ],
+    "audience": "最新の話題を素早く調べたい人、エージェントに調査を任せたい開発者"
+   },
+   "deck": {
+    "overview": {
+     "takeaway": "last30days は、直近 30 日の話題を多くの場から集めて要約するスキル。",
+     "stat": {
+      "value": "4,898",
+      "label": "今週の増加スター(GitHub Trending)"
+     },
+     "steps": [
+      "スキルを入れる",
+      "話題を指定",
+      "要約を読む"
+     ],
+     "changes": [
+      "反応の数で情報を採点する",
+      "Reddit や HN などは設定なしで使える"
+     ],
+     "facts": [
+      {
+       "k": "公開元",
+       "v": "mvanhorn"
+      },
+      {
+       "k": "種類",
+       "v": "エージェント用スキル"
+      },
+      {
+       "k": "対応",
+       "v": "Claude Code、Codex ほか"
+      },
+      {
+       "k": "言語",
+       "v": "Python"
+      }
+     ],
+     "refs": [
+      "s1"
+     ]
+    },
+    "impact": {
+     "audience": "最新の話題を素早く調べたい人、調査を任せたい開発者",
+     "benefits": [
+      "会議や商談の前に、直近 1 か月の動きを短時間で調べられる",
+      "コミュニティの反応ごと情報を集められる"
+     ],
+     "how_to": [
+      "Claude Code は /plugin marketplace add で入れる",
+      "他は npx skills add mvanhorn/last30days-skill -g"
+     ],
+     "caveats": [
+      "スターは注目度で、品質や安全性の保証ではない",
+      "X などは API キーやログインが要り、権限は慎重に決める"
+     ],
+     "terms": [
+      {
+       "t": "スキル",
+       "d": "エージェントに手順を教える追加の機能"
+      },
+      {
+       "t": "Polymarket",
+       "d": "出来事の結果にお金を賭ける予測市場"
+      }
+     ],
+     "refs": [
+      "s1"
+     ]
+    },
+    "sources": [
+     {
+      "id": "s1",
+      "title": "mvanhorn/last30days-skill",
+      "publisher": "GitHub",
+      "url": "https://github.com/mvanhorn/last30days-skill"
+     }
+    ]
+   }
   },
   {
    "rank": 24,
@@ -3898,164 +4517,270 @@
    "title": "AWS CloudFormation and CDK expand AWS-managed proactive controls for data protection and business continuity",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls/",
    "date": "2026-11-30",
-   "feed": "aws-whats-new"
+   "feed": "aws-whats-new",
+   "title_ja": "CloudFormation と CDK、データ保護などの事前チェックを拡充",
+   "summary": "AWS CloudFormation と AWS CDK で、AWS 管理の事前チェック(プロアクティブコントロール)が新たに 88 個使えるようになった。データの削除や稼働中の環境の中断といった、よくある配備のミスを防ぐのに役立つ。"
   },
   {
    "vendor": "AWS",
    "title": "New features for AWS Quick include Kiro integration and a shared license",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-kiro-integration-shared-license/",
    "date": "2026-11-30",
-   "feed": "aws-whats-new"
+   "feed": "aws-whats-new",
+   "title_ja": "AWS Quick に Kiro 連携と共有ライセンスの新機能",
+   "summary": "AWS が AWS Quick と Kiro の連携を深めたと発表した。Kiro は品質を重視する開発者向けの、エージェント型のエンジニアリングシステムと紹介されている。"
   },
   {
    "vendor": "AWS",
    "title": "AWS Glue Data Catalog now supports built-in lineage for data and AI assets",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-lineage/",
    "date": "2026-11-30",
-   "feed": "aws-whats-new"
+   "feed": "aws-whats-new",
+   "title_ja": "AWS Glue Data Catalog が組み込みのリネージに対応",
+   "summary": "AWS Glue Data Catalog が、データと AI の資産のリネージ(データの流れ)を自動で記録するようになった。データの移動や、データセットとモデルの依存関係を確認できる。"
   },
   {
    "vendor": "HuggingFace",
    "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
    "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
    "date": "2026-11-26",
-   "feed": "huggingface-blog"
+   "feed": "huggingface-blog",
+   "title_ja": "AMD Ryzen と Radeon 向け llama.cpp ベンチマーク画面",
+   "summary": ""
   },
   {
    "vendor": "HuggingFace",
    "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
    "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
    "date": "2026-11-26",
-   "feed": "huggingface-blog"
+   "feed": "huggingface-blog",
+   "title_ja": "Nemotron 3.5 Parse を土台に:公開データ、微調整、高速推論",
+   "summary": ""
   },
   {
    "vendor": "HuggingFace",
    "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
    "url": "https://huggingface.co/blog/training-swarms",
    "date": "2026-11-26",
-   "feed": "huggingface-blog"
+   "feed": "huggingface-blog",
+   "title_ja": "群れ型のマルチエージェントの作り方・学習・評価",
+   "summary": ""
   },
   {
    "vendor": "Microsoft",
    "title": "Copilot code review billing will default to the organization",
    "url": "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization",
    "date": "2026-11-26",
-   "feed": "github-changelog"
+   "feed": "github-changelog",
+   "title_ja": "Copilot コードレビューの課金先が組織に既定で変更",
+   "summary": "Copilot コードレビューの課金先を選んでいない場合、Copilot ライセンスを持つメンバーのレビュー費用が組織に請求されるようになる。変更したくない組織は、設定を確認する必要がある。"
   },
   {
    "vendor": "Google",
    "title": "Verifiable Social Reasoning for LLM Assistants",
    "url": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/",
    "date": "2026-11-26",
-   "feed": "google-research-blog"
+   "feed": "google-research-blog",
+   "title_ja": "LLM アシスタントのための検証可能な社会的推論",
+   "summary": ""
   },
   {
    "vendor": "Ai2",
    "title": "Where scientists draw the line on AI agents",
    "url": "https://allenai.org/blog/where-scientists-draw-the-line-on-ai-agents",
    "date": "2026-11-25",
-   "feed": "allenai-blog"
+   "feed": "allenai-blog",
+   "title_ja": "科学者が AI エージェントに引く一線",
+   "summary": ""
   },
   {
    "vendor": "NVIDIA",
    "title": "Prepare Market Data for Forecasting with NVIDIA Megatron Core",
    "url": "https://developer.nvidia.com/blog/prepare-market-data-for-forecasting-with-nvidia-megatron-core/feed/",
    "date": "2026-11-25",
-   "feed": "nvidia-dev-blog"
+   "feed": "nvidia-dev-blog",
+   "title_ja": "NVIDIA Megatron Core で予測用の市場データを準備する",
+   "summary": "市場データは、取引や気配値が細かい時刻付きで流れ込む形で届く。この記事は、そのデータを AI による市場予測に使えるよう準備する方法を扱っている。"
   },
   {
    "vendor": "NVIDIA",
    "title": "What’s New for Game Developers: AI Animation and RTX Tools",
    "url": "https://developer.nvidia.com/blog/whats-new-for-game-developers-ai-animation-and-rtx-tools/feed/",
    "date": "2026-11-25",
-   "feed": "nvidia-dev-blog"
+   "feed": "nvidia-dev-blog",
+   "title_ja": "ゲーム開発者向けの新着:AI アニメーションと RTX ツール",
+   "summary": "NVIDIA のゲーム開発向けの月次の更新情報。新しい描画、アニメーション、ローカル AI の機能を、ゲームエンジンに取り入れる方法が紹介されている。"
   },
   {
    "vendor": "Microsoft",
    "title": "What’s new in Microsoft Foundry | Ignite 2026",
    "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
    "date": "2026-11-25",
-   "feed": "microsoft-foundry-blog"
+   "feed": "microsoft-foundry-blog",
+   "title_ja": "Microsoft Foundry の新着(Ignite 2026)",
+   "summary": "Ignite 2026 に合わせた Microsoft Foundry の更新のまとめ。エージェント、開発者向けツール、モデル、学習、企業の文脈、ガバナンスの分野が対象になっている。"
   },
   {
    "vendor": "Google",
    "title": "How Gemini is changing the game for Golden State's organization and fans.",
    "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
    "date": "2026-11-25",
-   "feed": "google-ai-blog"
+   "feed": "google-ai-blog",
+   "title_ja": "Gemini がゴールデンステイトの組織とファンを変える",
+   "summary": "Google Gemini が Golden State と提携し、Warriors、Valkyries、Chase Center のファン向け体験と事業運営を支えると発表された。"
   },
   {
    "vendor": "OpenAI",
    "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
    "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
    "date": "2026-11-24",
-   "feed": "openai-news"
+   "feed": "openai-news",
+   "title_ja": "GPT-6 がタンパク質設計の能力を示す",
+   "summary": "GPT-6 のモデルが、推論とコードを使ってタンパク質の構造と配列を設計した。実験室での試験では、五つの標的に結合する証拠が見つかったという。"
   },
   {
    "vendor": "OpenAI",
    "title": "Searching for distant planets with Astra",
    "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
    "date": "2026-11-24",
-   "feed": "openai-news"
+   "feed": "openai-news",
+   "title_ja": "Astra で遠い惑星を探す",
+   "summary": "二人のアマチュア天文家が、Codex と Astra を使い、NASA の Kepler と TESS 望遠鏡の公開データから、惑星の候補を探した事例。"
   },
   {
    "vendor": "Meta",
    "title": "Introducing Muse in the UK: A Personal AI Agent You Control",
    "url": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/",
    "date": "2026-11-24",
-   "feed": "meta-newsroom"
+   "feed": "meta-newsroom",
+   "title_ja": "英国で Muse が登場:自分で操れる個人用 AI エージェント",
+   "summary": "Meta の Muse が英国で使えるようになった。質問に答えるだけでなく、ユーザーに代わって作業を任せられる個人用の AI エージェントと紹介されている。"
   },
   {
    "vendor": "Meta",
    "title": "Muse Now Available in the UK: Muse Does the Work, You Stay in Control",
    "url": "https://about.fb.com/news/2026/11/muse-now-available-in-the-uk-muse-does-the-work-you-stay-in-control/",
    "date": "2026-11-24",
-   "feed": "meta-newsroom"
+   "feed": "meta-newsroom",
+   "title_ja": "Muse が英国で利用可能に:作業は Muse、主導権は自分に",
+   "summary": "Meta の個人用 AI エージェント Muse が、英国の成人に提供された。返金の手続きや車の保険の更新など、たまっていく用事の手助けをする。普段使うアプリとつなげられる。"
   },
   {
    "vendor": "OpenAI",
    "title": "How Intentful uses dots to make more time for growth",
    "url": "https://openai.com/business/customer-stories/intentful-dots",
    "date": "2026-11-24",
-   "feed": "openai-news"
+   "feed": "openai-news",
+   "title_ja": "Intentful が dots で成長の時間を増やす方法",
+   "summary": "Marina Petrova さんの dot の Aria が、Web サイトの調査や提案書づくりを手伝う事例。メッセージに目を配り、問題の解決も進める。"
   },
   {
    "vendor": "Cohere",
    "title": "AI Readiness Assessment: Is Your Enterprise Ready?",
    "url": "https://cohere.com/blog/ai-readiness-assessment",
    "date": "2026-11-24",
-   "feed": "cohere-blog"
+   "feed": "cohere-blog",
+   "title_ja": "AI 導入の準備度診断:企業は準備できているか",
+   "summary": ""
   },
   {
    "vendor": "Microsoft",
    "title": "Issue statuses and repository boards are in public preview",
    "url": "https://github.blog/changelog/2026-11-23-issue-statuses-and-repository-boards-are-in-public-preview",
    "date": "2026-11-24",
-   "feed": "github-changelog"
+   "feed": "github-changelog",
+   "title_ja": "Issue のステータスとリポジトリボードが公開プレビューに",
+   "summary": "Issue の状態を、開いているか閉じているかだけでなく、より細かいステータスで示せるようになった。チームやエージェントが、進行中の作業を共有しやすくなる。"
   },
   {
    "vendor": "Meta",
    "title": "Researchers Are Using Meta’s Open-Weight AI Models to Transform Medicine",
    "url": "https://about.fb.com/news/2026/11/researchers-using-meta-open-weight-ai-models-medical-breakthroughs/",
    "date": "2026-11-24",
-   "feed": "meta-newsroom"
+   "feed": "meta-newsroom",
+   "title_ja": "研究者が Meta のオープンウェイト AI を医療に活用",
+   "summary": "Meta が研究者を集めた Open Source AI For Science Summit で、科学的な発見を速めるために AI を使う事例が共有された。"
   },
   {
    "vendor": "NVIDIA",
    "title": "Get Started with GPU-Accelerated DuckDB Analytics Using the Sirius Core Extension",
    "url": "https://developer.nvidia.com/blog/get-started-with-gpu-accelerated-duckdb-analytics-using-the-sirius-core-extension/feed/",
    "date": "2026-11-24",
-   "feed": "nvidia-dev-blog"
+   "feed": "nvidia-dev-blog",
+   "title_ja": "Sirius Core 拡張で GPU 高速化の DuckDB 分析を始める",
+   "summary": "データが増えると、分析のクエリは遅くなりやすい。この記事は、DuckDB を使う開発者向けに、Sirius Core 拡張による GPU での高速化を紹介している。"
   },
   {
    "vendor": "Google",
    "title": "A more tailored Google Search that’s uniquely yours",
    "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
    "date": "2026-11-24",
-   "feed": "google-ai-blog"
+   "feed": "google-ai-blog",
+   "title_ja": "あなた専用になる、より身近な Google 検索",
+   "summary": "Google ウォレット、ドライブ、Gemini アプリを AI モードの Personal Intelligence につなぐことを、自分で選んで許可できる。検索の回答が、より役立つものになる。"
   }
  ],
  "candidates_pool": 80,
- "themes": [],
- "rejected_candidates": {}
+ "themes": [
+  {
+   "id": "models-on-own-hardware",
+   "title": "手元や特定のチップで動かす実験",
+   "confidence": "low",
+   "summary": "Inkling 2 Mini と LTX-2.5 の 2 件で、モデルをどの機器でどれだけ速く動かせるかを測る記事が目立った。",
+   "background": [
+    "Hugging Face の記事が、RTX PRO 6000 と Trainium3 という別々の機器での速度を示している。",
+    "モデルの性能だけでなく、動かす機器の選択に関心が移っているのかもしれない(見立て)。"
+   ],
+   "entities": [
+    "inkling-2-mini",
+    "ltx-2-5"
+   ],
+   "signals": [
+    {
+     "entity": "inkling-2-mini",
+     "note": "RTX PRO 6000 1 枚で単一ユーザーの生成が 136 から 190.6 tok/s になった"
+    },
+    {
+     "entity": "ltx-2-5",
+     "note": "Trainium3 の半分で 10 秒の動画を 22〜23 秒で生成した"
+    }
+   ],
+   "refs": [
+    "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
+    "https://huggingface.co/blog/video-trainium3"
+   ]
+  },
+  {
+   "id": "agent-tools-for-work",
+   "title": "エージェントに任せる作業の道具",
+   "confidence": "low",
+   "summary": "AutoClip と last30days が、動画の切り出しや調査といった作業をエージェントや手元のアプリに任せる道具として GitHub で急上昇した。",
+   "background": [
+    "AutoClip は MCP と CLI を備え、last30days は多くのエージェントに入れられるスキルである。",
+    "決まった作業を AI に任せたい需要が背景にあるかもしれない(見立て)。"
+   ],
+   "entities": [
+    "gh-zhouxiaoka-autoclip",
+    "gh-mvanhorn-last30days-skill"
+   ],
+   "signals": [
+    {
+     "entity": "gh-zhouxiaoka-autoclip",
+     "note": "AI エージェントから使うための MCP と CLI がある"
+    },
+    {
+     "entity": "gh-mvanhorn-last30days-skill",
+     "note": "Claude Code、Codex、Cursor など多くのエージェントに入れられる"
+    }
+   ],
+   "refs": [
+    "https://github.com/zhouxiaoka/autoclip",
+    "https://github.com/mvanhorn/last30days-skill"
+   ]
+  }
+ ],
+ "rejected_candidates": {
+  "bonsai-2": "開発元 Prism ML の発表ページを取得できず、第三者の再配布版とカタログのみで、一次情報の本文を確認できなかった。",
+  "gh-elementalsouls-claude-bughunter": "攻撃的セキュリティ(脆弱性探しやレッドチーム)向けのツールで、掲載の対象外。"
+ }
 }

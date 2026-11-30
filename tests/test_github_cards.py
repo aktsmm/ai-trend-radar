@@ -46,6 +46,31 @@ class PlanTest(unittest.TestCase):
         for n in (1, 3, 4, 5):
             self.check(T.plan_cards(items(n)), n)
 
+    def test_lone_field_with_every_group_full_gets_its_own_card(self):
+        # regression: the weekly run failed with "1-3 repos per card" when the one leftover had no group with room
+        tags = ["coding-agent"] * 3 + ["coding-agent"] * 3 + ["data"] * 3 + ["infra"]
+        cards = T.plan_cards(items(10, tags))
+        self.check(cards, 10)
+        self.assertEqual(sorted(len(c["members"]) for c in cards[3:]), [1, 3, 3])
+        self.assertEqual(len({c["entity_id"] for c in cards}), len(cards))
+
+    def test_every_tag_distribution_yields_a_valid_plan(self):
+        # exhaustive over how many repos each field has (the real input varies weekly), so no shape can fail the run again
+        tag_names = list(T.TAGS) + ["tools"]
+
+        def counts(total, slots):
+            if slots == 1:
+                yield (total,)
+                return
+            for k in range(total + 1):
+                for rest in counts(total - k, slots - 1):
+                    yield (k, *rest)
+
+        for n in range(1, T.TOP + 1):
+            for dist in counts(n, len(tag_names)):
+                tags = [t for t, c in zip(tag_names, dist) for _ in range(c)]
+                self.check(T.plan_cards(items(n, tags)), n)
+
 
 class TrendEntryTest(unittest.TestCase):
     def test_cards_are_valid_trend_entries_and_skip_covered_repos(self):

@@ -38,9 +38,9 @@ class WorkflowSecurityTest(unittest.TestCase):
         self.assertIn("workflow_run:", text)
         self.assertIn("types: [completed]", text)
         self.assertIn("fast-alert:", text)
-        self.assertRegex(text, r"workflows: \[\"pages\", \"AI Trend Radar")
+        self.assertRegex(text, r"workflows: \[\"pages\", \"radar\", \"AI Trend Radar")
         # workflow_run matches the workflows by their `name:`; a rename would silently disable the alert
-        for wf, nm in (("pages.yml", "pages"), ("digest.lock.yml", "AI Trend Radar — weekly brief drafting")):
+        for wf, nm in (("pages.yml", "pages"), ("radar.yml", "radar"), ("digest.lock.yml", "AI Trend Radar — weekly brief drafting")):
             self.assertRegex((DIR / wf).read_text(encoding="utf-8"), r"(?m)^name:\s*[\"\x27]?" + re.escape(nm) + r"[\"\x27]?\s*$")
         # the scheduled job must not run for workflow_run events (it would retry/re-dispatch on every completion)
         guard = text[text.index("  guard:"):]

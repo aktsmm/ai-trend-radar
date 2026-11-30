@@ -46,6 +46,14 @@ class WorkflowSecurityTest(unittest.TestCase):
         guard = text[text.index("  guard:"):]
         self.assertIn("github.event_name != ", guard[:200])
 
+    def test_watchdog_checks_weekly_report_freshness(self):
+        # regression: the daily radar run succeeds without the weekly step, so a stuck weekly report passed every radar check for days
+        text = (DIR / "watchdog.yml").read_text(encoding="utf-8")
+        self.assertIn("Weekly report freshness", text)
+        self.assertIn("MAX_REPORT_HOURS", text)
+        # the field the check reads must still be written by the report build, or the check silently skips
+        self.assertIn("last_successful_report_at", (DIR.parent.parent / "analyze" / "report.py").read_text(encoding="utf-8"))
+
     def test_generated_prs_are_selected_by_label_not_by_branch_name(self):
         # digest branches have been named digest/<week>-... and digest-<week>-...; a head: prefix search missed one form and PRs sat unnoticed
         for f in sorted(DIR.glob("*.yml")):

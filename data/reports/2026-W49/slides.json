@@ -64,5 +64,87 @@
       ],
       "official_url": "https://github.com/mvanhorn/last30days-skill"
     }
+  ],
+  "ergo": [
+    {
+      "title": "Amazon Ergo、Bedrock で公開",
+      "diagram_type": "infographic",
+      "icon": "chip",
+      "stat": {"value": "Bedrock", "label": "Amazon Ergo が使えるようになった場所"},
+      "steps": ["Bedrock で選ぶ", "API から呼ぶ", "必要なら追加学習"],
+      "points": [
+        {"h": "何が起きた", "t": "開発とエージェント向けの Ergo が Amazon Bedrock で使えるようになった"},
+        {"h": "何が変わる", "t": "AgentCore のハーネスで、会話の途中でも Ergo に切り替えられる"},
+        {"h": "嬉しいこと", "t": "重みが公開され、SageMaker AI で自分のデータで追加学習できる"},
+        {"h": "注意", "t": "速さと低費用は発表の説明。中国では使えない"}
+      ],
+      "official_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
+      "source_date": "2026-12-01"
+    }
+  ],
+  "cellgemma": [
+    {
+      "title": "CellGemma、細胞の薬への反応を予測",
+      "diagram_type": "infographic",
+      "icon": "spark",
+      "stat": {"value": "5.64 億", "label": "学習した細胞の状態の数(発表の数字)"},
+      "steps": ["細胞と薬を入力", "反応を予測", "候補を実験で確認"],
+      "points": [
+        {"h": "何が起きた", "t": "Google DeepMind が細胞の反応を予測するオープンモデルを公開した"},
+        {"h": "何が変わる", "t": "数千の薬や遺伝子を仮想的に試し、実験する候補を絞れる"},
+        {"h": "嬉しいこと", "t": "Apache 2.0 で、1 枚のワークステーション GPU で動かせると説明されている"},
+        {"h": "注意", "t": "実験は細胞株での概念実証。数字は発表のもの"}
+      ],
+      "official_url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "source_date": "2026-12-01"
+    }
+  ],
+  "gh-tools-1": [
+    {
+      "title": "MiniMind、小さな言語モデルを一から学ぶ",
+      "diagram_type": "infographic",
+      "icon": "layers",
+      "stat": {"value": "4,471", "label": "今週の増加スター(GitHub Trending)"},
+      "steps": ["リポジトリを取得", "小さなモデルを学習", "対話で試す"],
+      "points": [
+        {"h": "何が起きた", "t": "約 64M の言語モデルを一から学習する教材が急上昇した"},
+        {"h": "何が変わる", "t": "事前学習から強化学習まで、全工程を動くコードで追える"},
+        {"h": "嬉しいこと", "t": "Apache 2.0 で、単一の 3090 で微調整 1 エポックが約 2 時間と説明されている"},
+        {"h": "注意", "t": "スターは注目度で、品質や安全性の保証ではない"}
+      ],
+      "official_url": "https://github.com/jingyaogong/minimind"
+    }
+  ],
+  "gh-coding-agent-1": [
+    {
+      "title": "エージェント用スキルが 3 件急上昇",
+      "diagram_type": "infographic",
+      "icon": "plug",
+      "stat": {"value": "3,478", "label": "今週の増加スター(GitHub Trending、anthropics/skills)"},
+      "steps": ["スキルを入れる", "エージェントに頼む", "結果を確認"],
+      "points": [
+        {"h": "何が起きた", "t": "Anthropic、動画編集、Google Stitch 向けのスキル集が伸びた"},
+        {"h": "何が違う", "t": "anthropics/skills は例集、ffmpeg-skill は手元の動画編集、stitch-skills はデザイン用"},
+        {"h": "嬉しいこと", "t": "ffmpeg-skill はクラウドも API キーも使わないと書かれている"},
+        {"h": "注意", "t": "スターは注目度。stitch-skills は API キーが要る"}
+      ],
+      "official_url": "https://github.com/anthropics/skills"
+    }
+  ],
+  "gh-coding-agent-2": [
+    {
+      "title": "代行とレビューのエージェント 3 件",
+      "diagram_type": "infographic",
+      "icon": "terminal",
+      "stat": {"value": "2,355", "label": "今週の増加スター(GitHub Trending、OpenMausBot)"},
+      "steps": ["アプリや CLI を入れる", "モデルを設定", "作業を任せる"],
+      "points": [
+        {"h": "何が起きた", "t": "チャット型ボット、個人用エージェント、レビュー CLI が急上昇した"},
+        {"h": "何が違う", "t": "OpenMausBot と nod は作業の代行、open-code-review は差分の点検"},
+        {"h": "嬉しいこと", "t": "nod は実行前に確認を求め、自分の PC で動くと書かれている"},
+        {"h": "注意", "t": "スターは注目度。ログインや権限の渡し方は慎重に"}
+      ],
+      "official_url": "https://github.com/n8n-io/nod"
+    }
   ]
 }

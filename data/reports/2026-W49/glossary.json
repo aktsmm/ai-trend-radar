@@ -22,5 +22,21 @@
     "explain": "選挙や発売など将来の出来事に、お金を賭けて売買する市場。取引の値段が参加者の見込みの確率として読めるため、予測の材料に使われる。",
     "entity": "gh-mvanhorn-last30days-skill",
     "ref": "https://github.com/mvanhorn/last30days-skill"
+  },
+  {
+    "term": "スキル",
+    "kind": "仕組み",
+    "short": "エージェントに作業の手順を教える部品",
+    "explain": "手順や参考資料をまとめた部品で、エージェントが必要なときに読み込む。同じ作業を毎回説明せずに頼めるようになる。",
+    "entity": "gh-coding-agent-1",
+    "ref": "https://github.com/anthropics/skills"
+  },
+  {
+    "term": "差分(diff)",
+    "kind": "基礎",
+    "short": "変更前と変更後の違い",
+    "explain": "ファイルやコードの変更前と変更後を比べて、違う部分だけを示したもの。レビューでは、何が変わったかを素早く確認できる。",
+    "entity": "gh-coding-agent-2",
+    "ref": "https://github.com/alibaba/open-code-review"
   }
 ]

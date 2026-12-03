@@ -100,6 +100,136 @@
      "retrieved_at": "2026-11-30T17:20:00+09:00"
     }
    ]
+  },
+  "ergo": {
+   "selection_reason": "model 代表。Amazon が初のオープンウェイトモデル Ergo を Amazon Bedrock で公開し、AgentCore harness でも使えるようになった。",
+   "verification_status": "verified",
+   "display": "Amazon Ergo",
+   "official_urls": [
+    "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
+    "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-harness-amazon-ergo/"
+   ],
+   "checks": [
+    {
+     "mcp_name": "page-capture",
+     "tool": "fetch",
+     "query": "Amazon Ergo open weight foundation model is now available on Amazon Bedrock",
+     "evidence_urls": [
+      "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/"
+     ],
+     "evidence_published_at": "2026-12-01",
+     "result": "ソフトウェア開発とエージェント向けのオープンウェイトモデルであること、SageMaker AI での追加学習、ゼロデータ保持などの保護、米国とグローバルのリージョン間推論、中国では使えないことを確認",
+     "retrieved_at": "2026-12-03T20:00:00+09:00"
+    },
+    {
+     "mcp_name": "page-capture",
+     "tool": "fetch",
+     "query": "Amazon Bedrock AgentCore harness now supports Amazon Ergo",
+     "evidence_urls": [
+      "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-harness-amazon-ergo/"
+     ],
+     "evidence_published_at": "2026-12-01",
+     "result": "AgentCore のマネージドなハーネスで Ergo を既定または 1 回ごとに選べること、モデル ID が us.amazon.ergo-1.0 と global.amazon.ergo-1.0 であることを確認",
+     "retrieved_at": "2026-12-03T20:00:00+09:00"
+    }
+   ]
+  },
+  "cellgemma": {
+   "selection_reason": "model 代表。Google DeepMind が、細胞が薬にどう反応するかを予測するオープンモデル CellGemma を公開した。",
+   "verification_status": "verified",
+   "category": "model",
+   "kind": "product",
+   "display": "Google DeepMind CellGemma",
+   "official_urls": [
+    "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
+   ],
+   "checks": [
+    {
+     "mcp_name": "page-capture",
+     "tool": "fetch",
+     "query": "CellGemma: Predicting cell responses to help accelerate cancer research",
+     "evidence_urls": [
+      "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
+     ],
+     "evidence_published_at": "2026-12-01",
+     "result": "Gemma 4 E4B をもとにした細胞反応予測モデルであること、5 億 6400 万超の細胞状態で学習、Apache 2.0、Hugging Face・Colab・AI Studio で入手できること、CAR T 療法に関する実験室での検証を確認",
+     "retrieved_at": "2026-12-03T20:00:00+09:00"
+    }
+   ]
+  },
+  "gh-tools-1": {
+   "selection_reason": "GitHub 急上昇のリポジトリ。小さな言語モデルを、自分で一から学習する手順とコードをまとめた教材。",
+   "verification_status": "partially_verified",
+   "category": "github-trending",
+   "kind": "repo",
+   "display": "jingyaogong/minimind",
+   "official_urls": [
+    "https://github.com/jingyaogong/minimind"
+   ],
+   "checks": [
+    {
+     "mcp_name": "page-capture",
+     "tool": "fetch",
+     "query": "jingyaogong/minimind README",
+     "evidence_urls": [
+      "https://github.com/jingyaogong/minimind"
+     ],
+     "result": "約 64M パラメータの小型モデルを一から学習すること、事前学習・微調整・LoRA・強化学習までのコード、Apache 2.0、導入手順を README で確認",
+     "retrieved_at": "2026-12-03T20:00:00+09:00"
+    }
+   ]
+  },
+  "gh-coding-agent-1": {
+   "selection_reason": "GitHub 急上昇の 3 件。エージェントに手順を教える「スキル」を集めたリポジトリで、Anthropic、動画編集、Google Stitch の 3 つ。",
+   "verification_status": "partially_verified",
+   "category": "github-trending",
+   "kind": "repo",
+   "display": "GitHub 急上昇: エージェント用スキル 3 件",
+   "official_urls": [
+    "https://github.com/anthropics/skills",
+    "https://github.com/kajisho5/ffmpeg-skill",
+    "https://github.com/google-labs-code/stitch-skills"
+   ],
+   "checks": [
+    {
+     "mcp_name": "page-capture",
+     "tool": "fetch",
+     "query": "anthropics/skills, kajisho5/ffmpeg-skill, google-labs-code/stitch-skills README",
+     "evidence_urls": [
+      "https://github.com/anthropics/skills",
+      "https://github.com/kajisho5/ffmpeg-skill",
+      "https://github.com/google-labs-code/stitch-skills"
+     ],
+     "result": "Claude 用スキルの例と導入コマンド、ローカルの FFmpeg で動画を編集するスキル、Stitch MCP と API キーが要るデザイン用スキルを README で確認",
+     "retrieved_at": "2026-12-03T20:00:00+09:00"
+    }
+   ]
+  },
+  "gh-coding-agent-2": {
+   "selection_reason": "GitHub 急上昇の 3 件。チャットから使うボット、メールや予定を代行する個人用エージェント、コードレビュー用 CLI の 3 つ。",
+   "verification_status": "partially_verified",
+   "category": "github-trending",
+   "kind": "repo",
+   "display": "GitHub 急上昇: エージェント・レビュー 3 件",
+   "official_urls": [
+    "https://github.com/milind-soni/OpenMausBot",
+    "https://github.com/n8n-io/nod",
+    "https://github.com/alibaba/open-code-review"
+   ],
+   "checks": [
+    {
+     "mcp_name": "page-capture",
+     "tool": "fetch",
+     "query": "milind-soni/OpenMausBot, n8n-io/nod, alibaba/open-code-review README",
+     "evidence_urls": [
+      "https://github.com/milind-soni/OpenMausBot",
+      "https://github.com/n8n-io/nod",
+      "https://github.com/alibaba/open-code-review"
+     ],
+     "result": "チャット形式で複数のボットを使うアプリ、実行前に確認を求める個人用エージェント(Apache 2.0)、Git の差分を LLM で見る CLI を README で確認",
+     "retrieved_at": "2026-12-03T20:00:00+09:00"
+    }
+   ]
   }
  },
  "url_checks": {

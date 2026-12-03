@@ -115,5 +115,155 @@
     "sources": [
       {"id": "s1", "title": "mvanhorn/last30days-skill", "publisher": "GitHub", "url": "https://github.com/mvanhorn/last30days-skill"}
     ]
+  },
+  "ergo": {
+    "overview": {
+      "takeaway": "Amazon Ergo が Bedrock で使え、AgentCore のハーネスでも選べる。",
+      "stat": {"value": "Bedrock", "label": "Ergo が使えるようになった場所"},
+      "steps": ["Bedrock で選ぶ", "API から呼ぶ", "必要なら追加学習"],
+      "changes": ["重みが公開されたモデルを Bedrock で使える", "会話の途中で Ergo に切り替えられる"],
+      "facts": [
+        {"k": "種類", "v": "オープンウェイト"},
+        {"k": "用途", "v": "開発とエージェント"},
+        {"k": "モデル ID", "v": "amazon.ergo-1.0"},
+        {"k": "追加学習", "v": "SageMaker AI"}
+      ],
+      "refs": ["s1", "s2"]
+    },
+    "impact": {
+      "audience": "AWS 上でコーディングやエージェントを作る開発者",
+      "benefits": ["ゼロデータ保持などの Bedrock の保護のもとで使える", "重みを使い、自分のデータで追加学習できる"],
+      "how_to": ["Bedrock でモデル ID を指定する", "ハーネスの既定か 1 回の呼び出しで選ぶ"],
+      "caveats": ["速さと低費用は AWS の発表の説明", "中国では使えない"],
+      "terms": [
+        {"t": "オープンウェイト", "d": "学習済みの重みが公開されたモデル"},
+        {"t": "リージョン間推論", "d": "複数の地域に処理を振り分ける仕組み"}
+      ],
+      "refs": ["s1", "s2"]
+    },
+    "sources": [
+      {"id": "s1", "title": "Amazon Ergo open weight foundation model is now available on Amazon Bedrock", "publisher": "AWS", "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/", "date": "2026-12-01"},
+      {"id": "s2", "title": "Amazon Bedrock AgentCore harness now supports Amazon Ergo", "publisher": "AWS", "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-harness-amazon-ergo/", "date": "2026-12-01"}
+    ]
+  },
+  "cellgemma": {
+    "overview": {
+      "takeaway": "CellGemma は、細胞が薬にどう反応するかを予測するオープンモデル。",
+      "stat": {"value": "5.64 億", "label": "学習した細胞の状態(発表の数字)"},
+      "steps": ["細胞と薬を入力", "反応を予測", "候補を実験で確認"],
+      "changes": ["数千の薬や遺伝子を仮想的に試せる", "実験の候補を絞り込める"],
+      "facts": [
+        {"k": "公開元", "v": "Google DeepMind"},
+        {"k": "もとのモデル", "v": "Gemma 4 E4B"},
+        {"k": "ライセンス", "v": "Apache 2.0"},
+        {"k": "入手先", "v": "Hugging Face ほか"}
+      ],
+      "refs": ["s1"]
+    },
+    "impact": {
+      "audience": "創薬や生物学の研究者、計算生物学に関心がある開発者",
+      "benefits": ["1 枚のワークステーション GPU で動かせると説明されている", "Hugging Face、Colab、AI Studio で試せる"],
+      "how_to": ["Colab か AI Studio で試す", "重みを Hugging Face から取得する"],
+      "caveats": ["実験は細胞株での概念実証で、治療効果ではない", "成果は Google DeepMind の発表の数字"],
+      "terms": [
+        {"t": "CAR T 療法", "d": "免疫細胞を改変してがんを攻撃させる治療"},
+        {"t": "CRISPR", "d": "遺伝子を狙って変える技術"}
+      ],
+      "refs": ["s1"]
+    },
+    "sources": [
+      {"id": "s1", "title": "CellGemma: Predicting cell responses to help accelerate cancer research", "publisher": "Google DeepMind", "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/", "date": "2026-12-01"}
+    ]
+  },
+  "gh-tools-1": {
+    "overview": {
+      "takeaway": "MiniMind は、小さな言語モデルを一から学習する手順をまとめた教材。",
+      "stat": {"value": "4,471", "label": "今週の増加スター(GitHub Trending)"},
+      "steps": ["リポジトリを取得", "小さなモデルを学習", "対話で試す"],
+      "changes": ["学習の全工程を動くコードで追える", "個人の GPU で小さなモデルを試せる"],
+      "facts": [
+        {"k": "公開元", "v": "jingyaogong"},
+        {"k": "ライセンス", "v": "Apache 2.0"},
+        {"k": "規模", "v": "約 64M パラメータ"},
+        {"k": "言語", "v": "Python"}
+      ],
+      "refs": ["s1"]
+    },
+    "impact": {
+      "audience": "言語モデルの仕組みを手を動かして学びたい学生や開発者",
+      "benefits": ["データ整理から強化学習までを 1 か所で学べる", "学習済みの重みを取得して試せる"],
+      "how_to": ["git clone して requirements を入れる", "README の手順で学習や推論を試す"],
+      "caveats": ["スターは注目度で、品質や安全性の保証ではない", "README は主に中国語で GPU 環境が要る"],
+      "terms": [
+        {"t": "事前学習", "d": "大量の文章で言語の基礎を覚えさせる段階"},
+        {"t": "LoRA", "d": "モデルの一部だけを軽く追加学習する方法"}
+      ],
+      "refs": ["s1"]
+    },
+    "sources": [
+      {"id": "s1", "title": "jingyaogong/minimind", "publisher": "GitHub", "url": "https://github.com/jingyaogong/minimind"}
+    ]
+  },
+  "gh-coding-agent-1": {
+    "overview": {
+      "takeaway": "エージェントに手順を教えるスキル集 3 件が、GitHub で急上昇した。",
+      "stat": {"value": "3,478", "label": "今週の増加スター(anthropics/skills)"},
+      "steps": ["スキルを入れる", "エージェントに頼む", "結果を確認"],
+      "changes": ["同じ作業の説明を毎回しなくてよい", "動画編集やデザインをエージェント経由で自動化"],
+      "facts": [
+        {"k": "例集", "v": "anthropics/skills"},
+        {"k": "動画", "v": "ffmpeg-skill"},
+        {"k": "デザイン", "v": "stitch-skills"},
+        {"k": "共通", "v": "エージェント用スキル"}
+      ],
+      "refs": ["s1", "s2", "s3"]
+    },
+    "impact": {
+      "audience": "Claude Code や Cursor などで作業を自動化したい開発者",
+      "benefits": ["ffmpeg-skill はクラウドや API キーなしで動くと書かれている", "複数のエージェントに入れられる"],
+      "how_to": ["Claude Code は /plugin marketplace add anthropics/skills", "stitch-skills は npx skills add で入れる"],
+      "caveats": ["スターは注目度で、品質や安全性の保証ではない", "stitch-skills は API キーが要る"],
+      "terms": [
+        {"t": "スキル", "d": "エージェントに手順を教える追加の機能"},
+        {"t": "MCP", "d": "AI が外部ツールにつながるための共通の決まり"}
+      ],
+      "refs": ["s1", "s2", "s3"]
+    },
+    "sources": [
+      {"id": "s1", "title": "anthropics/skills", "publisher": "GitHub", "url": "https://github.com/anthropics/skills"},
+      {"id": "s2", "title": "kajisho5/ffmpeg-skill", "publisher": "GitHub", "url": "https://github.com/kajisho5/ffmpeg-skill"},
+      {"id": "s3", "title": "google-labs-code/stitch-skills", "publisher": "GitHub", "url": "https://github.com/google-labs-code/stitch-skills"}
+    ]
+  },
+  "gh-coding-agent-2": {
+    "overview": {
+      "takeaway": "作業を代行する 2 件と、コードを点検する 1 件が急上昇した。",
+      "stat": {"value": "2,355", "label": "今週の増加スター(OpenMausBot)"},
+      "steps": ["アプリや CLI を入れる", "モデルを設定", "作業を任せる"],
+      "changes": ["連絡や調べ物をエージェントに任せやすい", "コードレビューを自動化できる"],
+      "facts": [
+        {"k": "チャット", "v": "OpenMausBot"},
+        {"k": "個人用", "v": "n8n-io/nod"},
+        {"k": "レビュー", "v": "open-code-review"},
+        {"k": "nod の許諾", "v": "Apache 2.0"}
+      ],
+      "refs": ["s1", "s2", "s3"]
+    },
+    "impact": {
+      "audience": "作業の代行や自動のコードレビューを試したい個人と開発者",
+      "benefits": ["nod は実行前に確認を求めると書かれている", "open-code-review は行単位のコメントを出す"],
+      "how_to": ["各リポジトリの README の導入手順に従う", "使うモデルや API キーを設定する"],
+      "caveats": ["スターは注目度で、品質や安全性の保証ではない", "実サイトの操作を任せる場合は権限を絞る"],
+      "terms": [
+        {"t": "エージェント", "d": "目標に向けて自分で手順を進める AI"},
+        {"t": "差分(diff)", "d": "コードの変更前と後の違い"}
+      ],
+      "refs": ["s1", "s2", "s3"]
+    },
+    "sources": [
+      {"id": "s1", "title": "milind-soni/OpenMausBot", "publisher": "GitHub", "url": "https://github.com/milind-soni/OpenMausBot"},
+      {"id": "s2", "title": "n8n-io/nod", "publisher": "GitHub", "url": "https://github.com/n8n-io/nod"},
+      {"id": "s3", "title": "alibaba/open-code-review", "publisher": "GitHub", "url": "https://github.com/alibaba/open-code-review"}
+    ]
   }
 }

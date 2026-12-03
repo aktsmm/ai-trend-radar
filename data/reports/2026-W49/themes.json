@@ -27,14 +27,37 @@
       "AutoClip は MCP と CLI を備え、last30days は多くのエージェントに入れられるスキルである。",
       "決まった作業を AI に任せたい需要が背景にあるかもしれない(見立て)。"
     ],
-    "entities": ["gh-zhouxiaoka-autoclip", "gh-mvanhorn-last30days-skill"],
+    "entities": ["gh-zhouxiaoka-autoclip", "gh-mvanhorn-last30days-skill", "gh-coding-agent-1", "gh-coding-agent-2"],
     "signals": [
       {"entity": "gh-zhouxiaoka-autoclip", "note": "AI エージェントから使うための MCP と CLI がある"},
-      {"entity": "gh-mvanhorn-last30days-skill", "note": "Claude Code、Codex、Cursor など多くのエージェントに入れられる"}
+      {"entity": "gh-mvanhorn-last30days-skill", "note": "Claude Code、Codex、Cursor など多くのエージェントに入れられる"},
+      {"entity": "gh-coding-agent-1", "note": "anthropics/skills など、エージェントに手順を教えるスキル集が 3 件並んだ"},
+      {"entity": "gh-coding-agent-2", "note": "nod は実行前に確認を求める個人用エージェントと説明されている"}
     ],
     "refs": [
       "https://github.com/zhouxiaoka/autoclip",
-      "https://github.com/mvanhorn/last30days-skill"
+      "https://github.com/mvanhorn/last30days-skill",
+      "https://github.com/anthropics/skills",
+      "https://github.com/n8n-io/nod"
+    ]
+  },
+  {
+    "id": "open-weight-for-own-use",
+    "title": "重みが公開されたモデルを自分の用途に合わせる",
+    "confidence": "low",
+    "summary": "Amazon Ergo と CellGemma の 2 件が、重みを公開し、利用者が自分の環境や用途で使えることを前面に出した。",
+    "background": [
+      "Ergo は SageMaker AI で追加学習でき、CellGemma は Apache 2.0 で 1 枚のワークステーション GPU で動かせると説明されている。",
+      "公開された重みを、分野や環境に合わせて使いたいという需要が背景にあるのかもしれない(見立て)。"
+    ],
+    "entities": ["ergo", "cellgemma"],
+    "signals": [
+      {"entity": "ergo", "note": "重みへのアクセスで、利用者がモデルを調整し、使う場所を選べると説明されている"},
+      {"entity": "cellgemma", "note": "Apache 2.0 で公開され、Hugging Face から重みを取得できる"}
+    ],
+    "refs": [
+      "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
+      "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
     ]
   }
 ]

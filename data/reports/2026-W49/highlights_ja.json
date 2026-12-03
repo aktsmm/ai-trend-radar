@@ -21,5 +21,6 @@
   {"url": "https://github.blog/changelog/2026-11-23-issue-statuses-and-repository-boards-are-in-public-preview", "title_ja": "Issue のステータスとリポジトリボードが公開プレビューに", "summary": "Issue の状態を、開いているか閉じているかだけでなく、より細かいステータスで示せるようになった。チームやエージェントが、進行中の作業を共有しやすくなる。"},
   {"url": "https://about.fb.com/news/2026/11/researchers-using-meta-open-weight-ai-models-medical-breakthroughs/", "title_ja": "研究者が Meta のオープンウェイト AI を医療に活用", "summary": "Meta が研究者を集めた Open Source AI For Science Summit で、科学的な発見を速めるために AI を使う事例が共有された。"},
   {"url": "https://developer.nvidia.com/blog/get-started-with-gpu-accelerated-duckdb-analytics-using-the-sirius-core-extension/feed/", "title_ja": "Sirius Core 拡張で GPU 高速化の DuckDB 分析を始める", "summary": "データが増えると、分析のクエリは遅くなりやすい。この記事は、DuckDB を使う開発者向けに、Sirius Core 拡張による GPU での高速化を紹介している。"},
-  {"url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/", "title_ja": "あなた専用になる、より身近な Google 検索", "summary": "Google ウォレット、ドライブ、Gemini アプリを AI モードの Personal Intelligence につなぐことを、自分で選んで許可できる。検索の回答が、より役立つものになる。"}
+  {"url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/", "title_ja": "あなた専用になる、より身近な Google 検索", "summary": "Google ウォレット、ドライブ、Gemini アプリを AI モードの Personal Intelligence につなぐことを、自分で選んで許可できる。検索の回答が、より役立つものになる。"},
+  {"url": "https://openai.com/index/the-demand-for-frontier-intelligence", "title_ja": "最先端の知能への需要", "summary": "OpenAI の経済研究チームが、企業での高度な推論モデルの利用がどう増えているかを調べた。職種や能力によって使われ方が違う点も扱っている。"}
 ]

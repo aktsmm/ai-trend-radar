@@ -1,17 +1,17 @@
 {
  "week": "2026-W49",
- "generated_at": "2026-11-30T08:14:29Z",
+ "generated_at": "2026-12-03T11:36:24Z",
  "metric": "stars gained this week (github.com/trending, AI-filtered)",
  "pages_ok": 5,
  "pages_total": 5,
- "excluded_count": 21,
+ "excluded_count": 20,
  "items": [
   {
    "rank": 1,
    "repo": "elementalsouls/Claude-BugHunter",
    "url": "https://github.com/elementalsouls/Claude-BugHunter",
-   "stars_week": 11133,
-   "stars_total": 29098,
+   "stars_week": 10451,
+   "stars_total": 33812,
    "language": "Python",
    "topics": [
     "ai-security",
@@ -31,8 +31,8 @@
    "rank": 2,
    "repo": "zhouxiaoka/autoclip",
    "url": "https://github.com/zhouxiaoka/autoclip",
-   "stars_week": 5298,
-   "stars_total": 18975,
+   "stars_week": 4876,
+   "stars_total": 21342,
    "language": "Python",
    "topics": [
     "ai-agent",
@@ -52,8 +52,8 @@
    "rank": 3,
    "repo": "mvanhorn/last30days-skill",
    "url": "https://github.com/mvanhorn/last30days-skill",
-   "stars_week": 4898,
-   "stars_total": 77752,
+   "stars_week": 4684,
+   "stars_total": 79929,
    "language": "Python",
    "topics": [
     "agent-skills",
@@ -65,7 +65,7 @@
     "dsh",
     "dsh-plugin"
    ],
-   "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+   "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.",
    "one_liner": null,
    "tag": "coding-agent"
   },
@@ -73,8 +73,8 @@
    "rank": 4,
    "repo": "jingyaogong/minimind",
    "url": "https://github.com/jingyaogong/minimind",
-   "stars_week": 4471,
-   "stars_total": 73259,
+   "stars_week": 3992,
+   "stars_total": 75104,
    "language": "Python",
    "topics": [
     "artificial-intelligence",
@@ -88,8 +88,8 @@
    "rank": 5,
    "repo": "anthropics/skills",
    "url": "https://github.com/anthropics/skills",
-   "stars_week": 3478,
-   "stars_total": 202485,
+   "stars_week": 3361,
+   "stars_total": 203866,
    "language": "Python",
    "topics": [
     "agent-skills"
@@ -100,64 +100,10 @@
   },
   {
    "rank": 6,
-   "repo": "kajisho5/ffmpeg-skill",
-   "url": "https://github.com/kajisho5/ffmpeg-skill",
-   "stars_week": 3016,
-   "stars_total": 12795,
-   "language": "Python",
-   "topics": [
-    "agent-skills",
-    "ai-agents",
-    "audio-processing",
-    "captions",
-    "claude-code",
-    "codex",
-    "coding-agent",
-    "cursor"
-   ],
-   "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No clou",
-   "one_liner": null,
-   "tag": "coding-agent"
-  },
-  {
-   "rank": 7,
-   "repo": "google-labs-code/stitch-skills",
-   "url": "https://github.com/google-labs-code/stitch-skills",
-   "stars_week": 2387,
-   "stars_total": 14535,
-   "language": "TypeScript",
-   "topics": [],
-   "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude C",
-   "one_liner": null,
-   "tag": "coding-agent"
-  },
-  {
-   "rank": 8,
-   "repo": "milind-soni/OpenMausBot",
-   "url": "https://github.com/milind-soni/OpenMausBot",
-   "stars_week": 2355,
-   "stars_total": 29182,
-   "language": "TypeScript",
-   "topics": [
-    "ai-agents",
-    "claude-code",
-    "codex",
-    "computer-use",
-    "docker",
-    "electron",
-    "grok",
-    "grok-bot"
-   ],
-   "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
-   "one_liner": null,
-   "tag": "coding-agent"
-  },
-  {
-   "rank": 9,
    "repo": "n8n-io/nod",
    "url": "https://github.com/n8n-io/nod",
-   "stars_week": 2065,
-   "stars_total": 5374,
+   "stars_week": 2709,
+   "stars_total": 6389,
    "language": "TypeScript",
    "topics": [
     "agents",
@@ -174,21 +120,77 @@
    "tag": "coding-agent"
   },
   {
-   "rank": 10,
-   "repo": "alibaba/open-code-review",
-   "url": "https://github.com/alibaba/open-code-review",
-   "stars_week": 1958,
-   "stars_total": 57340,
-   "language": "Go",
+   "rank": 7,
+   "repo": "kajisho5/ffmpeg-skill",
+   "url": "https://github.com/kajisho5/ffmpeg-skill",
+   "stars_week": 2675,
+   "stars_total": 13864,
+   "language": "Python",
    "topics": [
-    "agent",
     "agent-skills",
-    "code-review",
-    "code-review-assistant",
-    "harness",
-    "repository-level-context"
+    "ai-agents",
+    "audio-processing",
+    "captions",
+    "claude-code",
+    "codex",
+    "coding-agent",
+    "cursor"
    ],
-   "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE,",
+   "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No clou",
+   "one_liner": null,
+   "tag": "coding-agent"
+  },
+  {
+   "rank": 8,
+   "repo": "google-labs-code/stitch-skills",
+   "url": "https://github.com/google-labs-code/stitch-skills",
+   "stars_week": 2668,
+   "stars_total": 15938,
+   "language": "TypeScript",
+   "topics": [],
+   "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude C",
+   "one_liner": null,
+   "tag": "coding-agent"
+  },
+  {
+   "rank": 9,
+   "repo": "milind-soni/OpenMausBot",
+   "url": "https://github.com/milind-soni/OpenMausBot",
+   "stars_week": 2293,
+   "stars_total": 30199,
+   "language": "TypeScript",
+   "topics": [
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "computer-use",
+    "docker",
+    "electron",
+    "grok",
+    "grok-bot"
+   ],
+   "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
+   "one_liner": null,
+   "tag": "coding-agent"
+  },
+  {
+   "rank": 10,
+   "repo": "obsidianmd/obsidian-skills",
+   "url": "https://github.com/obsidianmd/obsidian-skills",
+   "stars_week": 2082,
+   "stars_total": 55978,
+   "language": "Shell",
+   "topics": [
+    "agents",
+    "agentskills",
+    "bases",
+    "chatgpt",
+    "claude",
+    "claude-code",
+    "claude-skills",
+    "cli"
+   ],
+   "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
    "one_liner": null,
    "tag": "coding-agent"
   }

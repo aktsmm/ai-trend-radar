@@ -1,0 +1,130 @@
+[
+ {
+  "entity_id": "gh-stablyai-orca",
+  "keyword": "orca",
+  "mode": "single",
+  "tag": "coding-agent",
+  "members": [
+   {
+    "repo": "stablyai/orca",
+    "url": "https://github.com/stablyai/orca",
+    "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+    "stars_week": 14537,
+    "stars_total": 160063,
+    "language": "TypeScript"
+   }
+  ]
+ },
+ {
+  "entity_id": "gh-elementalsouls-claude-bughunter",
+  "keyword": "Claude-BugHunter",
+  "mode": "single",
+  "tag": "coding-agent",
+  "members": [
+   {
+    "repo": "elementalsouls/Claude-BugHunter",
+    "url": "https://github.com/elementalsouls/Claude-BugHunter",
+    "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identi",
+    "stars_week": 8163,
+    "stars_total": 35864,
+    "language": "Python"
+   }
+  ]
+ },
+ {
+  "entity_id": "gh-obra-superpowers",
+  "keyword": "superpowers",
+  "mode": "single",
+  "tag": "coding-agent",
+  "members": [
+   {
+    "repo": "obra/superpowers",
+    "url": "https://github.com/obra/superpowers",
+    "description": "An agentic skills framework &amp; software development methodology that works.",
+    "stars_week": 5922,
+    "stars_total": 333861,
+    "language": "Shell"
+   }
+  ]
+ },
+ {
+  "entity_id": "gh-coding-agent-1",
+  "keyword": "コーディング支援・エージェント 2件(GitHub 急上昇)",
+  "mode": "group",
+  "tag": "coding-agent",
+  "members": [
+   {
+    "repo": "firecrawl/firecrawl",
+    "url": "https://github.com/firecrawl/firecrawl",
+    "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+    "stars_week": 5254,
+    "stars_total": 217561,
+    "language": "TypeScript"
+   },
+   {
+    "repo": "zhouxiaoka/autoclip",
+    "url": "https://github.com/zhouxiaoka/autoclip",
+    "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping &amp; MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube",
+    "stars_week": 4478,
+    "stars_total": 22625,
+    "language": "Python"
+   }
+  ]
+ },
+ {
+  "entity_id": "gh-learning-1",
+  "keyword": "学習・教材 3件(GitHub 急上昇)",
+  "mode": "group",
+  "tag": "learning",
+  "members": [
+   {
+    "repo": "cathrynlavery/diagram-design",
+    "url": "https://github.com/cathrynlavery/diagram-design",
+    "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+    "stars_week": 4816,
+    "stars_total": 79881,
+    "language": "HTML"
+   },
+   {
+    "repo": "VoltAgent/awesome-design-md",
+    "url": "https://github.com/VoltAgent/awesome-design-md",
+    "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+    "stars_week": 4625,
+    "stars_total": 135723,
+    "language": null
+   },
+   {
+    "repo": "HKUDS/CLI-Anything",
+    "url": "https://github.com/HKUDS/CLI-Anything",
+    "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+    "stars_week": 3951,
+    "stars_total": 71468,
+    "language": "Python"
+   }
+  ]
+ },
+ {
+  "entity_id": "gh-coding-agent-2",
+  "keyword": "コーディング支援・エージェント 2件(GitHub 急上昇)",
+  "mode": "group",
+  "tag": "coding-agent",
+  "members": [
+   {
+    "repo": "mvanhorn/last30days-skill",
+    "url": "https://github.com/mvanhorn/last30days-skill",
+    "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.",
+    "stars_week": 4425,
+    "stars_total": 81426,
+    "language": "Python"
+   },
+   {
+    "repo": "RinDig/icm-architect",
+    "url": "https://github.com/RinDig/icm-architect",
+    "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+    "stars_week": 4134,
+    "stars_total": 7191,
+    "language": "Python"
+   }
+  ]
+ }
+]

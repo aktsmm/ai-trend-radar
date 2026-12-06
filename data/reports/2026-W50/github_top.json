@@ -1,0 +1,202 @@
+{
+ "week": "2026-W50",
+ "generated_at": "2026-12-06T22:25:50Z",
+ "metric": "stars gained this week (github.com/trending, AI-filtered)",
+ "pages_ok": 5,
+ "pages_total": 5,
+ "excluded_count": 25,
+ "items": [
+  {
+   "rank": 1,
+   "repo": "stablyai/orca",
+   "url": "https://github.com/stablyai/orca",
+   "stars_week": 14537,
+   "stars_total": 160063,
+   "language": "TypeScript",
+   "topics": [
+    "agent-ide",
+    "ai-agents",
+    "automation",
+    "bot",
+    "claude-code",
+    "codex",
+    "ghostty",
+    "grok-bot"
+   ],
+   "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+   "one_liner": null,
+   "tag": "coding-agent"
+  },
+  {
+   "rank": 2,
+   "repo": "elementalsouls/Claude-BugHunter",
+   "url": "https://github.com/elementalsouls/Claude-BugHunter",
+   "stars_week": 8163,
+   "stars_total": 35864,
+   "language": "Python",
+   "topics": [
+    "ai-security",
+    "anthropic",
+    "application-security",
+    "bug-bounty",
+    "bugbounty",
+    "bugcrowd",
+    "claude",
+    "claude-code"
+   ],
+   "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identi",
+   "one_liner": null,
+   "tag": "coding-agent"
+  },
+  {
+   "rank": 3,
+   "repo": "obra/superpowers",
+   "url": "https://github.com/obra/superpowers",
+   "stars_week": 5922,
+   "stars_total": 333861,
+   "language": "Shell",
+   "topics": [
+    "ai",
+    "brainstorming",
+    "coding",
+    "obra",
+    "sdlc",
+    "skills",
+    "subagent-driven-development",
+    "superpowers"
+   ],
+   "description": "An agentic skills framework &amp; software development methodology that works.",
+   "one_liner": null,
+   "tag": "coding-agent"
+  },
+  {
+   "rank": 4,
+   "repo": "firecrawl/firecrawl",
+   "url": "https://github.com/firecrawl/firecrawl",
+   "stars_week": 5254,
+   "stars_total": 217561,
+   "language": "TypeScript",
+   "topics": [
+    "ai",
+    "ai-agents",
+    "ai-crawler",
+    "ai-scraping",
+    "ai-search",
+    "crawler",
+    "data-extraction",
+    "html-to-markdown"
+   ],
+   "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+   "one_liner": null,
+   "tag": "coding-agent"
+  },
+  {
+   "rank": 5,
+   "repo": "cathrynlavery/diagram-design",
+   "url": "https://github.com/cathrynlavery/diagram-design",
+   "stars_week": 4816,
+   "stars_total": 79881,
+   "language": "HTML",
+   "topics": [
+    "agent-skills",
+    "claude-code",
+    "codex",
+    "data-visualization",
+    "diagrams",
+    "drawio",
+    "mermaid",
+    "svg"
+   ],
+   "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+   "one_liner": null,
+   "tag": "learning"
+  },
+  {
+   "rank": 6,
+   "repo": "VoltAgent/awesome-design-md",
+   "url": "https://github.com/VoltAgent/awesome-design-md",
+   "stars_week": 4625,
+   "stars_total": 135723,
+   "language": null,
+   "topics": [
+    "awesome-list",
+    "design-md",
+    "design-system",
+    "design-tokens",
+    "figma",
+    "landing-page",
+    "vibe-coding",
+    "vibe-design"
+   ],
+   "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+   "one_liner": null,
+   "tag": "learning"
+  },
+  {
+   "rank": 7,
+   "repo": "zhouxiaoka/autoclip",
+   "url": "https://github.com/zhouxiaoka/autoclip",
+   "stars_week": 4478,
+   "stars_total": 22625,
+   "language": "Python",
+   "topics": [
+    "ai-agent",
+    "ai-video-editor",
+    "claude-code",
+    "content-repurposing",
+    "desktop-app",
+    "douyin",
+    "instagram-reels",
+    "local-first"
+   ],
+   "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping &amp; MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube",
+   "one_liner": null,
+   "tag": "coding-agent"
+  },
+  {
+   "rank": 8,
+   "repo": "mvanhorn/last30days-skill",
+   "url": "https://github.com/mvanhorn/last30days-skill",
+   "stars_week": 4425,
+   "stars_total": 81426,
+   "language": "Python",
+   "topics": [
+    "agent-skills",
+    "artificial-intelligence",
+    "automation",
+    "bot",
+    "command-line",
+    "data-science",
+    "dsh",
+    "dsh-plugin"
+   ],
+   "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.",
+   "one_liner": null,
+   "tag": "coding-agent"
+  },
+  {
+   "rank": 9,
+   "repo": "RinDig/icm-architect",
+   "url": "https://github.com/RinDig/icm-architect",
+   "stars_week": 4134,
+   "stars_total": 7191,
+   "language": "Python",
+   "topics": [],
+   "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+   "one_liner": null,
+   "tag": "coding-agent"
+  },
+  {
+   "rank": 10,
+   "repo": "HKUDS/CLI-Anything",
+   "url": "https://github.com/HKUDS/CLI-Anything",
+   "stars_week": 3951,
+   "stars_total": 71468,
+   "language": "Python",
+   "topics": [],
+   "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+   "one_liner": null,
+   "tag": "learning"
+  }
+ ]
+}

@@ -1,0 +1,150 @@
+{
+  "qwen4": {
+    "overview": {
+      "takeaway": "Qwen4-35B-A3B は、100 万トークンを扱えるオープンモデル。",
+      "stat": {"value": "100 万トークン", "label": "文脈の長さ"},
+      "steps": ["Ollama で入れる", "ollama run qwen4", "思考の強さを選ぶ"],
+      "changes": ["35B のうち 3B だけが動く MoE 構造", "思考の強さを 4 段階から選べる"],
+      "facts": [
+        {"k": "開発元", "v": "Alibaba(Qwen)"},
+        {"k": "規模", "v": "35B、動くのは 3B"},
+        {"k": "入力", "v": "テキストと画像"},
+        {"k": "ライセンス", "v": "Apache 2.0"}
+      ],
+      "refs": ["s1", "s2"]
+    },
+    "impact": {
+      "audience": "手元や自社の環境で、長い文脈のオープンモデルを試したい開発者",
+      "benefits": ["長い作業やコーディング向けの選択肢が増える", "Apache 2.0 と書かれており、業務利用を検討しやすい"],
+      "how_to": ["ollama run qwen4 を実行する", "本番は SGLang や vLLM のレシピを見る"],
+      "caveats": ["点数は発表の数字。自分の用途で確かめる", "Ollama の標準版は約 36GB と大きい"],
+      "terms": [
+        {"t": "MoE", "d": "一部の専門家だけを使うモデル構造"},
+        {"t": "文脈長", "d": "一度に読める入力の長さ"}
+      ],
+      "refs": ["s1", "s2"]
+    },
+    "sources": [
+      {"id": "s1", "title": "Qwen4-35B-A3B-FP8", "publisher": "Hugging Face (Qwen)", "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8", "date": "2026-12-04"},
+      {"id": "s2", "title": "qwen4", "publisher": "Ollama", "url": "https://ollama.com/library/qwen4"}
+    ]
+  },
+  "glm-5-4": {
+    "overview": {
+      "takeaway": "GLM 5.4 が Amazon Bedrock で一般提供になった。",
+      "stat": {"value": "100 万トークン", "label": "文脈の長さ(出力は最大 128K)"},
+      "steps": ["提供元を選ぶ", "モデルを指定", "思考の段階を選ぶ"],
+      "changes": ["GLM-5 の 28 層を 2 回繰り返す構造", "Mistral Cloud や Ollama でも使える"],
+      "facts": [
+        {"k": "開発元", "v": "Z.ai"},
+        {"k": "構造", "v": "Loop Transformer"},
+        {"k": "入力", "v": "テキストと画像"},
+        {"k": "提供先", "v": "Bedrock、Mistral、Ollama"}
+      ],
+      "refs": ["s1", "s2", "s3"]
+    },
+    "impact": {
+      "audience": "コーディングや長い作業のエージェントを、クラウドで運用したい開発チーム",
+      "benefits": ["Bedrock の管理の下で最新モデルを使える", "Mistral では GLM-5.3 と同じ API 価格と書かれている"],
+      "how_to": ["Bedrock のコンソールか API で選ぶ", "または ollama run glm-5.4:cloud を実行する"],
+      "caveats": ["性能は Z.ai の発表の数字で、Z.ai のページは未確認", "難問では長く考え、返答が遅くなることがある"],
+      "terms": [
+        {"t": "Loop Transformer", "d": "同じ層を繰り返して深く考えさせる構造"},
+        {"t": "Bedrock", "d": "AWS の生成 AI モデルの提供サービス"}
+      ],
+      "refs": ["s1", "s2", "s3"]
+    },
+    "sources": [
+      {"id": "s1", "title": "GLM 5.4 by Z.ai is now generally available on Amazon Bedrock", "publisher": "AWS", "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/", "date": "2026-12-04"},
+      {"id": "s2", "title": "GLM-5.4 is now available on Mistral Cloud", "publisher": "Mistral", "url": "https://mistral.ai/news/glm-5-4/", "date": "2026-12-02"},
+      {"id": "s3", "title": "glm-5.4", "publisher": "Ollama", "url": "https://ollama.com/library/glm-5.4"}
+    ]
+  },
+  "cellgemma": {
+    "overview": {
+      "takeaway": "CellGemma は、細胞の薬への反応を予測するオープンモデル。",
+      "stat": {"value": "5.64 億", "label": "学習に使った細胞の状態"},
+      "steps": ["細胞の状態を入れる", "薬や遺伝子を指定", "反応を予測"],
+      "changes": ["薬の候補を実験の前に絞り込める", "1 台の GPU で動かせるとされる"],
+      "facts": [
+        {"k": "開発元", "v": "Google DeepMind"},
+        {"k": "土台", "v": "Gemma 4 E4B"},
+        {"k": "対象", "v": "薬、遺伝子の変化など"},
+        {"k": "ライセンス", "v": "Apache 2.0"}
+      ],
+      "refs": ["s1"]
+    },
+    "impact": {
+      "audience": "創薬や生物学の研究者、計算生物学に関心のある開発者",
+      "benefits": ["仮想的な薬の絞り込みを、手元で試せる", "Hugging Face、Colab、AI Studio から始められる"],
+      "how_to": ["Hugging Face からモデルを取得する", "または Colab や AI Studio で試す"],
+      "caveats": ["実験室での確認は発表の内容で、治療の保証ではない", "研究用で、専門知識が前提"],
+      "terms": [
+        {"t": "CAR T 細胞療法", "d": "免疫細胞を改変してがんを攻撃させる治療"},
+        {"t": "CRISPR", "d": "遺伝子を狙って変える技術"}
+      ],
+      "refs": ["s1"]
+    },
+    "sources": [
+      {"id": "s1", "title": "CellGemma: Predicting cell responses to help accelerate cancer research", "publisher": "Google DeepMind", "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/", "date": "2026-12-01"}
+    ]
+  },
+  "gh-stablyai-orca": {
+    "overview": {
+      "takeaway": "Orca は、複数のコーディングエージェントをまとめて動かすアプリ。",
+      "stat": {"value": "14,537", "label": "今週の増加スター(GitHub Trending)"},
+      "steps": ["アプリを入れる", "エージェントを選ぶ", "差分を見て指示"],
+      "changes": ["作業ごとに別の場所で並行して進める", "Slack や GitHub から頼めるボットがある"],
+      "facts": [
+        {"k": "公開元", "v": "stablyai"},
+        {"k": "ライセンス", "v": "MIT"},
+        {"k": "対応", "v": "デスクトップ、モバイル"},
+        {"k": "言語", "v": "TypeScript"}
+      ],
+      "refs": ["s1"]
+    },
+    "impact": {
+      "audience": "複数のコーディングエージェントを並行して使いたい開発者",
+      "benefits": ["自分の Claude Code や Codex をそのまま使える", "差分に行単位でコメントして指示を返せる"],
+      "how_to": ["orca.dev か Releases からアプリを入れる", "macOS は brew install --cask stablyai/orca/orca"],
+      "caveats": ["スターは注目度で、品質や安全性の保証ではない", "エージェントに任せる作業の権限は自分で確認する"],
+      "terms": [
+        {"t": "worktree", "d": "同じリポジトリの作業場所を分けて持つ Git の機能"},
+        {"t": "エージェント", "d": "自分で手順を考えて作業する AI"}
+      ],
+      "refs": ["s1"]
+    },
+    "sources": [
+      {"id": "s1", "title": "stablyai/orca", "publisher": "GitHub", "url": "https://github.com/stablyai/orca"}
+    ]
+  },
+  "gh-obra-superpowers": {
+    "overview": {
+      "takeaway": "Superpowers は、エージェントに開発の進め方を教えるスキル集。",
+      "stat": {"value": "5,922", "label": "今週の増加スター(GitHub Trending)"},
+      "steps": ["スキルを入れる", "作りたい物を話す", "計画に沿って実装"],
+      "changes": ["設計と計画を確認してから実装する", "サブエージェントが作業を見直す"],
+      "facts": [
+        {"k": "公開元", "v": "obra"},
+        {"k": "種類", "v": "エージェント用スキル"},
+        {"k": "対応", "v": "Claude Code、Codex ほか"},
+        {"k": "言語", "v": "Shell"}
+      ],
+      "refs": ["s1"]
+    },
+    "impact": {
+      "audience": "コーディングエージェントでの開発を、決まった手順で進めたい開発者",
+      "benefits": ["毎回プロンプトを工夫せず、決まった流れで進められる", "使うエージェントごとの導入手順が README にある"],
+      "how_to": ["Claude Code は /plugin install superpowers@claude-plugins-official", "Copilot CLI などは README の手順に従う"],
+      "caveats": ["スターは注目度で、品質や安全性の保証ではない", "エージェントが長く自動で動くため、結果を自分で確認する"],
+      "terms": [
+        {"t": "スキル", "d": "エージェントに作業手順を教えるファイル"},
+        {"t": "サブエージェント", "d": "親の指示で作業を分担する別の AI"}
+      ],
+      "refs": ["s1"]
+    },
+    "sources": [
+      {"id": "s1", "title": "obra/superpowers", "publisher": "GitHub", "url": "https://github.com/obra/superpowers"}
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "term": "文脈の長さ",
+    "kind": "基礎",
+    "short": "AI が一度に読める入力の長さ",
+    "explain": "AI が一度の会話で読み込める文章の量。トークンという単位で数える。長いほど、大きな資料やコード全体を渡して相談しやすい。",
+    "entity": "qwen4",
+    "ref": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8"
+  },
+  {
+    "term": "CAR T 細胞療法",
+    "kind": "基礎",
+    "short": "免疫細胞を改変してがんを攻撃させる治療",
+    "explain": "患者の免疫細胞を取り出し、がん細胞の目印を見つけるよう改変して戻す治療。血液のがんで広く使われ、他のがんへの応用が研究されている。",
+    "entity": "cellgemma",
+    "ref": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
+  },
+  {
+    "term": "worktree",
+    "kind": "仕組み",
+    "short": "同じリポジトリの作業場所を分ける Git の機能",
+    "explain": "1 つのリポジトリから、ブランチごとに別のフォルダを作る Git の機能。複数のエージェントが互いのファイルを壊さず、並行して作業できる。",
+    "entity": "gh-stablyai-orca",
+    "ref": "https://github.com/stablyai/orca"
+  }
+]

@@ -1,0 +1,132 @@
+{
+  "week": "2026-W50",
+  "selected_on": "2026-12-07",
+  "selection_policy": "候補6件のうち、一次情報の本文を確認できた5件(model 3 / github-trending 2)を掲載。Claude-BugHunter は攻撃的セキュリティ用のため見送り。",
+  "entities": {
+    "qwen4": {
+      "selection_reason": "model 代表。Alibaba の Qwen チームが、100 万トークンの文脈を持つオープンモデル Qwen4-35B-A3B を公開し、Ollama でも配布が始まった。",
+      "verification_status": "verified",
+      "display": "Alibaba Qwen4-35B-A3B",
+      "official_urls": [
+        "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
+        "https://ollama.com/library/qwen4"
+      ],
+      "checks": [
+        {
+          "mcp_name": "page-capture",
+          "tool": "fetch",
+          "query": "Qwen/Qwen4-35B-A3B-FP8 model card",
+          "evidence_urls": ["https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8"],
+          "evidence_published_at": "2026-12-04",
+          "result": "Qwen 公式の Hugging Face モデルカードで、35B パラメータのうち 3B が動く MoE 構造、線形アテンションとスパースアテンションの組み合わせ、100 万トークンの文脈、思考の強さ 4 段階、SGLang / vLLM などでの提供方法を確認",
+          "retrieved_at": "2026-12-07T07:28:00+09:00"
+        },
+        {
+          "mcp_name": "page-capture",
+          "tool": "fetch",
+          "query": "ollama qwen4",
+          "evidence_urls": ["https://ollama.com/library/qwen4"],
+          "evidence_published_at": null,
+          "result": "Apache 2.0、画像入力に対応、ollama run qwen4 での起動、約 36GB のサイズを確認",
+          "retrieved_at": "2026-12-07T07:28:00+09:00"
+        }
+      ]
+    },
+    "glm-5-4": {
+      "selection_reason": "model 代表。Z.ai の新しい旗艦モデル GLM 5.4 が Amazon Bedrock で一般提供となり、Mistral Cloud や Ollama でも使えるようになった。",
+      "verification_status": "partially_verified",
+      "display": "Z.ai GLM 5.4",
+      "official_urls": [
+        "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/",
+        "https://mistral.ai/news/glm-5-4/",
+        "https://ollama.com/library/glm-5.4"
+      ],
+      "checks": [
+        {
+          "mcp_name": "page-capture",
+          "tool": "fetch",
+          "query": "GLM 5.4 by Z.ai is now generally available on Amazon Bedrock",
+          "evidence_urls": ["https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/"],
+          "evidence_published_at": "2026-12-04",
+          "result": "AWS の発表(Dec 4, 2026)で、Loop Transformer 構造、GLM-5 の 28 層を 2 回繰り返すこと、100 万トークンの文脈と最大 128K の出力、思考の 3 段階を確認(Z.ai 自身のページは未確認)",
+          "retrieved_at": "2026-12-07T07:28:00+09:00"
+        },
+        {
+          "mcp_name": "page-capture",
+          "tool": "fetch",
+          "query": "GLM-5.4 is now available on Mistral Cloud",
+          "evidence_urls": ["https://mistral.ai/news/glm-5-4/"],
+          "evidence_published_at": "2026-12-02",
+          "result": "Mistral Cloud での提供、EU の地域エンドポイント、画像入力、入力 100 万トークン、GLM-5.3 と同じ API 価格を確認",
+          "retrieved_at": "2026-12-07T07:28:00+09:00"
+        },
+        {
+          "mcp_name": "page-capture",
+          "tool": "fetch",
+          "query": "ollama glm-5.4",
+          "evidence_urls": ["https://ollama.com/library/glm-5.4"],
+          "evidence_published_at": null,
+          "result": "ollama run glm-5.4:cloud で使えること、Z.ai の試験で出力トークンが 10〜14% 減ったこと、難問では長く考える制限を確認",
+          "retrieved_at": "2026-12-07T07:28:00+09:00"
+        }
+      ]
+    },
+    "cellgemma": {
+      "selection_reason": "model 代表。Google DeepMind が、細胞が薬にどう反応するかを予測するオープンモデル CellGemma を公開した。",
+      "verification_status": "verified",
+      "category": "model",
+      "kind": "model",
+      "display": "Google CellGemma",
+      "official_urls": [
+        "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
+      ],
+      "checks": [
+        {
+          "mcp_name": "page-capture",
+          "tool": "fetch",
+          "query": "CellGemma: Predicting cell responses to help accelerate cancer research",
+          "evidence_urls": ["https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"],
+          "evidence_published_at": "2026-12-01",
+          "result": "Gemma 4 E4B 系の小型モデルで、5 億 6,400 万を超える細胞の状態で学習し、Apache 2.0 で公開、実験室で薬の候補を確かめたことを確認",
+          "retrieved_at": "2026-12-07T07:28:00+09:00"
+        }
+      ]
+    },
+    "gh-stablyai-orca": {
+      "selection_reason": "GitHub 急上昇のリポジトリ。Claude Code や Codex など複数のコーディングエージェントを、1 つのアプリで並べて動かして見守るオープンソースの道具。",
+      "verification_status": "partially_verified",
+      "category": "github-trending",
+      "kind": "repo",
+      "display": "stablyai/orca",
+      "official_urls": ["https://github.com/stablyai/orca"],
+      "checks": [
+        {
+          "mcp_name": "page-capture",
+          "tool": "fetch",
+          "query": "stablyai/orca README",
+          "evidence_urls": ["https://github.com/stablyai/orca"],
+          "result": "MIT ライセンス、デスクトップとモバイルのアプリ、worktree ごとの並列実行、Slack や GitHub から頼めるボット、導入手順を README で確認",
+          "retrieved_at": "2026-12-07T07:28:00+09:00"
+        }
+      ]
+    },
+    "gh-obra-superpowers": {
+      "selection_reason": "GitHub 急上昇のリポジトリ。コーディングエージェントに、設計から計画、実装、レビューまでの進め方を覚えさせるスキル集。",
+      "verification_status": "partially_verified",
+      "category": "github-trending",
+      "kind": "repo",
+      "display": "obra/superpowers",
+      "official_urls": ["https://github.com/obra/superpowers"],
+      "checks": [
+        {
+          "mcp_name": "page-capture",
+          "tool": "fetch",
+          "query": "obra/superpowers README",
+          "evidence_urls": ["https://github.com/obra/superpowers"],
+          "result": "ブレインストーミング、計画、サブエージェントによる開発という基本の流れと、Claude Code、Codex、Cursor、GitHub Copilot CLI などへの導入手順を README で確認",
+          "retrieved_at": "2026-12-07T07:28:00+09:00"
+        }
+      ]
+    }
+  }
+}

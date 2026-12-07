@@ -12,9 +12,6 @@ permissions:
   contents: read
   issues: write
   pull-requests: read
-concurrency:
-  group: watchdog
-  cancel-in-progress: false
 jobs:
   fast-alert:
     if: github.event_name == 'workflow_run' && (github.event.workflow_run.conclusion == 'failure' || github.event.workflow_run.conclusion == 'startup_failure')
@@ -45,6 +42,10 @@ jobs:
           if [ -n "$open" ]; then gh issue comment "$open" -R "$REPO" --body "$body" || true; else gh issue create -R "$REPO" --title "$title" --body "$body" || true; fi
   guard:
     if: github.event_name != 'workflow_run'
+    # only the scheduled guard is serialized: a workflow-level group let the many skipped workflow_run events cancel a pending failure alert
+    concurrency:
+      group: watchdog
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 10
     env:

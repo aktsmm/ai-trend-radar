@@ -38,9 +38,9 @@ class WorkflowSecurityTest(unittest.TestCase):
         self.assertIn("workflow_run:", text)
         self.assertIn("types: [completed]", text)
         self.assertIn("fast-alert:", text)
-        self.assertRegex(text, r"workflows: \[\"pages\", \"radar\", \"AI Trend Radar")
+        self.assertRegex(text, r"workflows: \[\"pages\", \"radar\", \"auto-merge-digest\", \"AI Trend Radar")
         # workflow_run matches the workflows by their `name:`; a rename would silently disable the alert
-        for wf, nm in (("pages.yml", "pages"), ("radar.yml", "radar"), ("digest.lock.yml", "AI Trend Radar — weekly brief drafting")):
+        for wf, nm in (("pages.yml", "pages"), ("radar.yml", "radar"), ("auto-merge-digest.yml", "auto-merge-digest"), ("digest.lock.yml", "AI Trend Radar — weekly brief drafting")):
             self.assertRegex((DIR / wf).read_text(encoding="utf-8"), r"(?m)^name:\s*[\"\x27]?" + re.escape(nm) + r"[\"\x27]?\s*$")
         # the scheduled job must not run for workflow_run events (it would retry/re-dispatch on every completion)
         guard = text[text.index("  guard:"):]
@@ -67,6 +67,28 @@ class WorkflowSecurityTest(unittest.TestCase):
         self.assertNotIn("github.event.schedule", text)
         self.assertIn("analyze.report_due", text)
         self.assertEqual(text.count("steps.due.outputs.due == '1'"), 2, "report step and digest start must share the due rule")
+
+    def test_actions_policy_allows_pull_request_target_only_for_auto_merge(self):
+        # regression: from 2026-12-02 public repos block pull_request_target unless a policy allows it; the unlisted trigger ended as startup_failure
+        import json
+        policy = json.loads((DIR.parent.parent / "config" / "actions-policy.json").read_text(encoding="utf-8"))
+        self.assertEqual(policy["enforcement"], "active")
+        self.assertEqual(policy["conditions"]["workflow_path"]["include"], [".github/workflows/auto-merge-digest.yml"])
+        self.assertEqual(policy["rules"][0]["parameters"]["allowed_events"], ["pull_request_target"])
+        users = [f.name for f in DIR.glob("*.yml") if "pull_request_target" in f.read_text(encoding="utf-8").split("jobs:")[0]]
+        self.assertEqual(users, ["auto-merge-digest.yml"], "any other workflow using pull_request_target needs its own policy entry and a security review")
+
+    def test_watchdog_reports_startup_failures_and_watches_auto_merge(self):
+        text = (DIR / "watchdog.yml").read_text(encoding="utf-8")
+        self.assertIn("startup_failure", text)
+        self.assertRegex(text, r"workflows: \[[^\]]*\"auto-merge-digest\"")
+        self.assertRegex((DIR / "auto-merge-digest.yml").read_text(encoding="utf-8"), r"(?m)^name:\s*auto-merge-digest\s*$")
+
+    def test_auto_merge_trusts_the_real_pr_state_over_the_merge_command(self):
+        # regression: gh pr merge got a 502 after the merge had happened, so nothing was regenerated or deployed
+        text = (DIR / "auto-merge-digest.yml").read_text(encoding="utf-8")
+        self.assertIn('--json state --jq .state', text)
+        self.assertIn('"MERGED"', text)
 
     def test_generated_prs_are_selected_by_label_not_by_branch_name(self):
         # digest branches have been named digest/<week>-... and digest-<week>-...; a head: prefix search missed one form and PRs sat unnoticed

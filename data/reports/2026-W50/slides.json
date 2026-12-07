@@ -1,0 +1,85 @@
+{
+  "qwen4": [
+    {
+      "title": "Qwen4、100 万トークンのオープンモデル",
+      "diagram_type": "infographic",
+      "icon": "chip",
+      "stat": {"value": "100 万トークン", "label": "文脈の長さ(35B のうち 3B が動く)"},
+      "steps": ["Ollama で入れる", "ollama run qwen4", "思考の強さを選ぶ"],
+      "points": [
+        {"h": "何が起きた", "t": "Alibaba が、長い作業向けのオープンモデル Qwen4 を公開した"},
+        {"h": "何が変わる", "t": "長い入力でも速く、少ないメモリで動くよう作られている"},
+        {"h": "嬉しいこと", "t": "Apache 2.0 で、思考の強さを 4 段階から選べる"},
+        {"h": "注意", "t": "点数は発表の数字。標準版は約 36GB と大きい"}
+      ],
+      "official_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
+      "source_date": "2026-12-04"
+    }
+  ],
+  "glm-5-4": [
+    {
+      "title": "GLM 5.4 が Amazon Bedrock で一般提供",
+      "diagram_type": "infographic",
+      "icon": "cloud",
+      "stat": {"value": "100 万トークン", "label": "文脈の長さ(出力は最大 128K)"},
+      "steps": ["Bedrock か Mistral を選ぶ", "モデルを指定", "思考の段階を選ぶ"],
+      "points": [
+        {"h": "何が起きた", "t": "Z.ai の新しい旗艦モデルが、Amazon Bedrock で使えるようになった"},
+        {"h": "何が変わる", "t": "層を繰り返す構造で、パラメータを増やさず深く考えさせる"},
+        {"h": "嬉しいこと", "t": "コーディングや、画像を見ながらの作業に使える"},
+        {"h": "注意", "t": "性能は Z.ai の発表の数字。難問では返答が遅くなる"}
+      ],
+      "official_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/",
+      "source_date": "2026-12-04"
+    }
+  ],
+  "cellgemma": [
+    {
+      "title": "CellGemma、細胞の薬への反応を予測",
+      "diagram_type": "infographic",
+      "icon": "spark",
+      "stat": {"value": "5.64 億", "label": "学習に使った細胞の状態の数"},
+      "steps": ["細胞の状態を入れる", "薬や遺伝子の変化を指定", "反応を予測"],
+      "points": [
+        {"h": "何が起きた", "t": "Google DeepMind が、細胞の反応を予測するオープンモデルを公開した"},
+        {"h": "何が変わる", "t": "実験の前に、有望な薬の候補を仮想的に絞り込める"},
+        {"h": "嬉しいこと", "t": "1 台のワークステーション用 GPU で動かせるとされる"},
+        {"h": "注意", "t": "研究用。実験室での確認は発表の内容で、治療の保証ではない"}
+      ],
+      "official_url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "source_date": "2026-12-01"
+    }
+  ],
+  "gh-stablyai-orca": [
+    {
+      "title": "Orca、複数のエージェントをまとめて管理",
+      "diagram_type": "infographic",
+      "icon": "terminal",
+      "stat": {"value": "14,537", "label": "今週の増加スター(GitHub Trending)"},
+      "steps": ["アプリを入れる", "エージェントを選ぶ", "差分を見て指示"],
+      "points": [
+        {"h": "何が起きた", "t": "エージェントを並べて動かす MIT ライセンスのアプリが急上昇した"},
+        {"h": "何が変わる", "t": "作業ごとに別の場所を作り、並行して進められる"},
+        {"h": "嬉しいこと", "t": "自分の Claude Code や Codex を使い、スマホからも確認できる"},
+        {"h": "注意", "t": "スターは注目度で、品質や安全性の保証ではない"}
+      ],
+      "official_url": "https://github.com/stablyai/orca"
+    }
+  ],
+  "gh-obra-superpowers": [
+    {
+      "title": "Superpowers、エージェントに開発の型を",
+      "diagram_type": "infographic",
+      "icon": "layers",
+      "stat": {"value": "5,922", "label": "今週の増加スター(GitHub Trending)"},
+      "steps": ["スキルを入れる", "作りたい物を話す", "計画に沿って実装"],
+      "points": [
+        {"h": "何が起きた", "t": "エージェント用の開発手順のスキル集が急上昇した"},
+        {"h": "何が変わる", "t": "設計と計画を確認してから、サブエージェントが実装する"},
+        {"h": "嬉しいこと", "t": "多くのエージェントに入り、スキルは自動で呼び出される"},
+        {"h": "注意", "t": "スターは注目度で、品質や安全性の保証ではない"}
+      ],
+      "official_url": "https://github.com/obra/superpowers"
+    }
+  ]
+}

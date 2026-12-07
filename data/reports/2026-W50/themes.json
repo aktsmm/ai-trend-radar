@@ -1,0 +1,40 @@
+[
+  {
+    "id": "open-models-for-long-agent-work",
+    "title": "長い作業向けの新しいモデルが相次ぐ",
+    "confidence": "low",
+    "summary": "Qwen4 と GLM 5.4 は、どちらも 100 万トークンの文脈を持ち、コーディングや長い作業のエージェント向けとして紹介された。",
+    "background": [
+      "Qwen4 は Apache 2.0 のオープンモデル、GLM 5.4 は Bedrock などで提供される。",
+      "エージェントに長い作業を任せる需要が背景にあるのかもしれない(見立て)。"
+    ],
+    "entities": ["qwen4", "glm-5-4"],
+    "signals": [
+      {"entity": "qwen4", "note": "文脈の長さは標準で 100 万トークン"},
+      {"entity": "glm-5-4", "note": "100 万トークンの文脈と最大 128K の出力"}
+    ],
+    "refs": [
+      "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
+      "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/"
+    ]
+  },
+  {
+    "id": "managing-coding-agents",
+    "title": "エージェントを使いこなす道具",
+    "confidence": "low",
+    "summary": "Orca と Superpowers が、コーディングエージェントを並べて動かす、決まった手順で進めさせる、という使いこなしの道具として急上昇した。",
+    "background": [
+      "Orca は複数のエージェントの管理、Superpowers は開発手順のスキルを提供する。",
+      "エージェント本体の次に、運用の道具へ関心が移っているのかもしれない(見立て)。"
+    ],
+    "entities": ["gh-stablyai-orca", "gh-obra-superpowers"],
+    "signals": [
+      {"entity": "gh-stablyai-orca", "note": "作業ごとの worktree で、複数のエージェントが並行して進められる"},
+      {"entity": "gh-obra-superpowers", "note": "設計、計画、サブエージェントによる実装という流れで進める"}
+    ],
+    "refs": [
+      "https://github.com/stablyai/orca",
+      "https://github.com/obra/superpowers"
+    ]
+  }
+]

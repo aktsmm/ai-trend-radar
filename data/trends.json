@@ -708,13 +708,47 @@
     }
    ],
    "official_urls": [
-    "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-    "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-    "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
+    "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
+    "https://ollama.com/library/qwen4"
    ],
-   "official_verified": false,
+   "official_verified": true,
    "summary": "Qwen/Qwen4-35B-A3B-FP8 ― Qwen 4 is Alibaba&#39;s newest open model, is fast and efficient, built for long, multi-step work like coding,。8ソースで言及(代表: 「Qwen/Qwen4-35B-A3B」)",
-   "slides": [],
+   "slides": [
+    {
+     "title": "Qwen4、100 万トークンのオープンモデル",
+     "diagram_type": "infographic",
+     "icon": "chip",
+     "stat": {
+      "value": "100 万トークン",
+      "label": "文脈の長さ(35B のうち 3B が動く)"
+     },
+     "steps": [
+      "Ollama で入れる",
+      "ollama run qwen4",
+      "思考の強さを選ぶ"
+     ],
+     "points": [
+      {
+       "h": "何が起きた",
+       "t": "Alibaba が、長い作業向けのオープンモデル Qwen4 を公開した"
+      },
+      {
+       "h": "何が変わる",
+       "t": "長い入力でも速く、少ないメモリで動くよう作られている"
+      },
+      {
+       "h": "嬉しいこと",
+       "t": "Apache 2.0 で、思考の強さを 4 段階から選べる"
+      },
+      {
+       "h": "注意",
+       "t": "点数は発表の数字。標準版は約 36GB と大きい"
+      }
+     ],
+     "official_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
+     "source_date": "2026-12-04"
+    }
+   ],
    "score_breakdown": {
     "hf_models": 1.5,
     "github_new": 0.631,
@@ -790,10 +824,34 @@
      "via": "watchlist"
     }
    ],
-   "display": "Qwen4",
+   "display": "Alibaba Qwen4-35B-A3B",
    "verification": {
-    "status": "unverified",
-    "checks": []
+    "status": "verified",
+    "checks": [
+     {
+      "mcp_name": "page-capture",
+      "tool": "fetch",
+      "query": "Qwen/Qwen4-35B-A3B-FP8 model card",
+      "evidence_urls": [
+       "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8"
+      ],
+      "evidence_published_at": "2026-12-04",
+      "result": "Qwen 公式の Hugging Face モデルカードで、35B パラメータのうち 3B が動く MoE 構造、線形アテンションとスパースアテンションの組み合わせ、100 万トークンの文脈、思考の強さ 4 段階、SGLang / vLLM などでの提供方法を確認",
+      "retrieved_at": "2026-12-07T07:28:00+09:00"
+     },
+     {
+      "mcp_name": "page-capture",
+      "tool": "fetch",
+      "query": "ollama qwen4",
+      "evidence_urls": [
+       "https://ollama.com/library/qwen4"
+      ],
+      "evidence_published_at": null,
+      "result": "Apache 2.0、画像入力に対応、ollama run qwen4 での起動、約 36GB のサイズを確認",
+      "retrieved_at": "2026-12-07T07:28:00+09:00"
+     }
+    ],
+    "selection_reason": "model 代表。Alibaba の Qwen チームが、100 万トークンの文脈を持つオープンモデル Qwen4-35B-A3B を公開し、Ollama でも配布が始まった。"
    },
    "jp_reactions": [
     {
@@ -808,7 +866,122 @@
      "url": "https://note.com/npaka/n/ne2fe0dd7d968",
      "date": "2026-12-05"
     }
-   ]
+   ],
+   "url_checks": {
+    "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8": {
+     "status": 200,
+     "checked_at": "2026-12-07T01:39:41.889606+00:00"
+    },
+    "https://ollama.com/library/qwen4": {
+     "status": 200,
+     "checked_at": "2026-12-07T01:39:41.889606+00:00"
+    }
+   },
+   "digest": {
+    "summary": [
+     "Alibaba の Qwen チームが、オープンモデル Qwen4-35B-A3B を公開した。全体で 35B パラメータのうち、実際に動くのは 3B の MoE 構造で、画像も入力できる。",
+     "線形アテンションとスパースアテンションを組み合わせ、長い入力でも速く、メモリ(キャッシュ)も少なく済むとされる。文脈の長さは標準で 100 万トークン。",
+     "思考の強さを xhigh / high / low / off の 4 段階で選べる。Hugging Face のほか、Ollama では ollama run qwen4 で動かせ、ライセンスは Apache 2.0 と書かれている。"
+    ],
+    "why_trending": "Hugging Face、Ollama、unsloth の量子化版などが同時に出て、手元で動かす話題が広がった。",
+    "what_changes": [
+     "100 万トークンの文脈を持つモデルを、手元の環境でも試せる",
+     "思考の強さを選び、速さと精度を使い分けられる"
+    ],
+    "benefits": [
+     "コーディングや長い作業を任せるエージェント用に、選べるオープンモデルが増える",
+     "Apache 2.0 と書かれており、業務での利用を検討しやすい"
+    ],
+    "caveats": [
+     "ベンチマークの点数は Qwen の発表の数字。自分の用途で確かめる",
+     "Ollama の標準版は約 36GB。動かすには大きなメモリが要る"
+    ],
+    "audience": "手元や自社の環境で、長い文脈のオープンモデルを試したい開発者"
+   },
+   "deck": {
+    "overview": {
+     "takeaway": "Qwen4-35B-A3B は、100 万トークンを扱えるオープンモデル。",
+     "stat": {
+      "value": "100 万トークン",
+      "label": "文脈の長さ"
+     },
+     "steps": [
+      "Ollama で入れる",
+      "ollama run qwen4",
+      "思考の強さを選ぶ"
+     ],
+     "changes": [
+      "35B のうち 3B だけが動く MoE 構造",
+      "思考の強さを 4 段階から選べる"
+     ],
+     "facts": [
+      {
+       "k": "開発元",
+       "v": "Alibaba(Qwen)"
+      },
+      {
+       "k": "規模",
+       "v": "35B、動くのは 3B"
+      },
+      {
+       "k": "入力",
+       "v": "テキストと画像"
+      },
+      {
+       "k": "ライセンス",
+       "v": "Apache 2.0"
+      }
+     ],
+     "refs": [
+      "s1",
+      "s2"
+     ]
+    },
+    "impact": {
+     "audience": "手元や自社の環境で、長い文脈のオープンモデルを試したい開発者",
+     "benefits": [
+      "長い作業やコーディング向けの選択肢が増える",
+      "Apache 2.0 と書かれており、業務利用を検討しやすい"
+     ],
+     "how_to": [
+      "ollama run qwen4 を実行する",
+      "本番は SGLang や vLLM のレシピを見る"
+     ],
+     "caveats": [
+      "点数は発表の数字。自分の用途で確かめる",
+      "Ollama の標準版は約 36GB と大きい"
+     ],
+     "terms": [
+      {
+       "t": "MoE",
+       "d": "一部の専門家だけを使うモデル構造"
+      },
+      {
+       "t": "文脈長",
+       "d": "一度に読める入力の長さ"
+      }
+     ],
+     "refs": [
+      "s1",
+      "s2"
+     ]
+    },
+    "sources": [
+     {
+      "id": "s1",
+      "title": "Qwen4-35B-A3B-FP8",
+      "publisher": "Hugging Face (Qwen)",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
+      "date": "2026-12-04"
+     },
+     {
+      "id": "s2",
+      "title": "qwen4",
+      "publisher": "Ollama",
+      "url": "https://ollama.com/library/qwen4"
+     }
+    ]
+   }
   },
   {
    "rank": 2,
@@ -2749,12 +2922,47 @@
    ],
    "official_urls": [
     "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/",
-    "https://ollama.com/library/glm-5.4",
-    "https://openrouter.ai/z-ai/glm-5.4"
+    "https://mistral.ai/news/glm-5-4/",
+    "https://ollama.com/library/glm-5.4"
    ],
    "official_verified": true,
    "summary": "GLM 5.4 by Z.ai is now generally available on Amazon Bedrock ― Amazon Bedrock now supports GLM 5.4 from Z.ai, a model that extends coding beyond traditional software develop。4ソースで言及(代表: 「GLM 5.4 by Z.ai is now generally available on Amazon Bedrock」)",
-   "slides": [],
+   "slides": [
+    {
+     "title": "GLM 5.4 が Amazon Bedrock で一般提供",
+     "diagram_type": "infographic",
+     "icon": "cloud",
+     "stat": {
+      "value": "100 万トークン",
+      "label": "文脈の長さ(出力は最大 128K)"
+     },
+     "steps": [
+      "Bedrock か Mistral を選ぶ",
+      "モデルを指定",
+      "思考の段階を選ぶ"
+     ],
+     "points": [
+      {
+       "h": "何が起きた",
+       "t": "Z.ai の新しい旗艦モデルが、Amazon Bedrock で使えるようになった"
+      },
+      {
+       "h": "何が変わる",
+       "t": "層を繰り返す構造で、パラメータを増やさず深く考えさせる"
+      },
+      {
+       "h": "嬉しいこと",
+       "t": "コーディングや、画像を見ながらの作業に使える"
+      },
+      {
+       "h": "注意",
+       "t": "性能は Z.ai の発表の数字。難問では返答が遅くなる"
+      }
+     ],
+     "official_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/",
+     "source_date": "2026-12-04"
+    }
+   ],
    "score_breakdown": {
     "ollama": 0.56,
     "openrouter": 0.18,
@@ -2805,12 +3013,175 @@
      "via": "watchlist"
     }
    ],
-   "display": "Zhipu glm-5.4",
+   "display": "Z.ai GLM 5.4",
    "verification": {
-    "status": "unverified",
-    "checks": []
+    "status": "partially_verified",
+    "checks": [
+     {
+      "mcp_name": "page-capture",
+      "tool": "fetch",
+      "query": "GLM 5.4 by Z.ai is now generally available on Amazon Bedrock",
+      "evidence_urls": [
+       "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/"
+      ],
+      "evidence_published_at": "2026-12-04",
+      "result": "AWS の発表(Dec 4, 2026)で、Loop Transformer 構造、GLM-5 の 28 層を 2 回繰り返すこと、100 万トークンの文脈と最大 128K の出力、思考の 3 段階を確認(Z.ai 自身のページは未確認)",
+      "retrieved_at": "2026-12-07T07:28:00+09:00"
+     },
+     {
+      "mcp_name": "page-capture",
+      "tool": "fetch",
+      "query": "GLM-5.4 is now available on Mistral Cloud",
+      "evidence_urls": [
+       "https://mistral.ai/news/glm-5-4/"
+      ],
+      "evidence_published_at": "2026-12-02",
+      "result": "Mistral Cloud での提供、EU の地域エンドポイント、画像入力、入力 100 万トークン、GLM-5.3 と同じ API 価格を確認",
+      "retrieved_at": "2026-12-07T07:28:00+09:00"
+     },
+     {
+      "mcp_name": "page-capture",
+      "tool": "fetch",
+      "query": "ollama glm-5.4",
+      "evidence_urls": [
+       "https://ollama.com/library/glm-5.4"
+      ],
+      "evidence_published_at": null,
+      "result": "ollama run glm-5.4:cloud で使えること、Z.ai の試験で出力トークンが 10〜14% 減ったこと、難問では長く考える制限を確認",
+      "retrieved_at": "2026-12-07T07:28:00+09:00"
+     }
+    ],
+    "selection_reason": "model 代表。Z.ai の新しい旗艦モデル GLM 5.4 が Amazon Bedrock で一般提供となり、Mistral Cloud や Ollama でも使えるようになった。"
    },
-   "jp_reactions": []
+   "jp_reactions": [],
+   "url_checks": {
+    "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/": {
+     "status": 200,
+     "checked_at": "2026-12-07T01:39:41.889606+00:00"
+    },
+    "https://mistral.ai/news/glm-5-4/": {
+     "status": 200,
+     "checked_at": "2026-12-07T01:39:41.889606+00:00"
+    },
+    "https://ollama.com/library/glm-5.4": {
+     "status": 200,
+     "checked_at": "2026-12-07T01:39:41.889606+00:00"
+    }
+   },
+   "digest": {
+    "summary": [
+     "Z.ai の新しい旗艦モデル GLM 5.4 が、Amazon Bedrock で一般提供になった。Mistral Cloud や Ollama(クラウド版)でも使える。",
+     "Z.ai 初の Loop Transformer 構造で、GLM-5 の 28 層を 2 回繰り返し、パラメータを増やさずに深く考えさせる。文脈は 100 万トークン、出力は最大 128K トークン。",
+     "コードを書いて、ゲームや 3D モデルの設計など、ソフトウェア開発以外の作業もこなすことを狙っている。AWS によると、Bedrock では対象の企業顧客が使える。"
+    ],
+    "why_trending": "AWS、Mistral、Ollama が相次いで提供を発表し、主要な経路から使えるようになった。",
+    "what_changes": [
+     "Bedrock の管理の下で、Z.ai の最新モデルを使える",
+     "EU の地域エンドポイントを選びたい場合は Mistral Cloud も使える"
+    ],
+    "benefits": [
+     "コーディングエージェントや長い作業向けに、有力な選択肢が増える",
+     "Mistral では GLM-5.3 と同じ API の価格で使えると書かれている"
+    ],
+    "caveats": [
+     "性能の数字は Z.ai の発表で、AWS などは第三者の提供元。Z.ai のページは未確認",
+     "難しい問題では長く考えるため、返答が遅くなることがある"
+    ],
+    "audience": "コーディングや長い作業のエージェントを、クラウドで本番運用したい開発チーム"
+   },
+   "deck": {
+    "overview": {
+     "takeaway": "GLM 5.4 が Amazon Bedrock で一般提供になった。",
+     "stat": {
+      "value": "100 万トークン",
+      "label": "文脈の長さ(出力は最大 128K)"
+     },
+     "steps": [
+      "提供元を選ぶ",
+      "モデルを指定",
+      "思考の段階を選ぶ"
+     ],
+     "changes": [
+      "GLM-5 の 28 層を 2 回繰り返す構造",
+      "Mistral Cloud や Ollama でも使える"
+     ],
+     "facts": [
+      {
+       "k": "開発元",
+       "v": "Z.ai"
+      },
+      {
+       "k": "構造",
+       "v": "Loop Transformer"
+      },
+      {
+       "k": "入力",
+       "v": "テキストと画像"
+      },
+      {
+       "k": "提供先",
+       "v": "Bedrock、Mistral、Ollama"
+      }
+     ],
+     "refs": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "impact": {
+     "audience": "コーディングや長い作業のエージェントを、クラウドで運用したい開発チーム",
+     "benefits": [
+      "Bedrock の管理の下で最新モデルを使える",
+      "Mistral では GLM-5.3 と同じ API 価格と書かれている"
+     ],
+     "how_to": [
+      "Bedrock のコンソールか API で選ぶ",
+      "または ollama run glm-5.4:cloud を実行する"
+     ],
+     "caveats": [
+      "性能は Z.ai の発表の数字で、Z.ai のページは未確認",
+      "難問では長く考え、返答が遅くなることがある"
+     ],
+     "terms": [
+      {
+       "t": "Loop Transformer",
+       "d": "同じ層を繰り返して深く考えさせる構造"
+      },
+      {
+       "t": "Bedrock",
+       "d": "AWS の生成 AI モデルの提供サービス"
+      }
+     ],
+     "refs": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "sources": [
+     {
+      "id": "s1",
+      "title": "GLM 5.4 by Z.ai is now generally available on Amazon Bedrock",
+      "publisher": "AWS",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/",
+      "date": "2026-12-04"
+     },
+     {
+      "id": "s2",
+      "title": "GLM-5.4 is now available on Mistral Cloud",
+      "publisher": "Mistral",
+      "url": "https://mistral.ai/news/glm-5-4/",
+      "date": "2026-12-02"
+     },
+     {
+      "id": "s3",
+      "title": "glm-5.4",
+      "publisher": "Ollama",
+      "url": "https://ollama.com/library/glm-5.4"
+     }
+    ]
+   }
   },
   {
    "rank": 14,
@@ -2869,12 +3240,46 @@
     }
    ],
    "official_urls": [
-    "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-    "https://huggingface.co/google/cellgemma-e4b"
+    "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
    ],
    "official_verified": true,
    "summary": "CellGemma: Predicting cell responses to help accelerate cancer research。3ソースで言及(代表: 「CellGemma: Predicting cell responses to help accelerate canc」)",
-   "slides": [],
+   "slides": [
+    {
+     "title": "CellGemma、細胞の薬への反応を予測",
+     "diagram_type": "infographic",
+     "icon": "spark",
+     "stat": {
+      "value": "5.64 億",
+      "label": "学習に使った細胞の状態の数"
+     },
+     "steps": [
+      "細胞の状態を入れる",
+      "薬や遺伝子の変化を指定",
+      "反応を予測"
+     ],
+     "points": [
+      {
+       "h": "何が起きた",
+       "t": "Google DeepMind が、細胞の反応を予測するオープンモデルを公開した"
+      },
+      {
+       "h": "何が変わる",
+       "t": "実験の前に、有望な薬の候補を仮想的に絞り込める"
+      },
+      {
+       "h": "嬉しいこと",
+       "t": "1 台のワークステーション用 GPU で動かせるとされる"
+      },
+      {
+       "h": "注意",
+       "t": "研究用。実験室での確認は発表の内容で、治療の保証ではない"
+      }
+     ],
+     "official_url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+     "source_date": "2026-12-01"
+    }
+   ],
    "score_breakdown": {
     "hf_models": 0.708,
     "hf_spaces": 0.466,
@@ -2915,12 +3320,128 @@
      "via": "watchlist"
     }
    ],
-   "display": "Google cellgemma",
+   "display": "Google CellGemma",
    "verification": {
-    "status": "unverified",
-    "checks": []
+    "status": "verified",
+    "checks": [
+     {
+      "mcp_name": "page-capture",
+      "tool": "fetch",
+      "query": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "evidence_urls": [
+       "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
+      ],
+      "evidence_published_at": "2026-12-01",
+      "result": "Gemma 4 E4B 系の小型モデルで、5 億 6,400 万を超える細胞の状態で学習し、Apache 2.0 で公開、実験室で薬の候補を確かめたことを確認",
+      "retrieved_at": "2026-12-07T07:28:00+09:00"
+     }
+    ],
+    "selection_reason": "model 代表。Google DeepMind が、細胞が薬にどう反応するかを予測するオープンモデル CellGemma を公開した。"
    },
-   "jp_reactions": []
+   "jp_reactions": [],
+   "url_checks": {
+    "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/": {
+     "status": 200,
+     "checked_at": "2026-12-07T01:39:41.889606+00:00"
+    }
+   },
+   "digest": {
+    "summary": [
+     "Google DeepMind が、細胞が薬や遺伝子の変化にどう反応するかを予測するオープンモデル CellGemma を公開した。Gemma 4 E4B をもとにした小型モデルで、1 台のワークステーション用 GPU で動かせるとされる。",
+     "5 億 6,400 万を超える細胞の状態で学習し、薬、免疫のシグナル、CRISPR による遺伝子の変化などへの反応を予測する。",
+     "学術パートナーとの実験で、予測をもとに選んだ薬が、がん細胞を CAR T 細胞療法に反応しやすくすることを実験室で確かめたと発表している。"
+    ],
+    "why_trending": "AI で薬の候補を絞り込む実例として、Google DeepMind の発表が注目された。",
+    "what_changes": [
+     "実験の前に、薬や遺伝子の候補を仮想的に絞り込める",
+     "大きなクラウドなしで、手元の GPU で試せる"
+    ],
+    "benefits": [
+     "Apache 2.0 のオープンモデルで、研究者が自分の環境で試せる",
+     "Hugging Face、Colab、AI Studio から始められる"
+    ],
+    "caveats": [
+     "結果は発表の数字と実験室での確認で、治療の効果を保証するものではない",
+     "研究用の道具で、専門知識を持つ人が使う前提"
+    ],
+    "audience": "創薬や生物学の研究者、計算生物学に関心のある開発者"
+   },
+   "deck": {
+    "overview": {
+     "takeaway": "CellGemma は、細胞の薬への反応を予測するオープンモデル。",
+     "stat": {
+      "value": "5.64 億",
+      "label": "学習に使った細胞の状態"
+     },
+     "steps": [
+      "細胞の状態を入れる",
+      "薬や遺伝子を指定",
+      "反応を予測"
+     ],
+     "changes": [
+      "薬の候補を実験の前に絞り込める",
+      "1 台の GPU で動かせるとされる"
+     ],
+     "facts": [
+      {
+       "k": "開発元",
+       "v": "Google DeepMind"
+      },
+      {
+       "k": "土台",
+       "v": "Gemma 4 E4B"
+      },
+      {
+       "k": "対象",
+       "v": "薬、遺伝子の変化など"
+      },
+      {
+       "k": "ライセンス",
+       "v": "Apache 2.0"
+      }
+     ],
+     "refs": [
+      "s1"
+     ]
+    },
+    "impact": {
+     "audience": "創薬や生物学の研究者、計算生物学に関心のある開発者",
+     "benefits": [
+      "仮想的な薬の絞り込みを、手元で試せる",
+      "Hugging Face、Colab、AI Studio から始められる"
+     ],
+     "how_to": [
+      "Hugging Face からモデルを取得する",
+      "または Colab や AI Studio で試す"
+     ],
+     "caveats": [
+      "実験室での確認は発表の内容で、治療の保証ではない",
+      "研究用で、専門知識が前提"
+     ],
+     "terms": [
+      {
+       "t": "CAR T 細胞療法",
+       "d": "免疫細胞を改変してがんを攻撃させる治療"
+      },
+      {
+       "t": "CRISPR",
+       "d": "遺伝子を狙って変える技術"
+      }
+     ],
+     "refs": [
+      "s1"
+     ]
+    },
+    "sources": [
+     {
+      "id": "s1",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "publisher": "Google DeepMind",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "date": "2026-12-01"
+     }
+    ]
+   }
   },
   {
    "rank": 15,
@@ -3551,9 +4072,43 @@
    "official_urls": [
     "https://github.com/stablyai/orca"
    ],
-   "official_verified": false,
+   "official_verified": true,
    "summary": "GitHub 急上昇(週間): stablyai/orca(+14,537★): Orca lets you run a fleet of bots with your own subscription",
-   "slides": [],
+   "slides": [
+    {
+     "title": "Orca、複数のエージェントをまとめて管理",
+     "diagram_type": "infographic",
+     "icon": "terminal",
+     "stat": {
+      "value": "14,537",
+      "label": "今週の増加スター(GitHub Trending)"
+     },
+     "steps": [
+      "アプリを入れる",
+      "エージェントを選ぶ",
+      "差分を見て指示"
+     ],
+     "points": [
+      {
+       "h": "何が起きた",
+       "t": "エージェントを並べて動かす MIT ライセンスのアプリが急上昇した"
+      },
+      {
+       "h": "何が変わる",
+       "t": "作業ごとに別の場所を作り、並行して進められる"
+      },
+      {
+       "h": "嬉しいこと",
+       "t": "自分の Claude Code や Codex を使い、スマホからも確認できる"
+      },
+      {
+       "h": "注意",
+       "t": "スターは注目度で、品質や安全性の保証ではない"
+      }
+     ],
+     "official_url": "https://github.com/stablyai/orca"
+    }
+   ],
    "score_breakdown": {
     "github_trending": 14537.0
    },
@@ -3580,12 +4135,126 @@
      "language": "TypeScript"
     }
    ],
-   "display": "orca",
+   "display": "stablyai/orca",
    "verification": {
-    "status": "unverified",
-    "checks": []
+    "status": "partially_verified",
+    "checks": [
+     {
+      "mcp_name": "page-capture",
+      "tool": "fetch",
+      "query": "stablyai/orca README",
+      "evidence_urls": [
+       "https://github.com/stablyai/orca"
+      ],
+      "result": "MIT ライセンス、デスクトップとモバイルのアプリ、worktree ごとの並列実行、Slack や GitHub から頼めるボット、導入手順を README で確認",
+      "retrieved_at": "2026-12-07T07:28:00+09:00"
+     }
+    ],
+    "selection_reason": "GitHub 急上昇のリポジトリ。Claude Code や Codex など複数のコーディングエージェントを、1 つのアプリで並べて動かして見守るオープンソースの道具。"
    },
-   "jp_reactions": []
+   "jp_reactions": [],
+   "url_checks": {
+    "https://github.com/stablyai/orca": {
+     "status": 200,
+     "checked_at": "2026-12-07T01:39:41.889606+00:00"
+    }
+   },
+   "digest": {
+    "summary": [
+     "Orca は、Claude Code や Codex などのコーディングエージェントを、1 つのアプリでまとめて動かして見守るオープンソースの道具。MIT ライセンス。",
+     "作業ごとに独立した作業場所(worktree)を作るので、複数のエージェントが互いに邪魔せず並行して進められる。結果は差分で見直して、エージェントに指示を返せる。",
+     "Slack や GitHub から頼める「ボット」や、スマホのアプリもある。手元の契約をそのまま使う作りと説明されている。"
+    ],
+    "why_trending": "複数のエージェントを同時に使う流れの中で、管理する道具として今週の増加スターが多かった。",
+    "what_changes": [
+     "エージェントの作業を、画面を切り替えずに並べて見られる",
+     "席を離れても、スマホで確認して返事ができる"
+    ],
+    "benefits": [
+     "自分の Claude Code や Codex をそのまま使い、別の契約を増やさずに済む",
+     "差分に行単位でコメントして、エージェントにやり直しを頼める"
+    ],
+    "caveats": [
+     "スターは注目度で、品質や安全性の保証ではない",
+     "エージェントに作業を任せるため、権限と実行内容は自分で確認する"
+    ],
+    "audience": "複数のコーディングエージェントを並行して使いたい開発者"
+   },
+   "deck": {
+    "overview": {
+     "takeaway": "Orca は、複数のコーディングエージェントをまとめて動かすアプリ。",
+     "stat": {
+      "value": "14,537",
+      "label": "今週の増加スター(GitHub Trending)"
+     },
+     "steps": [
+      "アプリを入れる",
+      "エージェントを選ぶ",
+      "差分を見て指示"
+     ],
+     "changes": [
+      "作業ごとに別の場所で並行して進める",
+      "Slack や GitHub から頼めるボットがある"
+     ],
+     "facts": [
+      {
+       "k": "公開元",
+       "v": "stablyai"
+      },
+      {
+       "k": "ライセンス",
+       "v": "MIT"
+      },
+      {
+       "k": "対応",
+       "v": "デスクトップ、モバイル"
+      },
+      {
+       "k": "言語",
+       "v": "TypeScript"
+      }
+     ],
+     "refs": [
+      "s1"
+     ]
+    },
+    "impact": {
+     "audience": "複数のコーディングエージェントを並行して使いたい開発者",
+     "benefits": [
+      "自分の Claude Code や Codex をそのまま使える",
+      "差分に行単位でコメントして指示を返せる"
+     ],
+     "how_to": [
+      "orca.dev か Releases からアプリを入れる",
+      "macOS は brew install --cask stablyai/orca/orca"
+     ],
+     "caveats": [
+      "スターは注目度で、品質や安全性の保証ではない",
+      "エージェントに任せる作業の権限は自分で確認する"
+     ],
+     "terms": [
+      {
+       "t": "worktree",
+       "d": "同じリポジトリの作業場所を分けて持つ Git の機能"
+      },
+      {
+       "t": "エージェント",
+       "d": "自分で手順を考えて作業する AI"
+      }
+     ],
+     "refs": [
+      "s1"
+     ]
+    },
+    "sources": [
+     {
+      "id": "s1",
+      "title": "stablyai/orca",
+      "publisher": "GitHub",
+      "url": "https://github.com/stablyai/orca"
+     }
+    ]
+   }
   },
   {
    "rank": 21,
@@ -3732,9 +4401,43 @@
    "official_urls": [
     "https://github.com/obra/superpowers"
    ],
-   "official_verified": false,
+   "official_verified": true,
    "summary": "GitHub 急上昇(週間): obra/superpowers(+5,922★): An agentic skills framework &amp; software development metho",
-   "slides": [],
+   "slides": [
+    {
+     "title": "Superpowers、エージェントに開発の型を",
+     "diagram_type": "infographic",
+     "icon": "layers",
+     "stat": {
+      "value": "5,922",
+      "label": "今週の増加スター(GitHub Trending)"
+     },
+     "steps": [
+      "スキルを入れる",
+      "作りたい物を話す",
+      "計画に沿って実装"
+     ],
+     "points": [
+      {
+       "h": "何が起きた",
+       "t": "エージェント用の開発手順のスキル集が急上昇した"
+      },
+      {
+       "h": "何が変わる",
+       "t": "設計と計画を確認してから、サブエージェントが実装する"
+      },
+      {
+       "h": "嬉しいこと",
+       "t": "多くのエージェントに入り、スキルは自動で呼び出される"
+      },
+      {
+       "h": "注意",
+       "t": "スターは注目度で、品質や安全性の保証ではない"
+      }
+     ],
+     "official_url": "https://github.com/obra/superpowers"
+    }
+   ],
    "score_breakdown": {
     "github_trending": 5922.0
    },
@@ -3761,12 +4464,126 @@
      "language": "Shell"
     }
    ],
-   "display": "superpowers",
+   "display": "obra/superpowers",
    "verification": {
-    "status": "unverified",
-    "checks": []
+    "status": "partially_verified",
+    "checks": [
+     {
+      "mcp_name": "page-capture",
+      "tool": "fetch",
+      "query": "obra/superpowers README",
+      "evidence_urls": [
+       "https://github.com/obra/superpowers"
+      ],
+      "result": "ブレインストーミング、計画、サブエージェントによる開発という基本の流れと、Claude Code、Codex、Cursor、GitHub Copilot CLI などへの導入手順を README で確認",
+      "retrieved_at": "2026-12-07T07:28:00+09:00"
+     }
+    ],
+    "selection_reason": "GitHub 急上昇のリポジトリ。コーディングエージェントに、設計から計画、実装、レビューまでの進め方を覚えさせるスキル集。"
    },
-   "jp_reactions": []
+   "jp_reactions": [],
+   "url_checks": {
+    "https://github.com/obra/superpowers": {
+     "status": 200,
+     "checked_at": "2026-12-07T01:39:41.889606+00:00"
+    }
+   },
+   "digest": {
+    "summary": [
+     "Superpowers は、コーディングエージェントに開発の進め方を教える、スキルの集まりで、ソフトウェア開発の方法論として説明されている。",
+     "まず何を作りたいかを質問で整理し、設計を確認してから計画を立て、サブエージェントが作業して見直す、という流れで進める。",
+     "Claude Code、Codex、Cursor、GitHub Copilot CLI、Gemini CLI など多くのエージェントに導入でき、スキルは自動で呼び出される。"
+    ],
+    "why_trending": "多くのエージェントで使える開発手順のスキル集として、今週も増加スターが多かった。",
+    "what_changes": [
+     "いきなりコードを書かせず、設計と計画を先に確認する習慣がつく",
+     "長い作業も、計画に沿って進めさせやすくなる"
+    ],
+    "benefits": [
+     "プロンプトを毎回工夫しなくても、決まった流れで進められる",
+     "使うエージェントごとに導入手順が README にまとまっている"
+    ],
+    "caveats": [
+     "スターは注目度で、品質や安全性の保証ではない",
+     "エージェントが長く自動で動くため、計画と結果を自分で確認する"
+    ],
+    "audience": "コーディングエージェントでの開発を、決まった手順で進めたい開発者"
+   },
+   "deck": {
+    "overview": {
+     "takeaway": "Superpowers は、エージェントに開発の進め方を教えるスキル集。",
+     "stat": {
+      "value": "5,922",
+      "label": "今週の増加スター(GitHub Trending)"
+     },
+     "steps": [
+      "スキルを入れる",
+      "作りたい物を話す",
+      "計画に沿って実装"
+     ],
+     "changes": [
+      "設計と計画を確認してから実装する",
+      "サブエージェントが作業を見直す"
+     ],
+     "facts": [
+      {
+       "k": "公開元",
+       "v": "obra"
+      },
+      {
+       "k": "種類",
+       "v": "エージェント用スキル"
+      },
+      {
+       "k": "対応",
+       "v": "Claude Code、Codex ほか"
+      },
+      {
+       "k": "言語",
+       "v": "Shell"
+      }
+     ],
+     "refs": [
+      "s1"
+     ]
+    },
+    "impact": {
+     "audience": "コーディングエージェントでの開発を、決まった手順で進めたい開発者",
+     "benefits": [
+      "毎回プロンプトを工夫せず、決まった流れで進められる",
+      "使うエージェントごとの導入手順が README にある"
+     ],
+     "how_to": [
+      "Claude Code は /plugin install superpowers@claude-plugins-official",
+      "Copilot CLI などは README の手順に従う"
+     ],
+     "caveats": [
+      "スターは注目度で、品質や安全性の保証ではない",
+      "エージェントが長く自動で動くため、結果を自分で確認する"
+     ],
+     "terms": [
+      {
+       "t": "スキル",
+       "d": "エージェントに作業手順を教えるファイル"
+      },
+      {
+       "t": "サブエージェント",
+       "d": "親の指示で作業を分担する別の AI"
+      }
+     ],
+     "refs": [
+      "s1"
+     ]
+    },
+    "sources": [
+     {
+      "id": "s1",
+      "title": "obra/superpowers",
+      "publisher": "GitHub",
+      "url": "https://github.com/obra/superpowers"
+     }
+    ]
+   }
   },
   {
    "rank": 23,
@@ -4302,171 +5119,278 @@
    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
    "date": "2026-12-05",
-   "feed": "openai-news"
+   "feed": "openai-news",
+   "title_ja": "OpenAI と Anthropic、暗号技術の進展で共同声明",
+   "summary": "OpenAI と Anthropic が、ネット上で使われる一部の暗号技術に弱点があると報告した。NIST のポスト量子標準は影響を受けないとして、その早期の採用を支持している。"
   },
   {
    "vendor": "Anthropic",
    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
    "date": "2026-12-05",
-   "feed": "anthropic-news"
+   "feed": "anthropic-news",
+   "title_ja": "Anthropic と OpenAI、暗号技術の進展で共同声明",
+   "summary": ""
   },
   {
    "vendor": "Microsoft",
    "title": "Copilot usage metrics API adds user pull request activity",
    "url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/",
    "date": "2026-12-05",
-   "feed": "github-changelog"
+   "feed": "github-changelog",
+   "title_ja": "Copilot 利用状況 API にユーザーの PR 活動を追加",
+   "summary": "Copilot の利用状況 API のユーザー別レポートに、プルリクエストの活動が加わった。企業や組織の管理者が対象になる。"
   },
   {
    "vendor": "Microsoft",
    "title": "GitHub Copilot in VS Code, November 2026 releases",
    "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
    "date": "2026-12-05",
-   "feed": "github-changelog"
+   "feed": "github-changelog",
+   "title_ja": "GitHub Copilot in VS Code、2026 年 11 月の更新",
+   "summary": "VS Code の v1.145 から v1.148 までで提供された GitHub Copilot の主な更新をまとめた記事。"
   },
   {
    "vendor": "NVIDIA",
    "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
    "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/feed/",
    "date": "2026-12-05",
-   "feed": "nvidia-dev-blog"
+   "feed": "nvidia-dev-blog",
+   "title_ja": "NVIDIA NIM のチューニングでオープンモデルが 2x の処理量に",
+   "summary": "新しいオープンモデルが出たとき、推論チームは互換性のあるチェックポイントを選び、素早く本番に載せる必要がある。NVIDIA NIM のチューニングによる処理量の向上を紹介している。"
   },
   {
    "vendor": "Cohere",
    "title": "Cohere's Open Science Approach to Human-Centered AI",
    "url": "https://cohere.com/blog/the-cohere-effect",
    "date": "2026-12-05",
-   "feed": "cohere-blog"
+   "feed": "cohere-blog",
+   "title_ja": "Cohere のオープンサイエンスの取り組み",
+   "summary": ""
   },
   {
    "vendor": "Google",
    "title": "Commitment tuning: Training reasoning models without annotated rationales",
    "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
    "date": "2026-12-05",
-   "feed": "google-research-blog"
+   "feed": "google-research-blog",
+   "title_ja": "Commitment tuning:根拠の注釈なしで推論モデルを訓練",
+   "summary": ""
   },
   {
    "vendor": "OpenAI",
    "title": "Expanding AI access for California’s public servants",
    "url": "https://openai.com/index/expanding-ai-access-california-government",
    "date": "2026-12-05",
-   "feed": "openai-news"
+   "feed": "openai-news",
+   "title_ja": "カリフォルニア州の公務員に AI の利用を拡大",
+   "summary": "対象のカリフォルニア州と地方の機関は、ChatGPT Enterprise を、ユーザーごとの月額のプラットフォーム料金なしで利用できる。使用料は 50% 割引になり、見積もりを依頼できる。"
   },
   {
    "vendor": "NVIDIA",
    "title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
    "url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/feed/",
    "date": "2026-12-05",
-   "feed": "nvidia-dev-blog"
+   "feed": "nvidia-dev-blog",
+   "title_ja": "NVIDIA の Tensor Flop Utilization で GPU の計算効率を測る",
+   "summary": "LLM の学習では、MFU と HFU が学習効率を示す重要な指標になる。この記事は、それらを大規模にどう測るかを扱っている。"
   },
   {
    "vendor": "AWS",
    "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
    "url": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/",
    "date": "2026-12-05",
-   "feed": "aws-ml-blog"
+   "feed": "aws-ml-blog",
+   "title_ja": "AWS Quick と Kiro の利用状況を組織全体で把握",
+   "summary": "AWS Quick には、誰が Quick と Kiro をどれだけ使っているかを記録する利用データセットがある。設定の方法、普通の言葉での質問、閲覧権限の管理を説明している。"
   },
   {
    "vendor": "HuggingFace",
    "title": "Ash: a leading Physical AI model built for the edge",
    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
    "date": "2026-12-05",
-   "feed": "huggingface-blog"
+   "feed": "huggingface-blog",
+   "title_ja": "Ash:エッジ向けの物理 AI モデル",
+   "summary": ""
   },
   {
    "vendor": "Cohere",
    "title": "Sovereign AI in Germany",
    "url": "https://cohere.com/blog/sovereign-ai-in-germany",
    "date": "2026-12-04",
-   "feed": "cohere-blog"
+   "feed": "cohere-blog",
+   "title_ja": "ドイツのソブリン AI",
+   "summary": ""
   },
   {
    "vendor": "Microsoft",
    "title": "GitHub Copilot server-to-server authentication is now generally available",
    "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
    "date": "2026-12-04",
-   "feed": "github-changelog"
+   "feed": "github-changelog",
+   "title_ja": "GitHub Copilot のサーバー間認証が一般提供に",
+   "summary": "GitHub Copilot のサーバー間認証が一般提供になった。パブリックプレビューを経て、Copilot SDK で作ったサービスやエージェントが短命の認証情報を使えるようになる。"
   },
   {
    "vendor": "Together AI",
    "title": "Serverless AI inference: how it works and when to use it",
    "url": "https://www.together.ai/blog/serverless-ai-inference",
    "date": "2026-12-04",
-   "feed": "together-blog"
+   "feed": "together-blog",
+   "title_ja": "サーバーレス AI 推論の仕組みと使いどころ",
+   "summary": ""
   },
   {
    "vendor": "Together AI",
    "title": "NVIDIA H100 price in 2026: GPU, server, and cluster costs",
    "url": "https://www.together.ai/blog/nvidia-h100-price",
    "date": "2026-12-04",
-   "feed": "together-blog"
+   "feed": "together-blog",
+   "title_ja": "2026 年の NVIDIA H100 の価格",
+   "summary": ""
   },
   {
    "vendor": "Together AI",
    "title": "Open-source LLMs: licenses, model choice, and deployment",
    "url": "https://www.together.ai/blog/open-source-llms",
    "date": "2026-12-04",
-   "feed": "together-blog"
+   "feed": "together-blog",
+   "title_ja": "オープンソース LLM:ライセンス、モデル選び、展開",
+   "summary": ""
   },
   {
    "vendor": "Google",
    "title": "Introducing mid-conversation instructions in the Gemini API",
    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
    "date": "2026-12-04",
-   "feed": "google-ai-blog"
+   "feed": "google-ai-blog",
+   "title_ja": "Gemini API に会話の途中で指示を更新する機能",
+   "summary": "システム指示やツールを会話の途中で更新できる。プロンプトキャッシュを保ったまま使えるという発表。"
   },
   {
    "vendor": "NVIDIA",
    "title": "Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile",
    "url": "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/feed/",
    "date": "2026-12-04",
-   "feed": "nvidia-dev-blog"
+   "feed": "nvidia-dev-blog",
+   "title_ja": "NVIDIA CUDA Tile でタイルと SIMT を 1 つのカーネルに",
+   "summary": "NVIDIA CUDA Tile では、スレッドではなくタイルを単位に GPU カーネルを書ける。データのタイルを読み込み、まとめて処理して書き戻す。"
   },
   {
    "vendor": "Google",
    "title": "The latest AI news we announced in November 2026",
    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
    "date": "2026-12-04",
-   "feed": "google-ai-blog"
+   "feed": "google-ai-blog",
+   "title_ja": "Google の 2026 年 11 月の AI ニュース",
+   "summary": "Google が発表した最新の AI の更新をまとめた記事。"
   },
   {
    "vendor": "HuggingFace",
    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
    "url": "https://huggingface.co/blog/allenai/molmo3",
    "date": "2026-12-04",
-   "feed": "huggingface-blog"
+   "feed": "huggingface-blog",
+   "title_ja": "Molmo 3:オープンな視覚言語モデルに 3D 理解",
+   "summary": ""
   },
   {
    "vendor": "OpenAI",
    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
    "url": "https://openai.com/business/customer-stories/intuit",
    "date": "2026-12-03",
-   "feed": "openai-news"
+   "feed": "openai-news",
+   "title_ja": "Intuit と OpenAI、NightFalcon で複雑な業務を保護",
+   "summary": "NightFalcon は、Intuit の業務の文脈と OpenAI のサイバー能力を組み合わせたもの。調査を自動化し、対処を案内する。"
   },
   {
    "vendor": "Mistral",
    "title": "Introducing Mistral Crash Dynamics.",
    "url": "https://mistral.ai/news/mistral-crash-dynamics/",
    "date": "2026-12-03",
-   "feed": "mistral-news"
+   "feed": "mistral-news",
+   "title_ja": "Mistral Crash Dynamics を発表",
+   "summary": "Mistral Crash Dynamics(通称 Crashtral)は、車両全体の衝突の軌跡を数秒で予測すると紹介されている。"
   },
   {
    "vendor": "HuggingFace",
    "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
    "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
    "date": "2026-12-03",
-   "feed": "huggingface-blog"
+   "feed": "huggingface-blog",
+   "title_ja": "VisionPsy2:オンデバイス向けの小型視覚言語モデル",
+   "summary": ""
   },
   {
    "vendor": "Apple",
    "title": "HyperTransport: Amortized Conditioning of T2I Generative Models",
    "url": "https://machinelearning.apple.com/research/hypertransport-amortized-conditioning",
    "date": "2026-12-03",
-   "feed": "apple-ml-research"
+   "feed": "apple-ml-research",
+   "title_ja": "HyperTransport:画像生成モデルの条件付け",
+   "summary": "基盤モデルが大きくなるほど、振る舞いを効率よく確実に制御することが重要になる。ファインチューニングは費用がかかるという課題を扱う研究。"
   }
  ],
  "candidates_pool": 95,
- "themes": [],
- "rejected_candidates": {}
+ "themes": [
+  {
+   "id": "open-models-for-long-agent-work",
+   "title": "長い作業向けの新しいモデルが相次ぐ",
+   "confidence": "low",
+   "summary": "Qwen4 と GLM 5.4 は、どちらも 100 万トークンの文脈を持ち、コーディングや長い作業のエージェント向けとして紹介された。",
+   "background": [
+    "Qwen4 は Apache 2.0 のオープンモデル、GLM 5.4 は Bedrock などで提供される。",
+    "エージェントに長い作業を任せる需要が背景にあるのかもしれない(見立て)。"
+   ],
+   "entities": [
+    "qwen4",
+    "glm-5-4"
+   ],
+   "signals": [
+    {
+     "entity": "qwen4",
+     "note": "文脈の長さは標準で 100 万トークン"
+    },
+    {
+     "entity": "glm-5-4",
+     "note": "100 万トークンの文脈と最大 128K の出力"
+    }
+   ],
+   "refs": [
+    "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
+    "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/"
+   ]
+  },
+  {
+   "id": "managing-coding-agents",
+   "title": "エージェントを使いこなす道具",
+   "confidence": "low",
+   "summary": "Orca と Superpowers が、コーディングエージェントを並べて動かす、決まった手順で進めさせる、という使いこなしの道具として急上昇した。",
+   "background": [
+    "Orca は複数のエージェントの管理、Superpowers は開発手順のスキルを提供する。",
+    "エージェント本体の次に、運用の道具へ関心が移っているのかもしれない(見立て)。"
+   ],
+   "entities": [
+    "gh-stablyai-orca",
+    "gh-obra-superpowers"
+   ],
+   "signals": [
+    {
+     "entity": "gh-stablyai-orca",
+     "note": "作業ごとの worktree で、複数のエージェントが並行して進められる"
+    },
+    {
+     "entity": "gh-obra-superpowers",
+     "note": "設計、計画、サブエージェントによる実装という流れで進める"
+    }
+   ],
+   "refs": [
+    "https://github.com/stablyai/orca",
+    "https://github.com/obra/superpowers"
+   ]
+  }
+ ],
+ "rejected_candidates": {
+  "gh-elementalsouls-claude-bughunter": "攻撃的セキュリティ(脆弱性探しやレッドチーム)向けのツールで、掲載の対象外。"
+ }
 }

@@ -84,6 +84,14 @@ class WorkflowSecurityTest(unittest.TestCase):
         self.assertRegex(text, r"workflows: \[[^\]]*\"auto-merge-digest\"")
         self.assertRegex((DIR / "auto-merge-digest.yml").read_text(encoding="utf-8"), r"(?m)^name:\s*auto-merge-digest\s*$")
 
+    def test_watchdog_alerts_are_not_cancelled_by_skipped_runs(self):
+        # regression: with workflow-level concurrency, skipped workflow_run events cancelled a pending failure alert
+        import yaml
+        doc = yaml.safe_load((DIR / "watchdog.yml").read_text(encoding="utf-8"))
+        self.assertNotIn("concurrency", doc)
+        self.assertNotIn("concurrency", doc["jobs"]["fast-alert"])
+        self.assertEqual(doc["jobs"]["guard"]["concurrency"]["group"], "watchdog")
+
     def test_auto_merge_trusts_the_real_pr_state_over_the_merge_command(self):
         # regression: gh pr merge got a 502 after the merge had happened, so nothing was regenerated or deployed
         text = (DIR / "auto-merge-digest.yml").read_text(encoding="utf-8")

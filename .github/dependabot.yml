@@ -8,6 +8,9 @@ updates:
     open-pull-requests-limit: 3
     commit-message:
       prefix: "ci(deps)"
+    ignore:
+      # digest.lock.yml is compiler output (gh aw compile); bumping the action inside it alone breaks the lock file
+      - dependency-name: "github/gh-aw-actions/*"
   - package-ecosystem: pip
     directory: /
     schedule:

@@ -7,8 +7,11 @@ const $ = id => document.getElementById(id);
 const link = (u, label) => `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(label || u)}</a>`;
 const published = D.trends.filter(t => t.deck), cands = D.trends.filter(t => !t.deck);
 const ageDays = (Date.now() - Date.parse(D.last_successful_report_at)) / 86400000;
-if (ageDays > 9 && !location.pathname.includes("/w/")) { const w = document.createElement("p"); w.className = "stale"; w.setAttribute("role", "alert"); w.textContent = `注意: データの最終更新が ${Math.floor(ageDays)} 日前です。取得または更新が止まっている可能性があります(最新の状態は api/v1/health.json)。`; document.querySelector("main").prepend(w); }
-$("period").textContent = `対象期間 ${D.window.from} 〜 ${D.window.to}(${D.window.label}${D.window.partial ? "・集計途中" : ""}) / データ更新 ${D.last_successful_report_at.slice(0,16).replace("T"," ")} UTC` + (D.baseline.is_baseline ? ` / 蓄積 ${D.baseline.snapshots} 日分のため「今週の注目」表示` : "");
+const STALE_DAYS = 5;  // reports come out on Mon and Thu (gaps of 3-4 days), so older than this means a missed run (4 days of silence once went unnoticed)
+const jst = iso => new Date(Date.parse(iso) + 9 * 3600e3).toISOString().slice(5, 16).replace("-", "/").replace("T", " ");
+const agoText = ageDays < 1 ? "24 時間以内" : `${Math.floor(ageDays)} 日前`;
+if (ageDays > STALE_DAYS && !location.pathname.includes("/w/")) { const w = document.createElement("p"); w.className = "stale"; w.setAttribute("role", "alert"); w.textContent = `注意: データの最終更新が ${Math.floor(ageDays)} 日前です。取得または更新が止まっている可能性があります(最新の状態は api/v1/health.json)。`; document.querySelector("main").prepend(w); }
+$("period").textContent = `対象期間 ${D.window.from} 〜 ${D.window.to}(${D.window.label}${D.window.partial ? "・集計途中" : ""}) / データ更新 ${jst(D.last_successful_report_at)} JST(${agoText})` + (D.baseline.is_baseline ? ` / 蓄積 ${D.baseline.snapshots} 日分のため「今週の注目」表示` : "");
 
 const f = $("filters");
 ["all", ...CATS].forEach(c => {
@@ -134,7 +137,7 @@ const st = D.source_status, ng = Object.keys(st).filter(k => st[k].ok === false)
     $("weeknav").hidden = false;
   } catch (e) { /* offline or file://: the header menu still links to the archive */ }
 })();
-$("statusbar").innerHTML = `<b>${esc(D.window.label)}</b> ・ 掲載 <b>${published.length}</b> 件 ・ 観測候補 ${cands.length} 件 ・ 週次レポート ${Math.floor(ageDays) < 1 ? "24 時間以内" : Math.floor(ageDays) + " 日前"} ・ 収集元 ${Object.keys(st).length - ng.length}/${Object.keys(st).length}${ng.length ? ` <span class="ng">(未取得 ${ng.length})</span>` : ""} ・ <a href="about.html">しくみと運用状況</a>`;
+$("statusbar").innerHTML = `<b>${esc(D.window.label)}</b> ・ 掲載 <b>${published.length}</b> 件 ・ 観測候補 ${cands.length} 件 ・ 週次レポート ${agoText} ・ 収集元 ${Object.keys(st).length - ng.length}/${Object.keys(st).length}${ng.length ? ` <span class="ng">(未取得 ${ng.length})</span>` : ""} ・ <a href="about.html">しくみと運用状況</a>`;
 $("meta").textContent = `掲載 ${published.length} 件 / 観測候補 ${cands.length} 件 / 取得成功 ${Object.keys(st).length - ng.length}/${Object.keys(st).length}` + (ng.length ? `(取得できなかった: ${ng.join(", ")})` : "") + ` / 公開日が確認できず保留 ${D.pending.length} 件 / X 検索: ${D.x_integration.search && D.x_integration.search.ok ? "利用可" : "利用不可(ウォッチリストで補完)"}`;
 
 const dlg = $("dlg");

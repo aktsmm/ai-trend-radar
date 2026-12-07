@@ -83,7 +83,14 @@ jobs:
             if validate > /tmp/validate.log 2>&1; then ok=1; else ok=0; fi
             cat /tmp/validate.log
             if [ $ok = 1 ]; then
-              if gh pr merge "$n" --squash --match-head-commit "$oid"; then
+              # a 502 from the API can come back after the merge already happened (12/03: PR merged, gh exited non-zero, no regeneration and no deploy), so ask for the real state
+              done_merge=0
+              for try in 1 2 3; do
+                gh pr merge "$n" --squash --match-head-commit "$oid" && { done_merge=1; break; }
+                [ "$(gh pr view "$n" --json state --jq .state 2>/dev/null)" = "MERGED" ] && { echo "PR #$n is merged despite the error above"; done_merge=1; break; }
+                sleep $((try * 5))
+              done
+              if [ "$done_merge" = 1 ]; then
                 merged=$((merged+1))
                 # whatever generated files the PR carried are replaced by the trusted regeneration
                 git fetch -q origin "$BASE"; git reset -q --hard "origin/$BASE"

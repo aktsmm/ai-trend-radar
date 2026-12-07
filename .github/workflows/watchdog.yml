@@ -53,7 +53,7 @@ jobs:
       MAX_AGENT_MIN: "75"
       MAX_STALE_DAYS: "9"
     steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4   # for analyze.report_due (the same due rule radar.yml uses)
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v4   # for analyze.report_due (the same due rule radar.yml uses)
       - name: Cancel digest runs stuck longer than MAX_AGENT_MIN
         run: |
           now=$(date +%s)

@@ -3,19 +3,21 @@
     "id": "open-models-for-long-agent-work",
     "title": "長い作業向けの新しいモデルが相次ぐ",
     "confidence": "low",
-    "summary": "Qwen4 と GLM 5.4 は、どちらも 100 万トークンの文脈を持ち、コーディングや長い作業のエージェント向けとして紹介された。",
+    "summary": "Qwen4、GLM 5.4、MiniMax M4 は、いずれも 100 万トークンの文脈を持つモデルとして発表された。長い作業を任せる使い方が前提になっている。",
     "background": [
-      "Qwen4 は Apache 2.0 のオープンモデル、GLM 5.4 は Bedrock などで提供される。",
+      "Qwen4 は Apache 2.0 のオープンモデル、GLM 5.4 は Bedrock などで提供、M4 は API と重みの公開予定。",
       "エージェントに長い作業を任せる需要が背景にあるのかもしれない(見立て)。"
     ],
-    "entities": ["qwen4", "glm-5-4"],
+    "entities": ["qwen4", "glm-5-4", "minimax"],
     "signals": [
       {"entity": "qwen4", "note": "文脈の長さは標準で 100 万トークン"},
-      {"entity": "glm-5-4", "note": "100 万トークンの文脈と最大 128K の出力"}
+      {"entity": "glm-5-4", "note": "100 万トークンの文脈と最大 128K の出力"},
+      {"entity": "minimax", "note": "2.74 兆パラメータで 100 万トークンの文脈、KV キャッシュを 1/4 に"}
     ],
     "refs": [
       "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
-      "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/"
+      "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/",
+      "https://www.minimax.io/blog/m4"
     ]
   },
   {

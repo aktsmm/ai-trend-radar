@@ -147,7 +147,162 @@
      "retrieved_at": "2026-12-07T07:28:00+09:00"
     }
    ]
+  },
+ "minimax": {
+  "selection_reason": "model 代表。MiniMax が、全体 2.74 兆パラメータで 100 万トークンの文脈を持つ新しい旗艦モデル M4 を発表した。",
+  "verification_status": "verified",
+  "category": "model",
+  "kind": "model",
+  "display": "MiniMax M4",
+  "official_urls": [
+  "https://www.minimax.io/blog/m4",
+  "https://github.com/MiniMax-AI/MiniMax-M4"
+  ],
+  "checks": [
+  {
+   "mcp_name": "page-capture",
+   "tool": "fetch",
+   "query": "MiniMax M4: The Intelligence Frontier Under Compute Constraints",
+   "evidence_urls": ["https://www.minimax.io/blog/m4"],
+   "evidence_published_at": "2026-12-04",
+   "result": "MiniMax 公式ブログで、全体 2.74 兆・1 トークンあたり 660 億のパラメータ、100 万トークンの文脈、スパースアテンション MSA2 と KV キャッシュの SSD 退避、API 価格を確認",
+   "retrieved_at": "2026-12-10T14:58:00+09:00"
+  },
+  {
+   "mcp_name": "page-capture",
+   "tool": "fetch",
+   "query": "MiniMax-AI/MiniMax-M4 README",
+   "evidence_urls": ["https://github.com/MiniMax-AI/MiniMax-M4"],
+   "evidence_published_at": null,
+   "result": "技術レポートへのリンクと、オープンウェイトのモデルであること、重みは「近日公開(We will release the weights soon)」と書かれていることを確認",
+   "retrieved_at": "2026-12-10T14:58:00+09:00"
   }
+  ]
+ },
+ "transcribe-2": {
+  "selection_reason": "model 代表。Cohere が、オープンウェイトの音声認識モデル Transcribe 2 と小型版 Nano を Apache 2.0 で公開した。",
+  "verification_status": "verified",
+  "category": "model",
+  "kind": "model",
+  "display": "Cohere Transcribe 2",
+  "official_urls": ["https://cohere.com/blog/transcribe-2"],
+  "checks": [
+  {
+   "mcp_name": "page-capture",
+   "tool": "fetch",
+   "query": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+   "evidence_urls": ["https://cohere.com/blog/transcribe-2"],
+   "evidence_published_at": "2026-12-07",
+   "result": "Cohere 公式ブログで、2B と 450M の 2 モデル、14 言語、Apache 2.0、単語ごとのタイムスタンプと言語の自動判定、Open ASR Leaderboard での英語の単語誤り率 4.39%(発表の数字)を確認",
+   "retrieved_at": "2026-12-10T14:58:00+09:00"
+  }
+  ]
+ },
+ "banana-3": {
+  "selection_reason": "model 代表。Google が、画像の一部だけを精密に編集できる画像モデル Nano Banana 3 を Gemini アプリ、Google 検索、API などで公開した。",
+  "verification_status": "verified",
+  "category": "model",
+  "kind": "model",
+  "display": "Google Nano Banana 3",
+  "official_urls": [
+  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+  "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+  ],
+  "checks": [
+  {
+   "mcp_name": "page-capture",
+   "tool": "fetch",
+   "query": "Nano Banana 3 brings precise creative control to your images",
+   "evidence_urls": ["https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"],
+   "evidence_published_at": "2026-12-08",
+   "result": "Google の発表で、物体の切り出し、レイヤー分割、透明背景、色コードの指定、複数回の編集での一貫性、最大 8K への拡大、SynthID と C2PA の付与、提供先を確認",
+   "retrieved_at": "2026-12-10T14:58:00+09:00"
+  },
+  {
+   "mcp_name": "page-capture",
+   "tool": "fetch",
+   "query": "Create and edit images in Search with Nano Banana 3",
+   "evidence_urls": ["https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"],
+   "evidence_published_at": "2026-12-08",
+   "result": "Google 検索で世界に順次提供されること、18 歳以上のログインユーザーが対象であることを確認",
+   "retrieved_at": "2026-12-10T14:58:00+09:00"
+  }
+  ]
+ },
+ "gh-coding-agent-1": {
+  "selection_reason": "GitHub 急上昇の 2 件。エージェントにウェブを読ませる Firecrawl と、長い動画を短い動画に自動で切り出す AutoClip。",
+  "verification_status": "partially_verified",
+  "category": "github-trending",
+  "kind": "repo",
+  "display": "GitHub 急上昇: Firecrawl と AutoClip",
+  "official_urls": [
+  "https://github.com/firecrawl/firecrawl",
+  "https://github.com/zhouxiaoka/autoclip"
+  ],
+  "checks": [
+  {
+   "mcp_name": "page-capture",
+   "tool": "fetch",
+   "query": "firecrawl/firecrawl と zhouxiaoka/autoclip の README",
+   "evidence_urls": [
+    "https://github.com/firecrawl/firecrawl",
+    "https://github.com/zhouxiaoka/autoclip"
+   ],
+   "result": "Firecrawl はウェブの検索・取得・MCP、ローカル版とクラウド版とセルフホスト、AutoClip は MIT ライセンスで、ローカルで動画を切り出し字幕や表紙を作ること、MCP 対応を README で確認",
+   "retrieved_at": "2026-12-10T14:58:00+09:00"
+  }
+  ]
+ },
+ "gh-learning-1": {
+  "selection_reason": "GitHub 急上昇の 3 件。エージェントに図を描かせるスキル、デザイン指示書 DESIGN.md の集まり、あらゆるソフトをエージェントから使えるようにする CLI-Anything。",
+  "verification_status": "partially_verified",
+  "category": "github-trending",
+  "kind": "repo",
+  "display": "GitHub 急上昇: エージェント向けの図・デザイン・CLI",
+  "official_urls": [
+  "https://github.com/cathrynlavery/diagram-design",
+  "https://github.com/VoltAgent/awesome-design-md",
+  "https://github.com/HKUDS/CLI-Anything"
+  ],
+  "checks": [
+  {
+   "mcp_name": "page-capture",
+   "tool": "fetch",
+   "query": "diagram-design / awesome-design-md / CLI-Anything の README",
+   "evidence_urls": [
+    "https://github.com/cathrynlavery/diagram-design",
+    "https://github.com/VoltAgent/awesome-design-md",
+    "https://github.com/HKUDS/CLI-Anything"
+   ],
+   "result": "diagram-design は 54 種類の図を HTML と SVG で作るスキル、awesome-design-md は有名サイトの DESIGN.md 集、CLI-Anything は既存ソフトをエージェント向けの CLI にする取り組みと、導入手順を README で確認",
+   "retrieved_at": "2026-12-10T14:58:00+09:00"
+  }
+  ]
+ },
+ "gh-coding-agent-2": {
+  "selection_reason": "GitHub 急上昇の 2 件。複数の SNS を横断して話題を調べる last30days と、作業を「フォルダ構造」で設計する icm-architect。どちらもエージェント用のスキル。",
+  "verification_status": "partially_verified",
+  "category": "github-trending",
+  "kind": "repo",
+  "display": "GitHub 急上昇: 調査と設計のエージェントスキル",
+  "official_urls": [
+  "https://github.com/mvanhorn/last30days-skill",
+  "https://github.com/RinDig/icm-architect"
+  ],
+  "checks": [
+  {
+   "mcp_name": "page-capture",
+   "tool": "fetch",
+   "query": "last30days-skill / icm-architect の README",
+   "evidence_urls": [
+    "https://github.com/mvanhorn/last30days-skill",
+    "https://github.com/RinDig/icm-architect"
+   ],
+   "result": "last30days は Reddit、HN、YouTube などを横断して調べるスキル、icm-architect はフォルダ構造で作業を設計・整理するスキルで、導入手順を README で確認",
+   "retrieved_at": "2026-12-10T14:58:00+09:00"
+  }
+  ]
+ }
  },
  "url_checks": {
   "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/": {

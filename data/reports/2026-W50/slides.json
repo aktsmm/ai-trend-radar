@@ -81,5 +81,104 @@
       ],
       "official_url": "https://github.com/obra/superpowers"
     }
+  ],
+  "minimax": [
+    {
+      "title": "MiniMax M4、2.74 兆パラメータの旗艦",
+      "diagram_type": "infographic",
+      "icon": "chip",
+      "stat": {"value": "100 万トークン", "label": "文脈の長さ(660 億が動く MoE)"},
+      "steps": ["API か M Plan を選ぶ", "M4 を指定", "重みの公開を待つ"],
+      "points": [
+        {"h": "何が起きた", "t": "MiniMax が、画像なども扱える新しい旗艦モデル M4 を発表した"},
+        {"h": "何が変わる", "t": "新しいスパースアテンションで、KV キャッシュを前の版の 1/4 にした"},
+        {"h": "嬉しいこと", "t": "入力 100 万トークン 0.80 ドル、出力 3.10 ドルで API を使える"},
+        {"h": "注意", "t": "点数は発表の数字。重みの公開は「近日」とされている"}
+      ],
+      "official_url": "https://www.minimax.io/blog/m4",
+      "source_date": "2026-12-04"
+    }
+  ],
+  "transcribe-2": [
+    {
+      "title": "Cohere Transcribe 2、オープンな音声認識",
+      "diagram_type": "infographic",
+      "icon": "spark",
+      "stat": {"value": "4.39%", "label": "英語の単語誤り率(発表の数字)"},
+      "steps": ["Hugging Face で試す", "重みを取得", "自分の環境で動かす"],
+      "points": [
+        {"h": "何が起きた", "t": "Cohere が、2B と 450M の音声認識モデルを Apache 2.0 で公開した"},
+        {"h": "何が変わる", "t": "14 言語に対応し、単語ごとのタイムスタンプが付く"},
+        {"h": "嬉しいこと", "t": "言語の自動判定と、verbatim / clean の切り替えができる"},
+        {"h": "注意", "t": "精度は Cohere の発表の数字。自分の音声で確かめる"}
+      ],
+      "official_url": "https://cohere.com/blog/transcribe-2",
+      "source_date": "2026-12-07"
+    }
+  ],
+  "banana-3": [
+    {
+      "title": "Nano Banana 3、画像を部分ごとに編集",
+      "diagram_type": "infographic",
+      "icon": "image",
+      "stat": {"value": "8K", "label": "最大の拡大サイズ(元の出力は 1K / 2K)"},
+      "steps": ["Gemini や検索で開く", "物体を選ぶ", "指示して編集"],
+      "points": [
+        {"h": "何が起きた", "t": "Google が、精密な編集に強い画像モデルを公開した"},
+        {"h": "何が変わる", "t": "物体を 1 つ選んで編集でき、レイヤー分割や透明背景も作れる"},
+        {"h": "嬉しいこと", "t": "Gemini、検索、AI Studio、Adobe、Figma などで使える"},
+        {"h": "注意", "t": "機能は製品ごとに異なる。検索は 18 歳以上のログインが対象"}
+      ],
+      "official_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "source_date": "2026-12-08"
+    }
+  ],
+  "gh-coding-agent-1": [
+    {
+      "title": "Firecrawl と AutoClip、エージェントの道具",
+      "diagram_type": "infographic",
+      "icon": "plug",
+      "stat": {"value": "9,732", "label": "今週の増加スター(GitHub Trending)2 件の合計"},
+      "steps": ["README を開く", "コマンドで試す", "エージェントにつなぐ"],
+      "points": [
+        {"h": "Firecrawl", "t": "エージェントにウェブを検索・取得させる基盤。MCP でも使える"},
+        {"h": "AutoClip", "t": "長い動画から短い動画を切り出す。MIT ライセンスでローカルで動く"},
+        {"h": "違い", "t": "ウェブを読ませる道具と、動画を編集する道具"},
+        {"h": "注意", "t": "スターは注目度で、品質や安全性の保証ではない"}
+      ],
+      "official_url": "https://github.com/firecrawl/firecrawl"
+    }
+  ],
+  "gh-learning-1": [
+    {
+      "title": "図・デザイン・CLI をエージェントに",
+      "diagram_type": "infographic",
+      "icon": "layers",
+      "stat": {"value": "13,392", "label": "今週の増加スター(GitHub Trending)3 件の合計"},
+      "steps": ["スキルや文書を入れる", "エージェントに頼む", "出力を確認する"],
+      "points": [
+        {"h": "図", "t": "diagram-design は、54 種類の図を HTML と SVG のファイル 1 つで描くスキル"},
+        {"h": "見た目", "t": "awesome-design-md は、有名サイトの DESIGN.md を集めて似た画面を作らせる"},
+        {"h": "操作", "t": "CLI-Anything は、あらゆるソフトをエージェントが使える CLI にする取り組み"},
+        {"h": "注意", "t": "スターは注目度で、品質や安全性の保証ではない"}
+      ],
+      "official_url": "https://github.com/cathrynlavery/diagram-design"
+    }
+  ],
+  "gh-coding-agent-2": [
+    {
+      "title": "last30days と icm-architect のスキル",
+      "diagram_type": "infographic",
+      "icon": "cycle",
+      "stat": {"value": "8,559", "label": "今週の増加スター(GitHub Trending)2 件の合計"},
+      "steps": ["スキルを入れる", "エージェントに頼む", "結果を確認する"],
+      "points": [
+        {"h": "last30days", "t": "Reddit や YouTube など複数の場から、直近 30 日の話題を調べる"},
+        {"h": "設計", "t": "作業を番号付きのフォルダ構造で設計・整理するスキル"},
+        {"h": "違い", "t": "外の情報を集めるスキルと、作業の置き場を設計するスキル"},
+        {"h": "注意", "t": "スターは注目度で、品質や安全性の保証ではない"}
+      ],
+      "official_url": "https://github.com/mvanhorn/last30days-skill"
+    }
   ]
 }

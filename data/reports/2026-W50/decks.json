@@ -146,5 +146,185 @@
     "sources": [
       {"id": "s1", "title": "obra/superpowers", "publisher": "GitHub", "url": "https://github.com/obra/superpowers"}
     ]
+  },
+  "minimax": {
+    "overview": {
+      "takeaway": "MiniMax M4 は、100 万トークンを扱える新しい旗艦モデル。",
+      "stat": {"value": "100 万トークン", "label": "文脈の長さ"},
+      "steps": ["API か M Plan を選ぶ", "M4 を指定", "重みの公開を待つ"],
+      "changes": ["KV キャッシュを前の版の 1/4 に削減", "大半を SSD に退避する仕組みを併用"],
+      "facts": [
+        {"k": "開発元", "v": "MiniMax"},
+        {"k": "規模", "v": "2.74 兆、動くのは 660 億"},
+        {"k": "文脈", "v": "100 万トークン"},
+        {"k": "API 価格", "v": "入力 0.80 / 出力 3.10 ドル"}
+      ],
+      "refs": ["s1", "s2"]
+    },
+    "impact": {
+      "audience": "コーディングや長い作業向けに、新しい大型モデルを比べたい開発者",
+      "benefits": ["長い作業向けの大型モデルの選択肢が増える", "API のほか M Plan や MiniMax Code からも使える"],
+      "how_to": ["MiniMax の API で M4 を指定する", "または M Plan、MiniMax Code から使う"],
+      "caveats": ["性能の数字は MiniMax の発表で、自分の用途で確かめる", "重みは「近日公開」とされ、今は手元で動かせない"],
+      "terms": [
+        {"t": "MoE", "d": "一部の専門家だけを使うモデル構造"},
+        {"t": "KV キャッシュ", "d": "長い入力を処理するとき、途中結果を覚えておく領域"}
+      ],
+      "refs": ["s1", "s2"]
+    },
+    "sources": [
+      {"id": "s1", "title": "MiniMax M4: The Intelligence Frontier Under Compute Constraints", "publisher": "MiniMax", "url": "https://www.minimax.io/blog/m4", "date": "2026-12-04"},
+      {"id": "s2", "title": "MiniMax-AI/MiniMax-M4", "publisher": "GitHub (MiniMax)", "url": "https://github.com/MiniMax-AI/MiniMax-M4"}
+    ]
+  },
+  "transcribe-2": {
+    "overview": {
+      "takeaway": "Transcribe 2 は、Apache 2.0 のオープンな音声認識モデル。",
+      "stat": {"value": "4.39%", "label": "英語の単語誤り率(発表の数字)"},
+      "steps": ["Hugging Face で試す", "重みを取得", "自分の環境で動かす"],
+      "changes": ["単語ごとのタイムスタンプと言語の自動判定", "450M の Nano 版は端末向け"],
+      "facts": [
+        {"k": "開発元", "v": "Cohere"},
+        {"k": "規模", "v": "2B と 450M(Nano)"},
+        {"k": "言語", "v": "14 言語"},
+        {"k": "ライセンス", "v": "Apache 2.0"}
+      ],
+      "refs": ["s1"]
+    },
+    "impact": {
+      "audience": "文字起こしを、自社や手元の環境で行いたい開発者",
+      "benefits": ["Apache 2.0 で、業務での利用を検討しやすい", "話した通り / 整えた文の 2 通りで出力できる"],
+      "how_to": ["Hugging Face の Space で手持ちの音声を試す", "重みを取得して自分の環境で動かす"],
+      "caveats": ["精度の比較は Cohere の発表の数字で、自分の音声で確かめる", "対応は 14 言語"],
+      "terms": [
+        {"t": "ASR", "d": "音声を文字に変える自動音声認識"},
+        {"t": "単語誤り率(WER)", "d": "文字起こしの間違いの割合。低いほど良い"}
+      ],
+      "refs": ["s1"]
+    },
+    "sources": [
+      {"id": "s1", "title": "Cohere Transcribe 2: Open-Weight Speech Recognition", "publisher": "Cohere", "url": "https://cohere.com/blog/transcribe-2", "date": "2026-12-07"}
+    ]
+  },
+  "banana-3": {
+    "overview": {
+      "takeaway": "Nano Banana 3 は、画像の一部だけを精密に編集できる画像モデル。",
+      "stat": {"value": "8K", "label": "最大の拡大サイズ"},
+      "steps": ["Gemini や検索で開く", "物体を選ぶ", "指示して編集"],
+      "changes": ["物体の切り出しとレイヤー分割ができる", "透明背景や色コードの指定ができる"],
+      "facts": [
+        {"k": "開発元", "v": "Google"},
+        {"k": "得意", "v": "部分編集、一貫性"},
+        {"k": "出力", "v": "1K / 2K、最大 8K へ拡大"},
+        {"k": "出所表示", "v": "SynthID と C2PA"}
+      ],
+      "refs": ["s1", "s2"]
+    },
+    "impact": {
+      "audience": "画像の作成や編集、デザイン作業にモデルを取り入れたい人",
+      "benefits": ["全体を作り直さず、一部だけ直せる", "Adobe や Figma など普段の道具の中で使える"],
+      "how_to": ["Gemini アプリや Google 検索で画像を作る", "開発者は Gemini API や AI Studio を使う"],
+      "caveats": ["機能や提供範囲は製品ごとに異なる", "検索での利用は 18 歳以上のログインユーザーが対象"],
+      "terms": [
+        {"t": "SynthID", "d": "AI が作った画像に入れる、見えない透かし"},
+        {"t": "C2PA", "d": "画像の出所や編集の履歴を記録する規格"}
+      ],
+      "refs": ["s1", "s2"]
+    },
+    "sources": [
+      {"id": "s1", "title": "Nano Banana 3 brings precise creative control to your images", "publisher": "Google", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/", "date": "2026-12-08"},
+      {"id": "s2", "title": "Create and edit images in Search with Nano Banana 3", "publisher": "Google", "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/", "date": "2026-12-08"}
+    ]
+  },
+  "gh-coding-agent-1": {
+    "overview": {
+      "takeaway": "Firecrawl と AutoClip は、エージェント時代の 2 つの道具。",
+      "stat": {"value": "9,732", "label": "今週の増加スター(2 件の合計)"},
+      "steps": ["README を開く", "コマンドで試す", "エージェントにつなぐ"],
+      "changes": ["エージェントがウェブの内容を読める", "長い動画から短い動画を自動で作れる"],
+      "facts": [
+        {"k": "Firecrawl", "v": "ウェブ検索・取得の基盤"},
+        {"k": "AutoClip", "v": "動画の切り出し(MIT)"},
+        {"k": "共通点", "v": "MCP に対応"},
+        {"k": "言語", "v": "TypeScript / Python"}
+      ],
+      "refs": ["s1", "s2"]
+    },
+    "impact": {
+      "audience": "エージェントにウェブを調べさせたい人、動画を短く切り出したい人",
+      "benefits": ["Firecrawl は登録なしで試せると README にある", "AutoClip は手元で完全オフラインでも動かせると書かれている"],
+      "how_to": ["Firecrawl は npx -y firecrawl-cli@latest scrape を実行", "AutoClip は README のダウンロードから入れる"],
+      "caveats": ["スターは注目度で、品質や安全性の保証ではない", "API キーとエージェントの権限は自分で確認する"],
+      "terms": [
+        {"t": "MCP", "d": "AI と外部ツールをつなぐ共通の接続方式"},
+        {"t": "スクレイプ", "d": "ウェブページの内容を取り出すこと"}
+      ],
+      "refs": ["s1", "s2"]
+    },
+    "sources": [
+      {"id": "s1", "title": "firecrawl/firecrawl", "publisher": "GitHub", "url": "https://github.com/firecrawl/firecrawl"},
+      {"id": "s2", "title": "zhouxiaoka/autoclip", "publisher": "GitHub", "url": "https://github.com/zhouxiaoka/autoclip"}
+    ]
+  },
+  "gh-learning-1": {
+    "overview": {
+      "takeaway": "図、デザイン、ソフト操作をエージェントに任せる 3 つの道具。",
+      "stat": {"value": "13,392", "label": "今週の増加スター(3 件の合計)"},
+      "steps": ["スキルや文書を入れる", "エージェントに頼む", "出力を確認する"],
+      "changes": ["54 種類の図を 1 つのファイルで作れる", "DESIGN.md で、画面の見た目をそろえやすい"],
+      "facts": [
+        {"k": "図", "v": "diagram-design"},
+        {"k": "見た目", "v": "awesome-design-md"},
+        {"k": "操作", "v": "CLI-Anything"},
+        {"k": "対応", "v": "Claude Code、Codex ほか"}
+      ],
+      "refs": ["s1", "s2", "s3"]
+    },
+    "impact": {
+      "audience": "エージェントで図、画面、ソフトの操作を自動化したい人",
+      "benefits": ["図や画面を、言葉で頼むだけで作れる", "DESIGN.md は文章だけで、特別な道具が要らない"],
+      "how_to": ["diagram-design は npx skills add cathrynlavery/diagram-design", "CLI-Anything は pip install cli-anything-hub"],
+      "caveats": ["スターは注目度で、品質や安全性の保証ではない", "ソフトを操作させる場合は、権限と実行内容を自分で確認する"],
+      "terms": [
+        {"t": "スキル", "d": "エージェントに作業手順を教えるファイル"},
+        {"t": "CLI", "d": "文字のコマンドでソフトを操作する方式"}
+      ],
+      "refs": ["s1", "s2", "s3"]
+    },
+    "sources": [
+      {"id": "s1", "title": "cathrynlavery/diagram-design", "publisher": "GitHub", "url": "https://github.com/cathrynlavery/diagram-design"},
+      {"id": "s2", "title": "VoltAgent/awesome-design-md", "publisher": "GitHub", "url": "https://github.com/VoltAgent/awesome-design-md"},
+      {"id": "s3", "title": "HKUDS/CLI-Anything", "publisher": "GitHub", "url": "https://github.com/HKUDS/CLI-Anything"}
+    ]
+  },
+  "gh-coding-agent-2": {
+    "overview": {
+      "takeaway": "last30days と icm-architect は、調べる・設計するエージェント用スキル。",
+      "stat": {"value": "8,559", "label": "今週の増加スター(2 件の合計)"},
+      "steps": ["スキルを入れる", "エージェントに頼む", "結果を確認する"],
+      "changes": ["直近 30 日の話題を、複数の場から集められる", "作業をフォルダ構造で整理できる"],
+      "facts": [
+        {"k": "調べる", "v": "last30days"},
+        {"k": "設計する", "v": "icm-architect"},
+        {"k": "形式", "v": "Agent Skills"},
+        {"k": "言語", "v": "Python"}
+      ],
+      "refs": ["s1", "s2"]
+    },
+    "impact": {
+      "audience": "調査や仕事の整理をエージェントに任せたい人",
+      "benefits": ["Claude Code や Codex など多くのエージェントに入れられる", "last30days は Reddit や HN を設定なしで使える"],
+      "how_to": ["Claude Code は /plugin install last30days", "その他は npx skills add mvanhorn/last30days-skill -g"],
+      "caveats": ["スターは注目度で、品質や安全性の保証ではない", "X などの利用には自分のキーが要る。権限は自分で確認する"],
+      "terms": [
+        {"t": "スキル", "d": "エージェントに作業手順を教えるファイル"},
+        {"t": "ICM", "d": "フォルダ構造で作業を表す設計の考え方"}
+      ],
+      "refs": ["s1", "s2"]
+    },
+    "sources": [
+      {"id": "s1", "title": "mvanhorn/last30days-skill", "publisher": "GitHub", "url": "https://github.com/mvanhorn/last30days-skill"},
+      {"id": "s2", "title": "RinDig/icm-architect", "publisher": "GitHub", "url": "https://github.com/RinDig/icm-architect"}
+    ]
   }
 }

@@ -22,5 +22,13 @@
     "explain": "1 つのリポジトリから、ブランチごとに別のフォルダを作る Git の機能。複数のエージェントが互いのファイルを壊さず、並行して作業できる。",
     "entity": "gh-stablyai-orca",
     "ref": "https://github.com/stablyai/orca"
+  },
+  {
+    "term": "単語誤り率",
+    "kind": "基礎",
+    "short": "文字起こしの間違いの割合",
+    "explain": "WER とも呼ばれ、音声認識の結果が正解の文章とどれだけ違うかを単語単位で数えた割合。低いほど正確で、モデルどうしの精度を比べる指標に使われる。",
+    "entity": "transcribe-2",
+    "ref": "https://cohere.com/blog/transcribe-2"
   }
 ]

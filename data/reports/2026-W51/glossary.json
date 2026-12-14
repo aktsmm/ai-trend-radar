@@ -1,0 +1,26 @@
+[
+  {
+    "term": "スパースアテンション",
+    "kind": "仕組み",
+    "short": "必要な部分だけを見て計算を減らす注意の方式",
+    "explain": "AI が入力を読むとき、すべての語どうしを比べず、関係の深い部分だけを選んで計算する方式。長い入力でも、計算量とメモリの使用量を抑えやすい。",
+    "entity": "minimax",
+    "ref": "https://www.minimax.io/blog/m4"
+  },
+  {
+    "term": "HBM",
+    "kind": "基礎",
+    "short": "AI 向けの GPU に載る高速で高価なメモリ",
+    "explain": "High Bandwidth Memory の略。GPU のすぐ隣に積まれる高速なメモリで、モデルの計算に欠かせないが容量が限られ高価。足りないと大きなモデルは動かしにくい。",
+    "entity": "minimax",
+    "ref": "https://www.minimax.io/blog/m4"
+  },
+  {
+    "term": "SVG",
+    "kind": "基礎",
+    "short": "図形で表す、拡大しても荒れない画像形式",
+    "explain": "点や線、文字などの情報で絵を表す画像の形式。写真のような画素の集まりと違い、拡大しても荒れず、文字や色を後から書き換えやすい。ロゴや図に向く。",
+    "entity": "banana-3",
+    "ref": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+  }
+]

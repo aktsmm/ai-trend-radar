@@ -1,0 +1,179 @@
+{
+  "gpt-6-3-astra": {
+    "overview": {
+      "takeaway": "GPT-6.3 Astra は、OpenAI の新しい旗艦モデル。音と動きも直接理解する。",
+      "stat": {"value": "67.3%", "label": "Terminal-Bench 4.1 の得点(発表の数字)"},
+      "steps": ["ChatGPT か API で選ぶ", "コードや動画を渡す", "結果と費用を比べる"],
+      "changes": ["音と動きを、文字起こしなしで直接扱える", "ChatGPT の利用枠が 3 倍、API の速度が 25% 向上"],
+      "facts": [
+        {"k": "開発元", "v": "OpenAI"},
+        {"k": "位置づけ", "v": "新しい旗艦モデル"},
+        {"k": "コード移行", "v": "89.6%(発表の数字)"},
+        {"k": "新機能", "v": "音と動きの直接理解"}
+      ],
+      "refs": ["s1"]
+    },
+    "impact": {
+      "audience": "コーディングや動画・音声の分析にエージェントを使う開発者とチーム",
+      "benefits": ["コード移行やエージェント作業で高い得点が発表された", "動画の動きや話し方の違いも、直接読み取れる"],
+      "how_to": ["ChatGPT の Plus / Pro / Business で選ぶ", "API では standard か fast のモードを選ぶ"],
+      "caveats": ["得点と費用は OpenAI の発表の数字", "比較表は OpenAI が選んだ条件のもの"],
+      "terms": [
+        {"t": "Terminal-Bench", "d": "端末での作業を AI にさせて測る試験"},
+        {"t": "利用枠", "d": "一定期間に使える量の上限"}
+      ],
+      "refs": ["s1"]
+    },
+    "sources": [
+      {"id": "s1", "title": "Introducing GPT-6.3 Astra", "publisher": "OpenAI", "url": "https://openai.com/index/introducing-gpt-6-3-astra", "date": "2026-12-11"}
+    ]
+  },
+  "minimax": {
+    "overview": {
+      "takeaway": "MiniMax M4 は、100 万トークンの文脈を持つ総 2.74 兆パラメータのモデル。",
+      "stat": {"value": "100 万トークン", "label": "文脈の長さ"},
+      "steps": ["API を申し込む", "M4 を指定する", "長い資料を渡す"],
+      "changes": ["新しい注意機構 MSA2 で KV キャッシュが 4 分の 1", "KV の多くを SSD に置く MFlashKV"],
+      "facts": [
+        {"k": "開発元", "v": "MiniMax"},
+        {"k": "規模", "v": "総 2.74 兆、稼働 660 億"},
+        {"k": "入力", "v": "マルチモーダル"},
+        {"k": "API 料金", "v": "入力 0.80 ドル/100 万"}
+      ],
+      "refs": ["s1", "s2"]
+    },
+    "impact": {
+      "audience": "長い作業を任せるエージェントを、API で運用したい開発者",
+      "benefits": ["長い資料やコードを 1 回で渡せる", "API 料金が公開され、費用を見積もりやすい"],
+      "how_to": ["MiniMax の API プラットフォームで申し込む", "MiniMax Code や M Plan からも使える"],
+      "caveats": ["性能は発表の数字。創業者は自社評価を 50 点と述べた", "公開版はサイバー関連の能力を弱めた汎用版"],
+      "terms": [
+        {"t": "KV キャッシュ", "d": "過去の入力を覚えておく作業用メモリ"},
+        {"t": "スパースアテンション", "d": "必要な部分だけを見て計算を減らす仕組み"}
+      ],
+      "refs": ["s1", "s2"]
+    },
+    "sources": [
+      {"id": "s1", "title": "MiniMax M4: The Intelligence Frontier Under Compute Constraints", "publisher": "MiniMax", "url": "https://www.minimax.io/blog/m4", "date": "2026-12-04"},
+      {"id": "s2", "title": "Dare to Dream, Build in the Open", "publisher": "MiniMax", "url": "https://www.minimax.io/news/dare-to-dream", "date": "2026-12-07"}
+    ]
+  },
+  "banana-3": {
+    "overview": {
+      "takeaway": "Nano Banana 3 は、物体ごとに細かく直せる Google の画像モデル。",
+      "stat": {"value": "最大 8K", "label": "拡大できる解像度"},
+      "steps": ["Gemini か検索を開く", "画像を作る・読み込む", "一部だけ指示して直す"],
+      "changes": ["物体を選んで、ほかはそのまま編集できる", "レイヤー分割、透過背景、SVG 出力に対応"],
+      "facts": [
+        {"k": "開発元", "v": "Google DeepMind"},
+        {"k": "編集", "v": "物体選択、レイヤー分割"},
+        {"k": "出力", "v": "透過背景、SVG"},
+        {"k": "提供先", "v": "Gemini、検索、Adobe など"}
+      ],
+      "refs": ["s1", "s2"]
+    },
+    "impact": {
+      "audience": "画像のデザインや修正を、AI で手早く行いたい人とデザイン・開発チーム",
+      "benefits": ["見出しの差し替えなど、一部だけの修正が楽になる", "透過背景のロゴや素材をすぐ作れる"],
+      "how_to": ["Gemini アプリや Google AI Studio で試す", "検索の + メニューや Lens の作成から使う"],
+      "caveats": ["提供される機能は製品ごとに異なる", "検索では 18 歳以上のログイン済み利用者が対象"],
+      "terms": [
+        {"t": "レイヤー", "d": "背景や文字を重ねて分けて持つ画像の層"},
+        {"t": "SVG", "d": "拡大しても劣化しにくい、図形で表す画像形式"}
+      ],
+      "refs": ["s1", "s2"]
+    },
+    "sources": [
+      {"id": "s1", "title": "Nano Banana 3 brings precise creative control to your images", "publisher": "Google", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/", "date": "2026-12-08"},
+      {"id": "s2", "title": "Create and edit images in Search with Nano Banana 3", "publisher": "Google", "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/", "date": "2026-12-08"}
+    ]
+  },
+  "gh-stablyai-orca": {
+    "overview": {
+      "takeaway": "Orca は、複数のコーディングエージェントをまとめて動かすアプリ。",
+      "stat": {"value": "19,830", "label": "今週の増加スター(GitHub Trending)"},
+      "steps": ["アプリを入れる", "エージェントを選ぶ", "差分を見て指示"],
+      "changes": ["作業ごとに別の場所で並行して進める", "Slack や GitHub から頼めるボットがある"],
+      "facts": [
+        {"k": "公開元", "v": "stablyai"},
+        {"k": "ライセンス", "v": "MIT"},
+        {"k": "対応", "v": "デスクトップ、モバイル"},
+        {"k": "言語", "v": "TypeScript"}
+      ],
+      "refs": ["s1"]
+    },
+    "impact": {
+      "audience": "複数のコーディングエージェントを並行して使いたい開発者",
+      "benefits": ["自分の Claude Code や Codex をそのまま使える", "差分に行単位でコメントして指示を返せる"],
+      "how_to": ["orca.dev か Releases からアプリを入れる", "macOS は brew install --cask stablyai/orca/orca"],
+      "caveats": ["スターは注目度で、品質や安全性の保証ではない", "エージェントに任せる作業の権限は自分で確認する"],
+      "terms": [
+        {"t": "worktree", "d": "同じリポジトリの作業場所を分けて持つ Git の機能"},
+        {"t": "エージェント", "d": "自分で手順を考えて作業する AI"}
+      ],
+      "refs": ["s1"]
+    },
+    "sources": [
+      {"id": "s1", "title": "stablyai/orca", "publisher": "GitHub", "url": "https://github.com/stablyai/orca"}
+    ]
+  },
+  "gh-magnitudedev-magnitude": {
+    "overview": {
+      "takeaway": "Magnitude は、大きなモデルを GPU・RAM・SSD に分けて手元で動かす。",
+      "stat": {"value": "8,800", "label": "今週の増加スター(GitHub Trending)"},
+      "steps": ["インストーラを入れる", "おすすめのモデルを選ぶ", "エージェントにつなぐ"],
+      "changes": ["使う専門家を先読みして SSD から読み込む", "チップに合わせて自動で最適化する"],
+      "facts": [
+        {"k": "公開元", "v": "magnitudedev"},
+        {"k": "ライセンス", "v": "Apache 2.0"},
+        {"k": "対応", "v": "Apple、NVIDIA、AMD、Intel、CPU"},
+        {"k": "言語", "v": "Rust"}
+      ],
+      "refs": ["s1"]
+    },
+    "impact": {
+      "audience": "手元の Mac や PC で、大きなオープンモデルを動かしたい開発者",
+      "benefits": ["無料で、取得後はデータが手元から出ない", "Codex や OpenCode などに 1 クリックでつなげる"],
+      "how_to": ["README のリンクからインストーラを入れる", "サーバーなら CLI だけを入れる方法もある"],
+      "caveats": ["スターは注目度で、品質や安全性の保証ではない", "速さは SSD やメモリの性能に左右される"],
+      "terms": [
+        {"t": "MoE", "d": "一部の専門家だけを使うモデル構造"},
+        {"t": "GGUF", "d": "手元で動かす向けのモデルの保存形式"}
+      ],
+      "refs": ["s1"]
+    },
+    "sources": [
+      {"id": "s1", "title": "magnitudedev/magnitude", "publisher": "GitHub", "url": "https://github.com/magnitudedev/magnitude"}
+    ]
+  },
+  "gh-learning-1": {
+    "overview": {
+      "takeaway": "エージェントの記憶 Hindsight と、見た目を伝える DESIGN.md 集が急上昇。",
+      "stat": {"value": "7,709", "label": "Hindsight の今週の増加スター(GitHub Trending)"},
+      "steps": ["記憶は Docker で起動", "見た目は DESIGN.md を置く", "エージェントに読ませる"],
+      "changes": ["Hindsight は保存・検索・振り返りで記憶を扱う", "DESIGN.md で AI に見た目の決まりを渡す"],
+      "facts": [
+        {"k": "記憶", "v": "hindsightai/hindsight"},
+        {"k": "見た目", "v": "VoltAgent/awesome-design-md"},
+        {"k": "Hindsight", "v": "MIT、Python"},
+        {"k": "増加スター", "v": "design-md は 4,664"}
+      ],
+      "refs": ["s1", "s2"]
+    },
+    "impact": {
+      "audience": "エージェントに記憶を持たせたい開発者と、AI で UI を作る開発者・デザイナー",
+      "benefits": ["記憶を、API と UI のあるサーバーで試せる", "DESIGN.md で AI が作る画面の統一感が出やすい"],
+      "how_to": ["Hindsight は README の Docker コマンドで起動", "DESIGN.md を選んでプロジェクトに置く"],
+      "caveats": ["スターは注目度で、品質や安全性の保証ではない", "Hindsight の起動には LLM の API キーなどが要る"],
+      "terms": [
+        {"t": "エージェントの記憶", "d": "過去のやり取りを保存して後で使う仕組み"},
+        {"t": "DESIGN.md", "d": "見た目の決まりを書いた Markdown ファイル"}
+      ],
+      "refs": ["s1", "s2"]
+    },
+    "sources": [
+      {"id": "s1", "title": "hindsightai/hindsight", "publisher": "GitHub", "url": "https://github.com/hindsightai/hindsight"},
+      {"id": "s2", "title": "VoltAgent/awesome-design-md", "publisher": "GitHub", "url": "https://github.com/VoltAgent/awesome-design-md"}
+    ]
+  }
+}

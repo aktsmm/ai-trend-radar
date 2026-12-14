@@ -1,0 +1,59 @@
+[
+  {
+    "id": "fitting-big-models-in-memory",
+    "title": "大きなモデルをメモリに収める工夫",
+    "confidence": "low",
+    "summary": "MiniMax M4 と Magnitude は、どちらも SSD を使ってメモリの不足を補い、大きなモデルを動かす工夫を打ち出した。",
+    "background": [
+      "M4 は KV キャッシュの多くを SSD に置き、Magnitude は専門家を SSD から先読みする。",
+      "モデルの大型化でメモリが足りなくなっていることが背景にあるのかもしれない(見立て)。"
+    ],
+    "entities": ["minimax", "gh-magnitudedev-magnitude"],
+    "signals": [
+      {"entity": "minimax", "note": "KV キャッシュの大半を SSD に置く MFlashKV を設計"},
+      {"entity": "gh-magnitudedev-magnitude", "note": "専門家を SSD から RAM、GPU へ先読みして動かす"}
+    ],
+    "refs": [
+      "https://www.minimax.io/blog/m4",
+      "https://github.com/magnitudedev/magnitude"
+    ]
+  },
+  {
+    "id": "finer-control-over-media",
+    "title": "画像・音・動画を細かく扱うモデル",
+    "confidence": "low",
+    "summary": "GPT-6.3 Astra は音と動きを直接理解し、Nano Banana 3 は画像を物体やレイヤーごとに編集できる。どちらも、メディアをより細かく扱える点を前面に出した。",
+    "background": [
+      "Astra は文字起こしを介さず音を、Nano Banana 3 は画像を部品ごとに扱うと説明されている。",
+      "文章だけでなく、画像や音声を丸ごと扱う需要が背景にあるのかもしれない(見立て)。"
+    ],
+    "entities": ["gpt-6-3-astra", "banana-3"],
+    "signals": [
+      {"entity": "gpt-6-3-astra", "note": "音と動きを、文字起こしなしで直接理解できる"},
+      {"entity": "banana-3", "note": "物体の選択、レイヤー分割、透過背景に対応"}
+    ],
+    "refs": [
+      "https://openai.com/index/introducing-gpt-6-3-astra",
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+    ]
+  },
+  {
+    "id": "tools-around-coding-agents",
+    "title": "エージェントを支える周辺の道具",
+    "confidence": "low",
+    "summary": "Orca は複数のエージェントを並べて動かし、Hindsight は記憶、DESIGN.md 集は見た目の決まりを、エージェントに渡す道具として急上昇した。",
+    "background": [
+      "Orca は管理、Hindsight は記憶、DESIGN.md は見た目の指示を扱う。",
+      "エージェント本体の周りの運用の道具へ関心が広がっているのかもしれない(見立て)。"
+    ],
+    "entities": ["gh-stablyai-orca", "gh-learning-1"],
+    "signals": [
+      {"entity": "gh-stablyai-orca", "note": "worktree ごとに複数のエージェントを並行して動かせる"},
+      {"entity": "gh-learning-1", "note": "保存・検索・振り返りの 3 操作でエージェントの記憶を扱う"}
+    ],
+    "refs": [
+      "https://github.com/stablyai/orca",
+      "https://github.com/hindsightai/hindsight"
+    ]
+  }
+]

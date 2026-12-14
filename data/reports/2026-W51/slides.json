@@ -1,0 +1,101 @@
+{
+  "gpt-6-3-astra": [
+    {
+      "title": "GPT-6.3 Astra、OpenAI の新しい旗艦",
+      "diagram_type": "infographic",
+      "icon": "spark",
+      "stat": {"value": "67.3%", "label": "Terminal-Bench 4.1 の得点(発表の数字)"},
+      "steps": ["ChatGPT か API で選ぶ", "コードや動画を渡す", "結果と費用を比べる"],
+      "points": [
+        {"h": "何が起きた", "t": "OpenAI が、コーディングや仕事向けの新しい旗艦モデルを発表した"},
+        {"h": "何が変わる", "t": "音と動きを、文字起こしなしで直接理解できるようになった"},
+        {"h": "嬉しいこと", "t": "Plus / Pro / Business の利用枠が 3 倍、API は 25% 速くなる"},
+        {"h": "注意", "t": "得点と費用は OpenAI の発表の数字。自分の用途で確かめる"}
+      ],
+      "official_url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source_date": "2026-12-11"
+    }
+  ],
+  "minimax": [
+    {
+      "title": "MiniMax M4、2.74 兆パラメータの新モデル",
+      "diagram_type": "infographic",
+      "icon": "chip",
+      "stat": {"value": "100 万トークン", "label": "文脈の長さ(総 2.74 兆、稼働 660 億)"},
+      "steps": ["API を申し込む", "M4 を指定する", "長い資料を渡す"],
+      "points": [
+        {"h": "何が起きた", "t": "MiniMax が、画像なども扱える巨大モデル M4 を発表した"},
+        {"h": "何が変わる", "t": "新しい注意機構で、1 トークンあたりのメモリ消費を 4 分の 1 に"},
+        {"h": "嬉しいこと", "t": "入力 100 万トークンあたり 0.80 ドルなど、API 料金が公開されている"},
+        {"h": "注意", "t": "性能は MiniMax の発表。創業者は自社評価を 100 点中 50 点と述べた"}
+      ],
+      "official_url": "https://www.minimax.io/blog/m4",
+      "source_date": "2026-12-04"
+    }
+  ],
+  "banana-3": [
+    {
+      "title": "Nano Banana 3、細かく直せる画像モデル",
+      "diagram_type": "infographic",
+      "icon": "image",
+      "stat": {"value": "最大 8K", "label": "拡大できる解像度(1K / 2K から)"},
+      "steps": ["Gemini か検索を開く", "画像を作る・読み込む", "一部だけ指示して直す"],
+      "points": [
+        {"h": "何が起きた", "t": "Google が、物体ごとの編集に強い画像モデルを公開した"},
+        {"h": "何が変わる", "t": "画像をレイヤーに分け、透過背景や SVG でも出力できる"},
+        {"h": "嬉しいこと", "t": "見出しの差し替えや色の指定など、一部だけを何度も直せる"},
+        {"h": "注意", "t": "機能は製品ごとに異なる。検索は 18 歳以上のログイン済み利用者向け"}
+      ],
+      "official_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "source_date": "2026-12-08"
+    }
+  ],
+  "gh-stablyai-orca": [
+    {
+      "title": "Orca、複数のエージェントをまとめて管理",
+      "diagram_type": "infographic",
+      "icon": "terminal",
+      "stat": {"value": "19,830", "label": "今週の増加スター(GitHub Trending)"},
+      "steps": ["アプリを入れる", "エージェントを選ぶ", "差分を見て指示"],
+      "points": [
+        {"h": "何が起きた", "t": "エージェントを並べて動かす MIT ライセンスのアプリが急上昇した"},
+        {"h": "何が変わる", "t": "作業ごとに別の場所を作り、並行して進められる"},
+        {"h": "嬉しいこと", "t": "自分の Claude Code や Codex を使い、スマホからも確認できる"},
+        {"h": "注意", "t": "スターは注目度で、品質や安全性の保証ではない"}
+      ],
+      "official_url": "https://github.com/stablyai/orca"
+    }
+  ],
+  "gh-magnitudedev-magnitude": [
+    {
+      "title": "Magnitude、大きなモデルを手元の PC で",
+      "diagram_type": "infographic",
+      "icon": "chip",
+      "stat": {"value": "8,800", "label": "今週の増加スター(GitHub Trending)"},
+      "steps": ["インストーラを入れる", "おすすめのモデルを選ぶ", "エージェントにつなぐ"],
+      "points": [
+        {"h": "何が起きた", "t": "GPU、RAM、SSD を使い分ける推論エンジンが急上昇した"},
+        {"h": "何が変わる", "t": "使う専門家を先読みして、メモリを超えるモデルも動かせる"},
+        {"h": "嬉しいこと", "t": "Apache 2.0 で無料。取得後は資料が手元から出ない"},
+        {"h": "注意", "t": "スターは注目度で、品質の保証ではない。速さは SSD に左右される"}
+      ],
+      "official_url": "https://github.com/magnitudedev/magnitude"
+    }
+  ],
+  "gh-learning-1": [
+    {
+      "title": "Hindsight と DESIGN.md 集、エージェントの記憶と見た目",
+      "diagram_type": "infographic",
+      "icon": "layers",
+      "stat": {"value": "7,709", "label": "Hindsight の今週の増加スター(GitHub Trending)"},
+      "steps": ["記憶は Docker で起動", "見た目は DESIGN.md を置く", "エージェントに読ませる"],
+      "points": [
+        {"h": "Hindsight", "t": "学んでいくエージェントの記憶。保存・検索・振り返りで使う"},
+        {"h": "design-md", "t": "有名サイトの見た目を書いた DESIGN.md を集めた資料集"},
+        {"h": "違い", "t": "前者は記憶の基盤で、後者は AI に見た目を伝える資料"},
+        {"h": "注意", "t": "スターは注目度で、品質の保証ではない。起動には API キーが要る"}
+      ],
+      "official_url": "https://github.com/hindsightai/hindsight"
+    }
+  ]
+}

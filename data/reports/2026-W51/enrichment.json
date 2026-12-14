@@ -1,0 +1,200 @@
+{
+ "week": "2026-W51",
+ "selected_on": "2026-12-14",
+ "selection_policy": "候補6件すべてについて一次情報の本文を確認し、model 3 / github-trending 3 を掲載。見送りはなし。",
+ "entities": {
+  "gpt-6-3-astra": {
+   "selection_reason": "model 代表。OpenAI が新しい旗艦モデル GPT-6.3 Astra を発表し、コーディングやプロの仕事、音声・動画の理解で性能と費用の両面を打ち出した。",
+   "verification_status": "verified",
+   "display": "OpenAI GPT-6.3 Astra",
+   "official_urls": [
+    "https://openai.com/index/introducing-gpt-6-3-astra"
+   ],
+   "checks": [
+    {
+     "mcp_name": "page-capture",
+     "tool": "fetch",
+     "query": "Introducing GPT-6.3 Astra",
+     "evidence_urls": [
+      "https://openai.com/index/introducing-gpt-6-3-astra"
+     ],
+     "evidence_published_at": "2026-12-11",
+     "result": "OpenAI の公式発表で、新しい旗艦モデルであること、Terminal-Bench 4.1 の得点と 1 タスクあたりの費用、Plus / Pro / Business の利用枠が 3 倍、API の速度が 25% 向上、音と動きを直接扱えること、Vals Code Migration の 89.6% を確認",
+     "retrieved_at": "2026-12-14T14:50:00+09:00"
+    }
+   ]
+  },
+  "minimax": {
+   "selection_reason": "model 代表。MiniMax が総パラメータ 2.74 兆、100 万トークンの文脈を持つ新モデル M4 を発表し、創業者の講演でも開発の背景が語られた。",
+   "verification_status": "verified",
+   "display": "MiniMax M4",
+   "official_urls": [
+    "https://www.minimax.io/blog/m4",
+    "https://www.minimax.io/news/dare-to-dream"
+   ],
+   "checks": [
+    {
+     "mcp_name": "page-capture",
+     "tool": "fetch",
+     "query": "MiniMax M4: The Intelligence Frontier Under Compute Constraints",
+     "evidence_urls": [
+      "https://www.minimax.io/blog/m4"
+     ],
+     "evidence_published_at": "2026-12-04",
+     "result": "MiniMax 公式の技術ブログで、総パラメータ 2.74 兆と 1 トークンあたり 660 億の稼働、100 万トークンの文脈、スパースアテンション MSA2 による KV キャッシュの削減、API 価格を確認",
+     "retrieved_at": "2026-12-14T14:50:00+09:00"
+    },
+    {
+     "mcp_name": "page-capture",
+     "tool": "fetch",
+     "query": "Dare to Dream, Build in the Open",
+     "evidence_urls": [
+      "https://www.minimax.io/news/dare-to-dream"
+     ],
+     "evidence_published_at": "2026-12-07",
+     "result": "創業者の講演の全文で、M4 を開発した背景、HBM への依存を減らす設計、SSD を使う MFlashKV、自社の社内評価では 100 点中 50 点という自己評価を確認",
+     "retrieved_at": "2026-12-14T14:50:00+09:00"
+    }
+   ]
+  },
+  "banana-3": {
+   "selection_reason": "model 代表。Google が画像モデル Nano Banana 3 を公開し、物体ごとの編集、レイヤー分割、透過背景などの細かい制御を Gemini や検索で使えるようにした。",
+   "verification_status": "verified",
+   "display": "Google Nano Banana 3",
+   "official_urls": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+    "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+   ],
+   "checks": [
+    {
+     "mcp_name": "page-capture",
+     "tool": "fetch",
+     "query": "Introducing Nano Banana 3",
+     "evidence_urls": [
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+     ],
+     "evidence_published_at": "2026-12-08",
+     "result": "Google の公式発表で、物体の切り出し、レイヤー分割、色や書体の指定、透過背景、SVG 出力、複数回の編集での一貫性、最大 8K への拡大、提供先を確認",
+     "retrieved_at": "2026-12-14T14:50:00+09:00"
+    },
+    {
+     "mcp_name": "page-capture",
+     "tool": "fetch",
+     "query": "Create and edit images in Search with Nano Banana 3",
+     "evidence_urls": [
+      "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+     ],
+     "evidence_published_at": "2026-12-08",
+     "result": "Google 検索で Nano Banana 3 による画像の作成と編集が世界で順次提供され、18 歳以上のログイン済みユーザーが対象であることを確認",
+     "retrieved_at": "2026-12-14T14:50:00+09:00"
+    }
+   ]
+  },
+  "gh-stablyai-orca": {
+   "selection_reason": "GitHub 急上昇のリポジトリ。Claude Code や Codex など複数のコーディングエージェントを、1 つのアプリで並べて動かして見守るオープンソースの道具。",
+   "verification_status": "partially_verified",
+   "category": "github-trending",
+   "kind": "repo",
+   "display": "stablyai/orca",
+   "official_urls": [
+    "https://github.com/stablyai/orca"
+   ],
+   "checks": [
+    {
+     "mcp_name": "page-capture",
+     "tool": "fetch",
+     "query": "stablyai/orca README",
+     "evidence_urls": [
+      "https://github.com/stablyai/orca"
+     ],
+     "result": "MIT ライセンス、デスクトップとモバイルのアプリ、worktree ごとの並列実行、Slack や GitHub から頼めるボット、対応エージェント、導入手順を README で確認",
+     "retrieved_at": "2026-12-14T14:50:00+09:00"
+    }
+   ]
+  },
+  "gh-magnitudedev-magnitude": {
+   "selection_reason": "GitHub 急上昇のリポジトリ。GPU、メモリ、SSD に分けて置くことで、大きなオープンモデルを普通の Mac や PC で動かすオープンソースの推論エンジン。",
+   "verification_status": "partially_verified",
+   "category": "github-trending",
+   "kind": "repo",
+   "display": "magnitudedev/magnitude",
+   "official_urls": [
+    "https://github.com/magnitudedev/magnitude"
+   ],
+   "checks": [
+    {
+     "mcp_name": "page-capture",
+     "tool": "fetch",
+     "query": "magnitudedev/magnitude README",
+     "evidence_urls": [
+      "https://github.com/magnitudedev/magnitude"
+     ],
+     "result": "Apache 2.0、GPU・RAM・SSD に専門家(expert)を振り分ける仕組み、対応するチップと OS、GGUF モデルの利用、各種エージェントへの接続、導入手順を README で確認",
+     "retrieved_at": "2026-12-14T14:50:00+09:00"
+    }
+   ]
+  },
+  "gh-learning-1": {
+   "selection_reason": "GitHub 急上昇のリポジトリ 2 件。学んで賢くなるエージェントの記憶(Hindsight)と、AI にサイトの見た目を真似させる DESIGN.md 集(awesome-design-md)。",
+   "verification_status": "partially_verified",
+   "category": "github-trending",
+   "kind": "repo",
+   "display": "GitHub 急上昇: 学習・教材ツール 2 件",
+   "official_urls": [
+    "https://github.com/hindsightai/hindsight",
+    "https://github.com/VoltAgent/awesome-design-md"
+   ],
+   "checks": [
+    {
+     "mcp_name": "page-capture",
+     "tool": "fetch",
+     "query": "hindsightai/hindsight と VoltAgent/awesome-design-md の README",
+     "evidence_urls": [
+      "https://github.com/hindsightai/hindsight",
+      "https://github.com/VoltAgent/awesome-design-md"
+     ],
+     "result": "Hindsight はエージェントの記憶システムで MIT ライセンス、Docker での起動と LLM の API キーが必要なこと、awesome-design-md は DESIGN.md をプロジェクトに置いて AI に UI を作らせる集であることを README で確認",
+     "retrieved_at": "2026-12-14T14:50:00+09:00"
+    }
+   ]
+  }
+ },
+ "url_checks": {
+  "https://openai.com/index/introducing-gpt-6-3-astra": {
+   "status": 200,
+   "checked_at": "2026-12-14T05:49:00+00:00"
+  },
+  "https://www.minimax.io/blog/m4": {
+   "status": 200,
+   "checked_at": "2026-12-14T05:49:00+00:00"
+  },
+  "https://www.minimax.io/news/dare-to-dream": {
+   "status": 200,
+   "checked_at": "2026-12-14T05:49:00+00:00"
+  },
+  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/": {
+   "status": 200,
+   "checked_at": "2026-12-14T05:49:00+00:00"
+  },
+  "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/": {
+   "status": 200,
+   "checked_at": "2026-12-14T05:49:00+00:00"
+  },
+  "https://github.com/stablyai/orca": {
+   "status": 200,
+   "checked_at": "2026-12-14T05:49:00+00:00"
+  },
+  "https://github.com/magnitudedev/magnitude": {
+   "status": 200,
+   "checked_at": "2026-12-14T05:49:00+00:00"
+  },
+  "https://github.com/hindsightai/hindsight": {
+   "status": 200,
+   "checked_at": "2026-12-14T05:49:00+00:00"
+  },
+  "https://github.com/VoltAgent/awesome-design-md": {
+   "status": 200,
+   "checked_at": "2026-12-14T05:49:00+00:00"
+  }
+ }
+}

@@ -1,0 +1,130 @@
+[
+ {
+  "entity_id": "gh-stablyai-orca",
+  "keyword": "orca",
+  "mode": "single",
+  "tag": "coding-agent",
+  "members": [
+   {
+    "repo": "stablyai/orca",
+    "url": "https://github.com/stablyai/orca",
+    "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+    "stars_week": 19830,
+    "stars_total": 180621,
+    "language": "TypeScript"
+   }
+  ]
+ },
+ {
+  "entity_id": "gh-niko1221-strata",
+  "keyword": "Strata",
+  "mode": "single",
+  "tag": "infra",
+  "members": [
+   {
+    "repo": "Niko1221/Strata",
+    "url": "https://github.com/Niko1221/Strata",
+    "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+    "stars_week": 9653,
+    "stars_total": 62829,
+    "language": "C++"
+   }
+  ]
+ },
+ {
+  "entity_id": "gh-magnitudedev-magnitude",
+  "keyword": "magnitude",
+  "mode": "single",
+  "tag": "infra",
+  "members": [
+   {
+    "repo": "magnitudedev/magnitude",
+    "url": "https://github.com/magnitudedev/magnitude",
+    "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+    "stars_week": 8800,
+    "stars_total": 19157,
+    "language": "Rust"
+   }
+  ]
+ },
+ {
+  "entity_id": "gh-learning-1",
+  "keyword": "学習・教材 2件(GitHub 急上昇)",
+  "mode": "group",
+  "tag": "learning",
+  "members": [
+   {
+    "repo": "hindsightai/hindsight",
+    "url": "https://github.com/hindsightai/hindsight",
+    "description": "Hindsight: Agent Memory That Learns",
+    "stars_week": 7709,
+    "stars_total": 72692,
+    "language": "Python"
+   },
+   {
+    "repo": "VoltAgent/awesome-design-md",
+    "url": "https://github.com/VoltAgent/awesome-design-md",
+    "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+    "stars_week": 4664,
+    "stars_total": 140260,
+    "language": null
+   }
+  ]
+ },
+ {
+  "entity_id": "gh-coding-agent-1",
+  "keyword": "コーディング支援・エージェント 3件(GitHub 急上昇)",
+  "mode": "group",
+  "tag": "coding-agent",
+  "members": [
+   {
+    "repo": "tt-a1i/archify",
+    "url": "https://github.com/tt-a1i/archify",
+    "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Curso",
+    "stars_week": 5253,
+    "stars_total": 109790,
+    "language": "JavaScript"
+   },
+   {
+    "repo": "RinDig/icm-architect",
+    "url": "https://github.com/RinDig/icm-architect",
+    "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+    "stars_week": 5251,
+    "stars_total": 12079,
+    "language": "Python"
+   },
+   {
+    "repo": "langbot-app/LangBot",
+    "url": "https://github.com/langbot-app/LangBot",
+    "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Int",
+    "stars_week": 4981,
+    "stars_total": 24536,
+    "language": "Python"
+   }
+  ]
+ },
+ {
+  "entity_id": "gh-coding-agent-2",
+  "keyword": "コーディング支援・エージェント 2件(GitHub 急上昇)",
+  "mode": "group",
+  "tag": "coding-agent",
+  "members": [
+   {
+    "repo": "thesysdev/openui",
+    "url": "https://github.com/thesysdev/openui",
+    "description": "The Open Standard for Generative UI",
+    "stars_week": 4643,
+    "stars_total": 23466,
+    "language": "TypeScript"
+   },
+   {
+    "repo": "BitterSecurity/Decepticon",
+    "url": "https://github.com/BitterSecurity/Decepticon",
+    "description": "Autonomous Hacking Agent for Red Team",
+    "stars_week": 3924,
+    "stars_total": 12319,
+    "language": "Python"
+   }
+  ]
+ }
+]

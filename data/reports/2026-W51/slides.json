@@ -1,0 +1,101 @@
+{
+  "gpt-6-3-astra": [
+    {
+      "title": "GPT-6.3 Astra、音と動画を直接理解",
+      "diagram_type": "infographic",
+      "icon": "spark",
+      "stat": {"value": "67.3%", "label": "Terminal-Bench 4.1 の点数(発表の数字)"},
+      "steps": ["録音や動画を渡す", "音と動きを直接読む", "答えや作業を返す"],
+      "points": [
+        {"h": "何が起きた", "t": "OpenAI が新しい旗艦モデル GPT-6.3 Astra を発表した"},
+        {"h": "何が変わる", "t": "文字起こしなしで、音と動きを直接理解できる"},
+        {"h": "嬉しいこと", "t": "ChatGPT の有料プランで使える量が 3 倍になった"},
+        {"h": "注意", "t": "点数や費用は OpenAI の発表の数字"}
+      ],
+      "official_url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source_date": "2026-12-11"
+    }
+  ],
+  "deepseek-v4-1-flash": [
+    {
+      "title": "DeepSeek V4.1 Flash、MIT で更新版",
+      "diagram_type": "infographic",
+      "icon": "chip",
+      "stat": {"value": "100 万トークン", "label": "文脈の長さ(763B のオープンモデル)"},
+      "steps": ["Ollama を用意", "ollama run でクラウド版", "エージェントにつなぐ"],
+      "points": [
+        {"h": "何が起きた", "t": "DeepSeek が V4.1-Flash の更新版 1214 を MIT で公開した"},
+        {"h": "何が変わる", "t": "ツールを並列に呼び、待ち時間を大きく減らした"},
+        {"h": "嬉しいこと", "t": "Claude Code などにつなぐ手順が Ollama に載っている"},
+        {"h": "注意", "t": "点数は発表の数字。ローカル版は約 511GB と大きい"}
+      ],
+      "official_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "source_date": "2026-12-14"
+    }
+  ],
+  "phonon": [
+    {
+      "title": "Phonon、12MB 前後の小さな音声合成",
+      "diagram_type": "infographic",
+      "icon": "chip",
+      "stat": {"value": "11.5MB", "label": "最小モデルのダウンロード(Phonon 4.5M)"},
+      "steps": ["uv を用意", "uvx ptts を実行", "WAV を聞く"],
+      "points": [
+        {"h": "何が起きた", "t": "Gradium が小さい英語の音声合成 3 種を公開した"},
+        {"h": "何が変わる", "t": "マイコンやブラウザでも、通信なしで音声を出せる"},
+        {"h": "嬉しいこと", "t": "6.8M と 13M は、作った声や複製した声を使える"},
+        {"h": "注意", "t": "CC BY-NC 4.0 で、非営利と研究に限られる"}
+      ],
+      "official_url": "https://huggingface.co/blog/phonon-small",
+      "source_date": "2026-12-15"
+    }
+  ],
+  "gh-stablyai-orca": [
+    {
+      "title": "Orca、複数のエージェントをまとめて管理",
+      "diagram_type": "infographic",
+      "icon": "terminal",
+      "stat": {"value": "19,830", "label": "今週の増加スター(GitHub Trending)"},
+      "steps": ["アプリを入れる", "エージェントを選ぶ", "差分を見て指示"],
+      "points": [
+        {"h": "何が起きた", "t": "複数のコーディングエージェントを動かす OSS が急上昇した"},
+        {"h": "何が変わる", "t": "Slack やスマホから頼み、テスト済みの PR を受け取れる"},
+        {"h": "嬉しいこと", "t": "自分の Claude Code や Codex をそのまま使える"},
+        {"h": "注意", "t": "スターは注目度で、品質や安全性の保証ではない"}
+      ],
+      "official_url": "https://github.com/stablyai/orca"
+    }
+  ],
+  "gh-niko1221-strata": [
+    {
+      "title": "Strata、大きなモデルを手元のPCで",
+      "diagram_type": "infographic",
+      "icon": "chip",
+      "stat": {"value": "9,653", "label": "今週の増加スター(GitHub Trending)"},
+      "steps": ["アプリを入れる", "モデルを選ぶ", "チャットや開発に使う"],
+      "points": [
+        {"h": "何が起きた", "t": "大きなモデルを手元で動かす OSS エンジンが急上昇した"},
+        {"h": "何が変わる", "t": "アカウントなしで、チャットやコードを手元で行える"},
+        {"h": "嬉しいこと", "t": "グラフィックスカードの大きさ別の配布版を選べる"},
+        {"h": "注意", "t": "スターは注目度で、品質や安全性の保証ではない"}
+      ],
+      "official_url": "https://github.com/Niko1221/Strata"
+    }
+  ],
+  "gh-magnitudedev-magnitude": [
+    {
+      "title": "Magnitude、GPU・RAM・SSDで大モデル",
+      "diagram_type": "infographic",
+      "icon": "layers",
+      "stat": {"value": "8,800", "label": "今週の増加スター(GitHub Trending)"},
+      "steps": ["インストーラーを入れる", "モデルを選ぶ", "エージェントにつなぐ"],
+      "points": [
+        {"h": "何が起きた", "t": "モデルを GPU、RAM、SSD に分ける推論エンジンが急上昇した"},
+        {"h": "何が変わる", "t": "メモリより大きなモデルも、身近な機械で動かせる"},
+        {"h": "嬉しいこと", "t": "トークン費用がなく、データが手元から出ない"},
+        {"h": "注意", "t": "スターは注目度で、品質や安全性の保証ではない"}
+      ],
+      "official_url": "https://github.com/magnitudedev/magnitude"
+    }
+  ]
+}

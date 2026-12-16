@@ -1,0 +1,34 @@
+[
+  {
+    "term": "単語誤り率",
+    "kind": "基礎",
+    "short": "読み間違えた単語の割合を表す指標",
+    "explain": "音声認識や音声合成の正確さを測る数字。正解の文章と比べて、間違えた単語の割合を出す。小さいほど正確で、数字や固有名詞が多い文章で差が出やすい。",
+    "entity": "phonon",
+    "ref": "https://huggingface.co/blog/phonon-small"
+  },
+  {
+    "term": "ツール呼び出し",
+    "kind": "仕組み",
+    "short": "AI が検索やコマンドなど外部の道具を使う操作",
+    "explain": "AI が文章を返すだけでなく、検索やファイル操作などの道具を自分で選んで使うこと。複数を同時に呼べると、待ち時間が減って長い作業が早く終わりやすい。",
+    "entity": "deepseek-v4-1-flash",
+    "ref": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+  },
+  {
+    "term": "VRAM",
+    "kind": "基礎",
+    "short": "グラフィックスカードに載っているメモリ",
+    "explain": "GPU が計算に使う専用のメモリ。AI モデルを高速に動かすには、モデルをここに載せる必要がある。容量が足りないと動かせないか、遅くなる。",
+    "entity": "gh-magnitudedev-magnitude",
+    "ref": "https://github.com/magnitudedev/magnitude"
+  },
+  {
+    "term": "推論エンジン",
+    "kind": "仕組み",
+    "short": "学習済みのモデルを動かすためのソフト",
+    "explain": "学習が終わった AI モデルを読み込み、入力に対して答えを計算して返すソフト。同じモデルでも、エンジンの作りによって速さや必要なメモリが大きく変わる。",
+    "entity": "gh-niko1221-strata",
+    "ref": "https://github.com/Niko1221/Strata"
+  }
+]

@@ -144,5 +144,35 @@
     }
    ]
   }
+ },
+ "url_checks": {
+  "https://github.com/Niko1221/Strata": {
+   "status": 200,
+   "checked_at": "2026-12-17T16:52:24.814901+00:00"
+  },
+  "https://github.com/magnitudedev/magnitude": {
+   "status": 200,
+   "checked_at": "2026-12-17T16:52:24.814901+00:00"
+  },
+  "https://github.com/stablyai/orca": {
+   "status": 200,
+   "checked_at": "2026-12-17T16:52:24.814901+00:00"
+  },
+  "https://huggingface.co/blog/phonon-small": {
+   "status": 200,
+   "checked_at": "2026-12-17T16:52:24.814901+00:00"
+  },
+  "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214": {
+   "status": 200,
+   "checked_at": "2026-12-17T16:52:24.814901+00:00"
+  },
+  "https://ollama.com/library/deepseek-v4.1-flash": {
+   "status": 200,
+   "checked_at": "2026-12-17T16:52:24.814901+00:00"
+  },
+  "https://openai.com/index/introducing-gpt-6-3-astra": {
+   "status": 200,
+   "checked_at": "2026-12-17T16:52:24.814901+00:00"
+  }
  }
 }

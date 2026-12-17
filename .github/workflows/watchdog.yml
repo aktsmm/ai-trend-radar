@@ -66,6 +66,22 @@ jobs:
         run: |
           read id concl attempt < <(gh run list -R "$REPO" --workflow pages.yml --limit 1 --json databaseId,conclusion,attempt --jq '.[0] | "\(.databaseId) \(.conclusion) \(.attempt)"' || echo "")
           if [ "$concl" = "failure" ] && [ "${attempt:-1}" = "1" ]; then gh run rerun -R "$REPO" "$id" --failed || true; fi
+      - name: Startup failures (a run that never starts emits no workflow_run event, so the fast alert cannot see it; 10 days of auto-merge went unnoticed)
+        run: |
+          # no job and no log exist, so look at the run list directly: the latest runs of every workflow that did not all fail to start
+          for wf in $(gh workflow list -R "$REPO" --json path --jq '.[].path' | xargs -n1 basename); do
+            n=$(gh run list -R "$REPO" --workflow "$wf" --limit 3 --json conclusion --jq '[.[]|select(.conclusion=="startup_failure")]|length' 2>/dev/null || echo 0)
+            total=$(gh run list -R "$REPO" --workflow "$wf" --limit 3 --json conclusion --jq 'length' 2>/dev/null || echo 0)
+            title="[watchdog] ${wf} が起動前に失敗し続けています (startup_failure)"
+            open=$(gh issue list -R "$REPO" --state open --search "\"$title\" in:title" --json number --jq '.[0].number // empty')
+            if [ "$total" -ge 2 ] && [ "$n" = "$total" ]; then
+              echo "$wf: the last $total runs all failed to start"
+              body=$(printf "%s の直近 %s 回の実行が、すべて起動前に失敗しました(startup_failure)。ジョブもログも作られないため、通常の失敗通知には出ません。\n\nよくある原因: Actions のポリシー(config/actions-policy.json の allowed_events に、ワークフローが使う全トリガーが含まれているか)、ワークフローファイルの構文、権限。\n\n確認: gh api repos/%s/actions/policies -H 'X-GitHub-Api-Version: 2026-03-10'\n" "$wf" "$total" "$REPO")
+              [ -z "$open" ] && { gh issue create -R "$REPO" --title "$title" --body "$body" || true; } || echo "issue #$open already open"
+            elif [ -n "$open" ]; then
+              gh issue close -R "$REPO" "$open" --comment "起動できるようになりました。"
+            fi
+          done
       - name: Re-dispatch a failed digest run (at most once; two failures in a row become an issue)
         run: |
           mapfile -t R < <(gh run list -R "$REPO" --workflow digest.lock.yml --limit 2 --json conclusion,status,createdAt --jq '.[] | "\(.conclusion) \(.status) \(.createdAt)"')

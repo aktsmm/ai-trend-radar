@@ -1,0 +1,148 @@
+{
+ "week": "2026-W51",
+ "selected_on": "2026-12-17",
+ "selection_policy": "候補6件すべてで一次情報の本文を確認でき、model 3 / github-trending 3 を掲載。",
+ "entities": {
+  "gpt-6-3-astra": {
+   "selection_reason": "model 代表。OpenAI が新しい旗艦モデル GPT-6.3 Astra を発表し、音と動画を直接理解できるようになった。",
+   "verification_status": "verified",
+   "display": "OpenAI GPT-6.3 Astra",
+   "official_urls": [
+    "https://openai.com/index/introducing-gpt-6-3-astra"
+   ],
+   "checks": [
+    {
+     "mcp_name": "page-capture",
+     "tool": "fetch",
+     "query": "Introducing GPT-6.3 Astra",
+     "evidence_urls": [
+      "https://openai.com/index/introducing-gpt-6-3-astra"
+     ],
+     "evidence_published_at": "2026-12-11",
+     "result": "OpenAI の発表で、旗艦モデルであること、Terminal-Bench 4.1 などの発表の数字、音と動画を直接扱えること、ChatGPT の利用量 3 倍、API の提供速度 25% 向上を確認",
+     "retrieved_at": "2026-12-17T07:47:00+09:00"
+    }
+   ]
+  },
+  "deepseek-v4-1-flash": {
+   "selection_reason": "model 代表。DeepSeek が、コーディングやエージェント作業向けのオープンモデルの更新版 V4.1-Flash-1214 を MIT ライセンスで公開した。",
+   "verification_status": "verified",
+   "display": "DeepSeek V4.1 Flash",
+   "official_urls": [
+    "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "https://ollama.com/library/deepseek-v4.1-flash"
+   ],
+   "checks": [
+    {
+     "mcp_name": "page-capture",
+     "tool": "fetch",
+     "query": "deepseek-ai/DeepSeek-V4.1-Flash-1214 model card",
+     "evidence_urls": [
+      "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+     ],
+     "evidence_published_at": "2026-12-14",
+     "result": "DeepSeek 公式のモデルカードで、前の版からの改善、並列のツール呼び出し、ベンチマークの数字、文脈 100 万トークン、MIT ライセンスを確認",
+     "retrieved_at": "2026-12-17T07:47:00+09:00"
+    },
+    {
+     "mcp_name": "page-capture",
+     "tool": "fetch",
+     "query": "ollama deepseek-v4.1-flash",
+     "evidence_urls": [
+      "https://ollama.com/library/deepseek-v4.1-flash"
+     ],
+     "evidence_published_at": null,
+     "result": "763B パラメータ、画像入力、ollama run のクラウド版とローカル版のコマンド、ローカル版が約 511GB であることを確認",
+     "retrieved_at": "2026-12-17T07:47:00+09:00"
+    }
+   ]
+  },
+  "phonon": {
+   "selection_reason": "model 代表。Gradium が、マイコンやブラウザでも動く 12MB 前後の小さな音声合成モデル 3 種を公開した。",
+   "verification_status": "verified",
+   "display": "Gradium Phonon",
+   "official_urls": [
+    "https://huggingface.co/blog/phonon-small"
+   ],
+   "checks": [
+    {
+     "mcp_name": "page-capture",
+     "tool": "fetch",
+     "query": "Phonon gets smaller: open-sourcing three Text-to-Speech models",
+     "evidence_urls": [
+      "https://huggingface.co/blog/phonon-small"
+     ],
+     "evidence_published_at": "2026-12-15",
+     "result": "Gradium の公式記事で、4.5M / 6.8M / 13M の 3 モデル、11.5MB からのダウンロードサイズ、声のクローン、CC BY-NC 4.0、単語誤り率と聞き比べの結果を確認",
+     "retrieved_at": "2026-12-17T07:47:00+09:00"
+    }
+   ]
+  },
+  "gh-stablyai-orca": {
+   "selection_reason": "GitHub 急上昇のリポジトリ。Claude Code や Codex など複数のコーディングエージェントを 1 つのアプリで動かし、Slack やスマホからも頼めるオープンソースの道具。",
+   "verification_status": "partially_verified",
+   "category": "github-trending",
+   "kind": "repo",
+   "display": "stablyai/orca",
+   "official_urls": [
+    "https://github.com/stablyai/orca"
+   ],
+   "checks": [
+    {
+     "mcp_name": "page-capture",
+     "tool": "fetch",
+     "query": "stablyai/orca README",
+     "evidence_urls": [
+      "https://github.com/stablyai/orca"
+     ],
+     "result": "MIT ライセンス、Slack / Linear / GitHub から頼めるボット、worktree ごとの並列実行、モバイルアプリ、導入手順を README で確認",
+     "retrieved_at": "2026-12-17T07:47:00+09:00"
+    }
+   ]
+  },
+  "gh-niko1221-strata": {
+   "selection_reason": "GitHub 急上昇のリポジトリ。大きな AI モデルを、Windows / Linux / Mac の一般的なパソコンで動かすためのオープンソースのエンジン。",
+   "verification_status": "partially_verified",
+   "category": "github-trending",
+   "kind": "repo",
+   "display": "Niko1221/Strata",
+   "official_urls": [
+    "https://github.com/Niko1221/Strata"
+   ],
+   "checks": [
+    {
+     "mcp_name": "page-capture",
+     "tool": "fetch",
+     "query": "Niko1221/Strata README",
+     "evidence_urls": [
+      "https://github.com/Niko1221/Strata"
+     ],
+     "result": "MIT ライセンス、アカウント不要、デスクトップアプリと strata launch、対応するグラフィックス製品、Claude Code や Codex CLI などとの接続を README で確認",
+     "retrieved_at": "2026-12-17T07:47:00+09:00"
+    }
+   ]
+  },
+  "gh-magnitudedev-magnitude": {
+   "selection_reason": "GitHub 急上昇のリポジトリ。モデルを GPU、RAM、SSD に分けて置き、身近な Mac や PC で大きなモデルを動かすオープンソースの推論エンジン。",
+   "verification_status": "partially_verified",
+   "category": "github-trending",
+   "kind": "repo",
+   "display": "magnitudedev/magnitude",
+   "official_urls": [
+    "https://github.com/magnitudedev/magnitude"
+   ],
+   "checks": [
+    {
+     "mcp_name": "page-capture",
+     "tool": "fetch",
+     "query": "magnitudedev/magnitude README",
+     "evidence_urls": [
+      "https://github.com/magnitudedev/magnitude"
+     ],
+     "result": "Apache 2.0、GPU / RAM / SSD に分けて置く仕組み、対応ハードウェア、インストーラーと CLI、エージェントとの接続を README で確認",
+     "retrieved_at": "2026-12-17T07:47:00+09:00"
+    }
+   ]
+  }
+ }
+}

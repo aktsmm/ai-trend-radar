@@ -1,0 +1,177 @@
+{
+  "gpt-6-3-astra": {
+    "overview": {
+      "takeaway": "GPT-6.3 Astra は、音と動画を直接理解する OpenAI の旗艦モデル。",
+      "stat": {"value": "67.3%", "label": "Terminal-Bench 4.1(発表の数字)"},
+      "steps": ["録音や動画を渡す", "音と動きを読む", "答えを返す"],
+      "changes": ["文字起こしなしで音と動きを理解", "ChatGPT の利用量が 3 倍に"],
+      "facts": [
+        {"k": "開発元", "v": "OpenAI"},
+        {"k": "新機能", "v": "音と動画を直接理解"},
+        {"k": "API 速度", "v": "提供速度 25% 向上"},
+        {"k": "利用量", "v": "前の版の 3 倍"}
+      ],
+      "refs": ["s1"]
+    },
+    "impact": {
+      "audience": "コーディングや動画・音声の分析に、最新モデルを使いたい開発者と制作者",
+      "benefits": ["声の調子や背景の音まで含めて質問できる", "コードの書き換えやデザインを任せやすい"],
+      "how_to": ["ChatGPT の有料プランで選ぶ", "API では Responses API から試す"],
+      "caveats": ["点数や費用は OpenAI の発表の数字", "他社との比較は OpenAI が選んだ条件"],
+      "terms": [
+        {"t": "Terminal-Bench", "d": "ターミナルでの作業力を測る試験"},
+        {"t": "トークン", "d": "AI が文字や音を数える単位"}
+      ],
+      "refs": ["s1"]
+    },
+    "sources": [
+      {"id": "s1", "title": "Introducing GPT-6.3 Astra", "publisher": "OpenAI", "url": "https://openai.com/index/introducing-gpt-6-3-astra", "date": "2026-12-11"}
+    ]
+  },
+  "deepseek-v4-1-flash": {
+    "overview": {
+      "takeaway": "DeepSeek V4.1 Flash の更新版 1214 が、MIT ライセンスで公開された。",
+      "stat": {"value": "100 万トークン", "label": "文脈の長さ"},
+      "steps": ["Ollama を用意", "ollama run", "エージェントにつなぐ"],
+      "changes": ["ツールを並列に呼び待ち時間を短縮", "Terminal-Bench 4.1 が 39.2 から 61.1 に"],
+      "facts": [
+        {"k": "開発元", "v": "DeepSeek"},
+        {"k": "規模", "v": "763B パラメータ"},
+        {"k": "入力", "v": "テキストと画像"},
+        {"k": "ライセンス", "v": "MIT"}
+      ],
+      "refs": ["s1", "s2"]
+    },
+    "impact": {
+      "audience": "オープンなモデルをコーディングエージェントに使いたい開発チーム",
+      "benefits": ["MIT ライセンスで、業務利用を検討しやすい", "クラウド版ならすぐ試せる"],
+      "how_to": ["ollama run deepseek-v4.1-flash:1214-cloud を実行", "Claude Code などは ollama launch でつなぐ"],
+      "caveats": ["点数は DeepSeek の発表の数字", "ローカル版は約 511GB と非常に大きい"],
+      "terms": [
+        {"t": "ツール呼び出し", "d": "AI が外部の道具を使う操作"},
+        {"t": "文脈長", "d": "一度に読める入力の長さ"}
+      ],
+      "refs": ["s1", "s2"]
+    },
+    "sources": [
+      {"id": "s1", "title": "DeepSeek-V4.1-Flash-1214", "publisher": "Hugging Face (DeepSeek)", "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214", "date": "2026-12-14"},
+      {"id": "s2", "title": "deepseek-v4.1-flash", "publisher": "Ollama", "url": "https://ollama.com/library/deepseek-v4.1-flash"}
+    ]
+  },
+  "phonon": {
+    "overview": {
+      "takeaway": "Phonon の新モデルは、最小 11.5MB で動く英語の音声合成。",
+      "stat": {"value": "11.5MB", "label": "最小モデルのダウンロード"},
+      "steps": ["uv を用意", "uvx ptts を実行", "WAV を聞く"],
+      "changes": ["通信なしで端末内で音声を作る", "声を作ったり複製したりできる"],
+      "facts": [
+        {"k": "開発元", "v": "Gradium"},
+        {"k": "モデル", "v": "4.5M / 6.8M / 13M"},
+        {"k": "言語", "v": "英語"},
+        {"k": "ライセンス", "v": "CC BY-NC 4.0"}
+      ],
+      "refs": ["s1"]
+    },
+    "impact": {
+      "audience": "端末内で動く音声合成を、試作や研究に使いたい開発者",
+      "benefits": ["マイコンやブラウザでも音声を出せる", "声を説明文や録音から作れる"],
+      "how_to": ["uvx ptts でモデルを指定して実行する", "組み込みは xn-ptts の README を見る"],
+      "caveats": ["非営利と研究に限られるライセンス", "英語のみ。数字は Gradium の測定"],
+      "terms": [
+        {"t": "音声合成", "d": "文字から人の声を作る技術"},
+        {"t": "単語誤り率", "d": "読み間違えた単語の割合"}
+      ],
+      "refs": ["s1"]
+    },
+    "sources": [
+      {"id": "s1", "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models", "publisher": "Hugging Face (Gradium)", "url": "https://huggingface.co/blog/phonon-small", "date": "2026-12-15"}
+    ]
+  },
+  "gh-stablyai-orca": {
+    "overview": {
+      "takeaway": "Orca は、複数のコーディングエージェントをまとめて動かすアプリ。",
+      "stat": {"value": "19,830", "label": "今週の増加スター(GitHub Trending)"},
+      "steps": ["アプリを入れる", "エージェントを選ぶ", "差分を見て指示"],
+      "changes": ["作業ごとに別の場所で並行して進める", "Slack や GitHub から頼めるボットがある"],
+      "facts": [
+        {"k": "公開元", "v": "stablyai"},
+        {"k": "ライセンス", "v": "MIT"},
+        {"k": "対応", "v": "デスクトップ、モバイル"},
+        {"k": "言語", "v": "TypeScript"}
+      ],
+      "refs": ["s1"]
+    },
+    "impact": {
+      "audience": "複数のコーディングエージェントを並行して使いたい開発者",
+      "benefits": ["自分の Claude Code や Codex をそのまま使える", "差分に行単位でコメントして指示を返せる"],
+      "how_to": ["orca.dev か Releases からアプリを入れる", "macOS は brew install --cask stablyai/orca/orca"],
+      "caveats": ["スターは注目度で、品質や安全性の保証ではない", "エージェントに任せる作業の権限は自分で確認する"],
+      "terms": [
+        {"t": "worktree", "d": "同じリポジトリの作業場所を分ける Git の機能"},
+        {"t": "エージェント", "d": "道具を使って作業を進める AI"}
+      ],
+      "refs": ["s1"]
+    },
+    "sources": [
+      {"id": "s1", "title": "stablyai/orca", "publisher": "GitHub", "url": "https://github.com/stablyai/orca"}
+    ]
+  },
+  "gh-niko1221-strata": {
+    "overview": {
+      "takeaway": "Strata は、大きなモデルを手元のパソコンで動かすエンジン。",
+      "stat": {"value": "9,653", "label": "今週の増加スター(GitHub Trending)"},
+      "steps": ["アプリを入れる", "モデルを選ぶ", "チャットや開発に使う"],
+      "changes": ["アカウントなしで手元で動かせる", "カードの大きさ別の配布版がある"],
+      "facts": [
+        {"k": "公開元", "v": "Niko1221"},
+        {"k": "ライセンス", "v": "MIT"},
+        {"k": "対応", "v": "Windows、Linux、Mac"},
+        {"k": "言語", "v": "C++"}
+      ],
+      "refs": ["s1"]
+    },
+    "impact": {
+      "audience": "手元のパソコンで、大きなモデルを動かしてみたい開発者",
+      "benefits": ["アプリを入れてモデルを選ぶだけで始められる", "Claude Code などに strata connect でつなげる"],
+      "how_to": ["Releases からインストーラーを入れる", "ターミナルでは strata launch を実行する"],
+      "caveats": ["スターは注目度で、品質や安全性の保証ではない", "モデルごとのライセンスは別に確認する"],
+      "terms": [
+        {"t": "推論エンジン", "d": "学習済みのモデルを動かすソフト"},
+        {"t": "量子化", "d": "モデルを小さくして軽く動かす工夫"}
+      ],
+      "refs": ["s1"]
+    },
+    "sources": [
+      {"id": "s1", "title": "Niko1221/Strata", "publisher": "GitHub", "url": "https://github.com/Niko1221/Strata"}
+    ]
+  },
+  "gh-magnitudedev-magnitude": {
+    "overview": {
+      "takeaway": "Magnitude は、GPU・RAM・SSD を使って大きなモデルを動かすエンジン。",
+      "stat": {"value": "8,800", "label": "今週の増加スター(GitHub Trending)"},
+      "steps": ["インストーラーを入れる", "モデルを選ぶ", "エージェントにつなぐ"],
+      "changes": ["メモリより大きなモデルも動かせる", "機械に合わせて自動で最適化する"],
+      "facts": [
+        {"k": "公開元", "v": "magnitudedev"},
+        {"k": "ライセンス", "v": "Apache 2.0"},
+        {"k": "対応", "v": "Mac、Windows、Linux"},
+        {"k": "言語", "v": "Rust"}
+      ],
+      "refs": ["s1"]
+    },
+    "impact": {
+      "audience": "手元の Mac や PC で、大きなオープンモデルを試したい開発者",
+      "benefits": ["トークン費用がなく、データが手元に残る", "Codex や Claude Code などにワンクリックでつなげる"],
+      "how_to": ["README のリンクからインストーラーを入れる", "サーバーでは CLI だけを入れる"],
+      "caveats": ["スターは注目度で、品質や安全性の保証ではない", "速さは SSD や VRAM の量で変わる"],
+      "terms": [
+        {"t": "MoE", "d": "一部の専門家だけを使うモデル構造"},
+        {"t": "VRAM", "d": "グラフィックスカードのメモリ"}
+      ],
+      "refs": ["s1"]
+    },
+    "sources": [
+      {"id": "s1", "title": "magnitudedev/magnitude", "publisher": "GitHub", "url": "https://github.com/magnitudedev/magnitude"}
+    ]
+  }
+}

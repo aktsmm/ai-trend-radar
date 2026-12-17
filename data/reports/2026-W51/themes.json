@@ -1,0 +1,42 @@
+[
+  {
+    "id": "models-for-long-agent-work",
+    "title": "旗艦モデルはコーディングと長い作業へ",
+    "confidence": "low",
+    "summary": "GPT-6.3 Astra と DeepSeek V4.1 Flash は、どちらも Terminal-Bench 4.1 の点数を示し、コーディングエージェント向けの更新として紹介された。",
+    "background": [
+      "Astra は音と動画の理解、DeepSeek は並列のツール呼び出しによる時間短縮を打ち出している。",
+      "エージェントに長い作業を任せる需要が、評価の指標をそろえているのかもしれない(見立て)。"
+    ],
+    "entities": ["gpt-6-3-astra", "deepseek-v4-1-flash"],
+    "signals": [
+      {"entity": "gpt-6-3-astra", "note": "Terminal-Bench 4.1 で 67.3%(発表の数字)"},
+      {"entity": "deepseek-v4-1-flash", "note": "Terminal-Bench 4.1 が 39.2 から 61.1 に"}
+    ],
+    "refs": [
+      "https://openai.com/index/introducing-gpt-6-3-astra",
+      "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+    ]
+  },
+  {
+    "id": "running-ai-on-your-own-device",
+    "title": "手元の機器で AI を動かす工夫",
+    "confidence": "medium",
+    "summary": "Strata、Magnitude、Phonon は、大きなモデルを一般的な PC で、または小さなモデルを端末の中で動かす工夫として取り上げられた。",
+    "background": [
+      "Strata と Magnitude は GPU、RAM、SSD などを使い分け、Phonon はモデル自体を 11.5MB まで小さくした。",
+      "クラウドに頼らず手元で動かしたい需要が背景にあるのかもしれない(見立て)。"
+    ],
+    "entities": ["gh-niko1221-strata", "gh-magnitudedev-magnitude", "phonon"],
+    "signals": [
+      {"entity": "gh-niko1221-strata", "note": "12 GiB など、カードの大きさ別の配布版がある"},
+      {"entity": "gh-magnitudedev-magnitude", "note": "GPU、RAM、SSD にモデルを分けて置く"},
+      {"entity": "phonon", "note": "最小モデルのダウンロードは 11.5MB"}
+    ],
+    "refs": [
+      "https://github.com/Niko1221/Strata",
+      "https://github.com/magnitudedev/magnitude",
+      "https://huggingface.co/blog/phonon-small"
+    ]
+  }
+]

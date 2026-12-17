@@ -68,15 +68,39 @@ class WorkflowSecurityTest(unittest.TestCase):
         self.assertIn("analyze.report_due", text)
         self.assertEqual(text.count("steps.due.outputs.due == '1'"), 2, "report step and digest start must share the due rule")
 
+    def test_actions_policy_allows_every_trigger_of_its_workflows(self):
+        # regression: the policy listed only pull_request_target, so schedule / workflow_dispatch / workflow_run runs of the same file
+        # ended as startup_failure and auto-merge never ran for 10 days (12/07-12/17). restrict_action_events is an allowlist.
+        import json
+        import yaml
+        policy = json.loads((DIR.parent.parent / "config" / "actions-policy.json").read_text(encoding="utf-8"))
+        allowed = set(policy["rules"][0]["parameters"]["allowed_events"])
+        self.assertIn("pull_request_target", allowed)
+        for path in policy["conditions"]["workflow_path"]["include"]:
+            doc = yaml.safe_load((DIR.parent.parent / path).read_text(encoding="utf-8"))
+            triggers = set(doc.get(True) or doc.get("on") or {})  # PyYAML reads the bare key `on` as True
+            self.assertLessEqual(triggers, allowed, f"{path} uses triggers the policy blocks: {sorted(triggers - allowed)}")
+
     def test_actions_policy_allows_pull_request_target_only_for_auto_merge(self):
         # regression: from 2026-12-02 public repos block pull_request_target unless a policy allows it; the unlisted trigger ended as startup_failure
         import json
         policy = json.loads((DIR.parent.parent / "config" / "actions-policy.json").read_text(encoding="utf-8"))
         self.assertEqual(policy["enforcement"], "active")
         self.assertEqual(policy["conditions"]["workflow_path"]["include"], [".github/workflows/auto-merge-digest.yml"])
-        self.assertEqual(policy["rules"][0]["parameters"]["allowed_events"], ["pull_request_target"])
+        self.assertIn("pull_request_target", policy["rules"][0]["parameters"]["allowed_events"])
         users = [f.name for f in DIR.glob("*.yml") if "pull_request_target" in f.read_text(encoding="utf-8").split("jobs:")[0]]
         self.assertEqual(users, ["auto-merge-digest.yml"], "any other workflow using pull_request_target needs its own policy entry and a security review")
+
+    def test_watchdog_polls_for_startup_failures(self):
+        # regression: a startup_failure run emits no workflow_run event (39 skipped, 0 failed events over the 10 stalled days),
+        # so the event-driven alert never fired; the scheduled guard must inspect the run list itself
+        import yaml
+        doc = yaml.safe_load((DIR / "watchdog.yml").read_text(encoding="utf-8"))
+        steps = {s["name"].split(" (")[0]: s["run"] for s in doc["jobs"]["guard"]["steps"] if "run" in s}
+        run = steps["Startup failures"]
+        self.assertIn('select(.conclusion=="startup_failure")', run)
+        self.assertIn("gh workflow list", run)
+        self.assertIn("gh issue close", run)
 
     def test_watchdog_reports_startup_failures_and_watches_auto_merge(self):
         text = (DIR / "watchdog.yml").read_text(encoding="utf-8")

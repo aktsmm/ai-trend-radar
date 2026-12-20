@@ -1,0 +1,18 @@
+[
+  {
+    "term": "オープンソース",
+    "kind": "基礎",
+    "short": "設計図(ソースコード)が公開されたソフト",
+    "explain": "ソースコードが公開され、決められたライセンスの範囲で誰でも使い、中身を確認し、改良できるソフト。無料とは限らないが、中身を自分で確かめられる点が安心材料になる。",
+    "entity": "gh-stablyai-orca",
+    "ref": "https://github.com/stablyai/orca"
+  },
+  {
+    "term": "MIT ライセンス",
+    "kind": "基礎",
+    "short": "条件がゆるい、代表的なオープンソースの許諾",
+    "explain": "著作権表示とライセンス文を残せば、商用利用や改変、再配布が自由にできる許諾。保証はないので、使うときの責任は利用者にある。",
+    "entity": "gh-stablyai-orca",
+    "ref": "https://github.com/stablyai/orca"
+  }
+]

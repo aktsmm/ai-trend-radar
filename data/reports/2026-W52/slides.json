@@ -1,0 +1,34 @@
+{
+  "gh-stablyai-orca": [
+    {
+      "title": "Orca、手持ちのエージェントを束ねる",
+      "diagram_type": "infographic",
+      "icon": "layers",
+      "stat": {"value": "19,157", "label": "今週の増加スター(GitHub Trending)"},
+      "steps": ["デスクトップ版を入れる", "手持ちのエージェントを選ぶ", "並列で任せて確認"],
+      "points": [
+        {"h": "何が起きた", "t": "複数のエージェントを束ねるオープンソースの IDE が急上昇した"},
+        {"h": "何が変わる", "t": "Slack やスマホから頼み、テスト済みの変更を後で確認できる"},
+        {"h": "嬉しいこと", "t": "手持ちの Claude Code や Codex の契約をそのまま使える"},
+        {"h": "注意", "t": "スターは注目度で、品質や安全性の保証ではない"}
+      ],
+      "official_url": "https://github.com/stablyai/orca"
+    }
+  ],
+  "gh-heygen-com-hyperframes": [
+    {
+      "title": "HyperFrames、HTML で動画を作る",
+      "diagram_type": "infographic",
+      "icon": "image",
+      "stat": {"value": "11,687", "label": "今週の増加スター(GitHub Trending)"},
+      "steps": ["動画を言葉で説明", "エージェントが作成", "MP4 に書き出す"],
+      "points": [
+        {"h": "何が起きた", "t": "HTML から動画を作る HeyGen のオープンソース編集ツールが急上昇した"},
+        {"h": "何が変わる", "t": "字幕や演出の修正を、エージェントへの指示で済ませられる"},
+        {"h": "嬉しいこと", "t": "ブラウザ版は無料プランがあり、インストールなしで試せる"},
+        {"h": "注意", "t": "スターは注目度で、品質や安全性の保証ではない"}
+      ],
+      "official_url": "https://github.com/heygen-com/hyperframes"
+    }
+  ]
+}

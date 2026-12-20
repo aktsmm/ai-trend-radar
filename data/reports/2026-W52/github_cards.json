@@ -1,0 +1,130 @@
+[
+ {
+  "entity_id": "gh-stablyai-orca",
+  "keyword": "orca",
+  "mode": "single",
+  "tag": "coding-agent",
+  "members": [
+   {
+    "repo": "stablyai/orca",
+    "url": "https://github.com/stablyai/orca",
+    "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+    "stars_week": 19157,
+    "stars_total": 198579,
+    "language": "TypeScript"
+   }
+  ]
+ },
+ {
+  "entity_id": "gh-heygen-com-hyperframes",
+  "keyword": "hyperframes",
+  "mode": "single",
+  "tag": "coding-agent",
+  "members": [
+   {
+    "repo": "heygen-com/hyperframes",
+    "url": "https://github.com/heygen-com/hyperframes",
+    "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+    "stars_week": 11687,
+    "stars_total": 110937,
+    "language": "TypeScript"
+   }
+  ]
+ },
+ {
+  "entity_id": "gh-bittersecurity-decepticon",
+  "keyword": "Decepticon",
+  "mode": "single",
+  "tag": "coding-agent",
+  "members": [
+   {
+    "repo": "BitterSecurity/Decepticon",
+    "url": "https://github.com/BitterSecurity/Decepticon",
+    "description": "Autonomous Hacking Agent for Red Team",
+    "stars_week": 9188,
+    "stars_total": 20984,
+    "language": "Python"
+   }
+  ]
+ },
+ {
+  "entity_id": "gh-coding-agent-1",
+  "keyword": "コーディング支援・エージェント 2件(GitHub 急上昇)",
+  "mode": "group",
+  "tag": "coding-agent",
+  "members": [
+   {
+    "repo": "mattpocock/skills",
+    "url": "https://github.com/mattpocock/skills",
+    "description": "Skills for Real Engineers. Straight from my .agents directory.",
+    "stars_week": 7742,
+    "stars_total": 353725,
+    "language": "Shell"
+   },
+   {
+    "repo": "mksglu/context-mode",
+    "url": "https://github.com/mksglu/context-mode",
+    "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemin",
+    "stars_week": 5515,
+    "stars_total": 43162,
+    "language": "JavaScript"
+   }
+  ]
+ },
+ {
+  "entity_id": "gh-tools-1",
+  "keyword": "その他のツール 3件(GitHub 急上昇)",
+  "mode": "group",
+  "tag": "tools",
+  "members": [
+   {
+    "repo": "magnitudedev/magnitude",
+    "url": "https://github.com/magnitudedev/magnitude",
+    "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+    "stars_week": 4755,
+    "stars_total": 23295,
+    "language": "Rust"
+   },
+   {
+    "repo": "hindsightai/hindsight",
+    "url": "https://github.com/hindsightai/hindsight",
+    "description": "Hindsight: Agent Memory That Learns",
+    "stars_week": 4527,
+    "stars_total": 75340,
+    "language": "Python"
+   },
+   {
+    "repo": "openai/plugins",
+    "url": "https://github.com/openai/plugins",
+    "description": "OpenAI Plugins",
+    "stars_week": 3634,
+    "stars_total": 12417,
+    "language": "JavaScript"
+   }
+  ]
+ },
+ {
+  "entity_id": "gh-coding-agent-2",
+  "keyword": "コーディング支援・エージェント 2件(GitHub 急上昇)",
+  "mode": "group",
+  "tag": "coding-agent",
+  "members": [
+   {
+    "repo": "shanraisshan/claude-code-best-practice",
+    "url": "https://github.com/shanraisshan/claude-code-best-practice",
+    "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "stars_week": 4166,
+    "stars_total": 74370,
+    "language": "HTML"
+   },
+   {
+    "repo": "NousResearch/hermes-agent",
+    "url": "https://github.com/NousResearch/hermes-agent",
+    "description": "The agent that grows with you",
+    "stars_week": 3944,
+    "stars_total": 274817,
+    "language": "Python"
+   }
+  ]
+ }
+]

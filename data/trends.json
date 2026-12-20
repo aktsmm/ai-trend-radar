@@ -3339,9 +3339,43 @@
    "official_urls": [
     "https://github.com/stablyai/orca"
    ],
-   "official_verified": false,
+   "official_verified": true,
    "summary": "GitHub 急上昇(週間): stablyai/orca(+19,157★): Orca lets you run a fleet of bots with your own subscription",
-   "slides": [],
+   "slides": [
+    {
+     "title": "Orca、手持ちのエージェントを束ねる",
+     "diagram_type": "infographic",
+     "icon": "layers",
+     "stat": {
+      "value": "19,157",
+      "label": "今週の増加スター(GitHub Trending)"
+     },
+     "steps": [
+      "デスクトップ版を入れる",
+      "手持ちのエージェントを選ぶ",
+      "並列で任せて確認"
+     ],
+     "points": [
+      {
+       "h": "何が起きた",
+       "t": "複数のエージェントを束ねるオープンソースの IDE が急上昇した"
+      },
+      {
+       "h": "何が変わる",
+       "t": "Slack やスマホから頼み、テスト済みの変更を後で確認できる"
+      },
+      {
+       "h": "嬉しいこと",
+       "t": "手持ちの Claude Code や Codex の契約をそのまま使える"
+      },
+      {
+       "h": "注意",
+       "t": "スターは注目度で、品質や安全性の保証ではない"
+      }
+     ],
+     "official_url": "https://github.com/stablyai/orca"
+    }
+   ],
    "score_breakdown": {
     "github_trending": 19157.0
    },
@@ -3368,12 +3402,127 @@
      "language": "TypeScript"
     }
    ],
-   "display": "orca",
+   "display": "stablyai/orca",
    "verification": {
-    "status": "unverified",
-    "checks": []
+    "status": "partially_verified",
+    "checks": [
+     {
+      "mcp_name": "page-capture",
+      "tool": "fetch",
+      "query": "stablyai/orca README",
+      "evidence_urls": [
+       "https://github.com/stablyai/orca"
+      ],
+      "result": "MIT ライセンス、手持ちの Claude Code や Codex を使うこと、Slack などから頼めるボット、並列 worktree、モバイルアプリ、デスクトップ版の入手方法を README で確認",
+      "retrieved_at": "2026-12-21T04:30:00+09:00"
+     }
+    ],
+    "selection_reason": "GitHub 急上昇のリポジトリ。Claude Code や Codex など手持ちのコーディングエージェントを束ねて動かす、オープンソースのエージェント用 IDE。"
    },
-   "jp_reactions": []
+   "jp_reactions": [],
+   "url_checks": {
+    "https://github.com/stablyai/orca": {
+     "status": 200,
+     "checked_at": "2026-12-20T22:45:00.656056+00:00"
+    }
+   },
+   "digest": {
+    "summary": [
+     "Orca は、Claude Code や Codex など手持ちのコーディングエージェントを 1 つの画面で束ねて動かす、オープンソースのエージェント用 IDE。MIT ライセンスで公開されている。",
+     "Slack や Linear、GitHub からボットに修正を頼むと、テスト済みのプルリクエストが返ってくる。エージェントは自分の契約(サブスクリプション)で動き、手元や SSH 先のマシンでも使える。",
+     "複数のエージェントを別々の worktree で並列に走らせ、差分を見てコメントを返せる。スマホアプリに通知も届く。"
+    ],
+    "why_trending": "複数のエージェントを並列で動かして管理したいという需要に合い、今週のスターが大きく増えた。",
+    "what_changes": [
+     "複数のエージェントを、1 つの画面でまとめて見張れる",
+     "Slack やスマホから頼み、後で結果だけ確認できる"
+    ],
+    "benefits": [
+     "手持ちの契約をそのまま使えるので、新しい利用料を増やさずに試せる",
+     "worktree で作業が分かれ、エージェント同士が干渉しにくい"
+    ],
+    "caveats": [
+     "スターは注目度で、品質や安全性の保証ではない",
+     "エージェントに任せる範囲は、権限と README の Security の説明を確認する",
+     "毎日更新される新しいツールで、機能は変わりやすい"
+    ],
+    "audience": "複数のコーディングエージェントを並行して使う開発者"
+   },
+   "deck": {
+    "overview": {
+     "takeaway": "Orca は、手持ちのコーディングエージェントを束ねて動かすオープンソースの IDE。",
+     "stat": {
+      "value": "19,157",
+      "label": "今週の増加スター(GitHub Trending)"
+     },
+     "steps": [
+      "アプリを入れる",
+      "エージェントを選ぶ",
+      "並列で任せる"
+     ],
+     "changes": [
+      "複数のエージェントを 1 画面で管理",
+      "Slack やスマホから頼める"
+     ],
+     "facts": [
+      {
+       "k": "公開元",
+       "v": "stablyai"
+      },
+      {
+       "k": "ライセンス",
+       "v": "MIT"
+      },
+      {
+       "k": "対応",
+       "v": "Mac、Windows、Linux"
+      },
+      {
+       "k": "言語",
+       "v": "TypeScript"
+      }
+     ],
+     "refs": [
+      "s1"
+     ]
+    },
+    "impact": {
+     "audience": "複数のコーディングエージェントを並行して使う開発者",
+     "benefits": [
+      "手持ちの契約をそのまま使える",
+      "worktree で作業が分かれ、干渉しにくい"
+     ],
+     "how_to": [
+      "orca.dev か Homebrew で入れる",
+      "使うエージェントを選んで作業を頼む"
+     ],
+     "caveats": [
+      "スターは注目度で、品質や安全性の保証ではない",
+      "任せる権限の範囲を事前に確認する"
+     ],
+     "terms": [
+      {
+       "t": "worktree",
+       "d": "同じ repo の作業場所を分けて持つ Git の機能"
+      },
+      {
+       "t": "エージェント",
+       "d": "道具を使って作業を進める AI"
+      }
+     ],
+     "refs": [
+      "s1"
+     ]
+    },
+    "sources": [
+     {
+      "id": "s1",
+      "title": "stablyai/orca",
+      "publisher": "GitHub",
+      "url": "https://github.com/stablyai/orca"
+     }
+    ]
+   }
   },
   {
    "rank": 20,
@@ -3420,9 +3569,43 @@
    "official_urls": [
     "https://github.com/heygen-com/hyperframes"
    ],
-   "official_verified": false,
+   "official_verified": true,
    "summary": "GitHub 急上昇(週間): heygen-com/hyperframes(+11,687★): Open-source AI video editor: edit your own footage, or creat",
-   "slides": [],
+   "slides": [
+    {
+     "title": "HyperFrames、HTML で動画を作る",
+     "diagram_type": "infographic",
+     "icon": "image",
+     "stat": {
+      "value": "11,687",
+      "label": "今週の増加スター(GitHub Trending)"
+     },
+     "steps": [
+      "動画を言葉で説明",
+      "エージェントが作成",
+      "MP4 に書き出す"
+     ],
+     "points": [
+      {
+       "h": "何が起きた",
+       "t": "HTML から動画を作る HeyGen のオープンソース編集ツールが急上昇した"
+      },
+      {
+       "h": "何が変わる",
+       "t": "字幕や演出の修正を、エージェントへの指示で済ませられる"
+      },
+      {
+       "h": "嬉しいこと",
+       "t": "ブラウザ版は無料プランがあり、インストールなしで試せる"
+      },
+      {
+       "h": "注意",
+       "t": "スターは注目度で、品質や安全性の保証ではない"
+      }
+     ],
+     "official_url": "https://github.com/heygen-com/hyperframes"
+    }
+   ],
    "score_breakdown": {
     "github_trending": 11687.0
    },
@@ -3449,12 +3632,127 @@
      "language": "TypeScript"
     }
    ],
-   "display": "hyperframes",
+   "display": "heygen-com/hyperframes",
    "verification": {
-    "status": "unverified",
-    "checks": []
+    "status": "partially_verified",
+    "checks": [
+     {
+      "mcp_name": "page-capture",
+      "tool": "fetch",
+      "query": "heygen-com/hyperframes README",
+      "evidence_urls": [
+       "https://github.com/heygen-com/hyperframes"
+      ],
+      "result": "Apache 2.0、HTML から MP4 を作る仕組み、4 つの使い方、npx での導入手順、Node.js 22.19 以上と FFmpeg が必要なこと、無料プランと Pro の案内を README で確認",
+      "retrieved_at": "2026-12-21T04:30:00+09:00"
+     }
+    ],
+    "selection_reason": "GitHub 急上昇のリポジトリ。HTML を書いて MP4 動画を作る、HeyGen 製のオープンソース AI 動画エディタ。"
    },
-   "jp_reactions": []
+   "jp_reactions": [],
+   "url_checks": {
+    "https://github.com/heygen-com/hyperframes": {
+     "status": 200,
+     "checked_at": "2026-12-20T22:45:00.656056+00:00"
+    }
+   },
+   "digest": {
+    "summary": [
+     "HyperFrames は HeyGen が公開したオープンソース(Apache 2.0)の AI 動画エディタ。HTML、CSS、JavaScript と素材を、毎回同じ結果になる MP4 動画に書き出す。",
+     "動画を言葉で説明するか、手持ちの映像を渡すと、中身が作り直せるプロジェクトとして作られる。タイトルを大きくする、字幕を付けるなどの修正も指示できる。",
+     "ブラウザ版、デスクトップアプリ、コーディングエージェント用のスキル、CLI の 4 つの使い方がある。"
+    ],
+    "why_trending": "コーディングエージェントに動画制作を任せられる点が注目され、今週のスターが大きく増えた。",
+    "what_changes": [
+     "動画を、コードを書く感覚で作り直せる",
+     "エージェントに頼んで、字幕や演出だけを直せる"
+    ],
+    "benefits": [
+     "ブラウザ版は無料プランがあり、インストールなしで試せる",
+     "HTML なので、同じ素材から何度でも同じ動画を書き出せる"
+    ],
+    "caveats": [
+     "スターは注目度で、品質や安全性の保証ではない",
+     "CLI は Node.js 22.19 以上と FFmpeg が必要",
+     "上位の動画・音声モデルや月ごとのクレジットは有料の Pro プラン"
+    ],
+    "audience": "動画を手早く作りたい人と、動画制作を自動化したい開発者"
+   },
+   "deck": {
+    "overview": {
+     "takeaway": "HyperFrames は、HTML から MP4 動画を作る HeyGen のオープンソース AI 動画エディタ。",
+     "stat": {
+      "value": "11,687",
+      "label": "今週の増加スター(GitHub Trending)"
+     },
+     "steps": [
+      "動画を説明する",
+      "エージェントが作る",
+      "MP4 に書き出す"
+     ],
+     "changes": [
+      "動画をコードのように作り直せる",
+      "字幕や演出だけを指示で直せる"
+     ],
+     "facts": [
+      {
+       "k": "公開元",
+       "v": "HeyGen"
+      },
+      {
+       "k": "ライセンス",
+       "v": "Apache 2.0"
+      },
+      {
+       "k": "使い方",
+       "v": "ブラウザ、アプリ、CLI など"
+      },
+      {
+       "k": "言語",
+       "v": "TypeScript"
+      }
+     ],
+     "refs": [
+      "s1"
+     ]
+    },
+    "impact": {
+     "audience": "動画を手早く作りたい人と、動画制作を自動化したい開発者",
+     "benefits": [
+      "ブラウザ版は無料プランで試せる",
+      "同じ素材から同じ動画を再現して書き出せる"
+     ],
+     "how_to": [
+      "ブラウザの Studio を開いて動画を説明する",
+      "npx skills add heygen-com/hyperframes を実行"
+     ],
+     "caveats": [
+      "スターは注目度で、品質や安全性の保証ではない",
+      "CLI は Node.js 22.19 以上と FFmpeg が必要"
+     ],
+     "terms": [
+      {
+       "t": "MP4",
+       "d": "広く使われる動画ファイルの形式"
+      },
+      {
+       "t": "FFmpeg",
+       "d": "動画や音声を変換する無料のツール"
+      }
+     ],
+     "refs": [
+      "s1"
+     ]
+    },
+    "sources": [
+     {
+      "id": "s1",
+      "title": "heygen-com/hyperframes",
+      "publisher": "GitHub",
+      "url": "https://github.com/heygen-com/hyperframes"
+     }
+    ]
+   }
   },
   {
    "rank": 21,
@@ -4089,171 +4387,253 @@
    "title": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
    "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/",
    "date": "2026-12-19",
-   "feed": "meta-newsroom"
+   "feed": "meta-newsroom",
+   "title_ja": "Meta の 2026 年のまとめ: Muse、AI グラス、前向きな AI の未来",
+   "summary": "Meta が今年の取り組みを振り返った。個人向け AI エージェントの Muse、新しい AI グラス、AI のインフラ、ティーンの保護などを挙げている。"
   },
   {
    "vendor": "Google",
    "title": "Mathematical proof discovery with Gemini",
    "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
    "date": "2026-12-19",
-   "feed": "google-research-blog"
+   "feed": "google-research-blog",
+   "title_ja": "Gemini による数学の証明の発見",
+   "summary": ""
   },
   {
    "vendor": "Microsoft",
    "title": "GitHub Copilot models deprecated on December 18, 2026",
    "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
    "date": "2026-12-19",
-   "feed": "github-changelog"
+   "feed": "github-changelog",
+   "title_ja": "GitHub Copilot のモデルが 2026 年 12 月 18 日に廃止",
+   "summary": "GitHub が、Copilot のチャットや補完などすべての機能で、一部のモデルを廃止したと発表した。Copilot を使う人は使えるモデルの確認が必要。"
   },
   {
    "vendor": "AWS",
    "title": "Introducing GLM 5.4 on Amazon Bedrock",
    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
    "date": "2026-12-19",
-   "feed": "aws-ml-blog"
+   "feed": "aws-ml-blog",
+   "title_ja": "Amazon Bedrock で GLM 5.4 が利用可能に",
+   "summary": "Z.ai の最新の主力モデル GLM 5.4 が Amazon Bedrock で使えるようになった。コンソールや Python の API から呼び出し、OpenCode につなぐ方法を紹介している。"
   },
   {
    "vendor": "AWS",
    "title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
    "url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
    "date": "2026-12-19",
-   "feed": "aws-ml-blog"
+   "feed": "aws-ml-blog",
+   "title_ja": "SageMaker AI の推論推奨で数値目標を設定",
+   "summary": "Amazon SageMaker AI の推論推奨が、数値の性能目標に対応した。遅延やスループット、費用の具体的な数字を指定して、順位付けされた推奨を得られる。"
   },
   {
    "vendor": "AWS",
    "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
    "url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
    "date": "2026-12-19",
-   "feed": "aws-ml-blog"
+   "feed": "aws-ml-blog",
+   "title_ja": "AI エージェントの費用を理解する: AgentCore での可視化",
+   "summary": "Amazon Bedrock AgentCore Observability で、エージェントやセッションごとの推定費用を見る方法を紹介する連載の第一回。CloudWatch の費用アラームの設定にも触れている。"
   },
   {
    "vendor": "NVIDIA",
    "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
    "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/feed/",
    "date": "2026-12-19",
-   "feed": "nvidia-dev-blog"
+   "feed": "nvidia-dev-blog",
+   "title_ja": "より modular な Dynamo で推論エンジンを個別のコンテナで実行",
+   "summary": "NVIDIA が、推論の仕組み Dynamo で、あらゆる推論エンジンをそれぞれのコンテナで動かす方法を紹介した。vLLM や SGLang、TensorRT-LLM の最適化に関わる話。"
   },
   {
    "vendor": "Google",
    "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
    "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
    "date": "2026-12-19",
-   "feed": "google-research-blog"
+   "feed": "google-research-blog",
+   "title_ja": "ボトルネックを越える: Model Specializer での素早い AI 試作",
+   "summary": ""
   },
   {
    "vendor": "Google",
    "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
    "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
    "date": "2026-12-19",
-   "feed": "google-ai-blog"
+   "feed": "google-ai-blog",
+   "title_ja": "Google の 2026 年まとめ: エージェント時代の研究成果",
+   "summary": "Google が、仕事や創作、課題解決のあり方を変えた今年の歩みを振り返る記事を公開した。"
   },
   {
    "vendor": "Microsoft",
    "title": "AI Scan adds alerts for weak and classical cryptography",
    "url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/",
    "date": "2026-12-18",
-   "feed": "github-changelog"
+   "feed": "github-changelog",
+   "title_ja": "AI Scan が弱い暗号や従来型暗号のアラートに対応",
+   "summary": "GitHub のコードスキャンの AI Scan で、弱い暗号を見つけられるようになった。ポスト量子暗号への移行の準備にも使える。"
   },
   {
    "vendor": "Microsoft",
    "title": "Separate policy for Copilot in GitHub Mobile",
    "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/",
    "date": "2026-12-18",
-   "feed": "github-changelog"
+   "feed": "github-changelog",
+   "title_ja": "GitHub Mobile の Copilot に独立したポリシー",
+   "summary": "GitHub Mobile で Copilot を使えるかを、エンタープライズの設定で個別に管理できるようになった。このポリシーは一般提供されている。"
   },
   {
    "vendor": "OpenAI",
    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
    "url": "https://openai.com/index/human-oversight-of-ai-research",
    "date": "2026-12-18",
-   "feed": "openai-news"
+   "feed": "openai-news",
+   "title_ja": "人の目を保つ: エージェントによる AI 研究での監督の測定",
+   "summary": "OpenAI が、AI 研究で Codex が実験設計で下す判断を追跡し、研究者がそれをどのくらい見抜けるかを測った。"
   },
   {
    "vendor": "OpenAI",
    "title": "How we built Intelligent UI in ChatGPT",
    "url": "https://openai.com/index/how-we-built-intelligent-ui",
    "date": "2026-12-18",
-   "feed": "openai-news"
+   "feed": "openai-news",
+   "title_ja": "ChatGPT の Intelligent UI をどう作ったか",
+   "summary": "OpenAI が ChatGPT の Intelligent UI の作り方を紹介した。新しい応答形式、サーバー側のコンパイラ、クライアントの実行環境、各環境向けの描画部品を使っている。"
   },
   {
    "vendor": "OpenAI",
    "title": "Introducing GPT-Live-1.2 with full-duplex video",
    "url": "https://openai.com/index/introducing-gpt-live-1-2",
    "date": "2026-12-18",
-   "feed": "openai-news"
+   "feed": "openai-news",
+   "title_ja": "GPT-Live-1.2 を発表: 全二重のビデオに対応",
+   "summary": "GPT-Live-1.2 が ChatGPT と OpenAI API で全二重のビデオに対応した。共有した映像を見ながら、聞いて、リアルタイムに応答できる。"
   },
   {
    "vendor": "HuggingFace",
    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
    "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
    "date": "2026-12-18",
-   "feed": "huggingface-blog"
+   "feed": "huggingface-blog",
+   "title_ja": "NVIDIA Nemotron 3.5 Transcribe でのアラビア語音声認識: プロンプトの言語が重要な理由",
+   "summary": ""
   },
   {
    "vendor": "Anthropic",
    "title": "Expanding our safeguards on AI research",
    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
    "date": "2026-12-18",
-   "feed": "anthropic-news"
+   "feed": "anthropic-news",
+   "title_ja": "AI 研究に関する安全対策の拡大",
+   "summary": ""
   },
   {
    "vendor": "Apple",
    "title": "Scaling Laws for Speech-Only Language Models",
    "url": "https://machinelearning.apple.com/research/scaling-laws-speech-models",
    "date": "2026-12-18",
-   "feed": "apple-ml-research"
+   "feed": "apple-ml-research",
+   "title_ja": "音声のみの言語モデルのスケーリング則",
+   "summary": "Apple の研究。話し方のニュアンスも含めて扱う、音声だけの言語モデルについて扱っている。"
   },
   {
    "vendor": "Liquid AI",
    "title": "ParaTTT: Parallelizing Test-Time Training Layers with Deep Memories",
    "url": "https://www.liquid.ai/blog/parattt",
    "date": "2026-12-18",
-   "feed": "liquid-blog"
+   "feed": "liquid-blog",
+   "title_ja": "ParaTTT: 深いメモリを持つ推論時学習層の並列化",
+   "summary": ""
   },
   {
    "vendor": "Cohere",
    "title": "How AI Amplifies Human Creativity",
    "url": "https://cohere.com/blog/how-ai-amplifies-what-makes-us-unique",
    "date": "2026-12-18",
-   "feed": "cohere-blog"
+   "feed": "cohere-blog",
+   "title_ja": "AI が人の創造性を高める仕組み",
+   "summary": ""
   },
   {
    "vendor": "HuggingFace",
    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
    "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
    "date": "2026-12-18",
-   "feed": "huggingface-blog"
+   "feed": "huggingface-blog",
+   "title_ja": "Granite Switch 4.1.2: 先端モデルを Granite Switch で補強",
+   "summary": ""
   },
   {
    "vendor": "NVIDIA",
    "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
    "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
    "date": "2026-12-18",
-   "feed": "nvidia-blog"
+   "feed": "nvidia-blog",
+   "title_ja": "Into the Omniverse: 先端 AI エージェントでアイデアをシミュレーションに",
+   "summary": "NVIDIA が、先端の AI モデルと Omniverse のライブラリを組み合わせ、シミュレーションのアプリを作る開発者の事例を紹介した。"
   },
   {
    "vendor": "NVIDIA",
    "title": "Ground Agents in Business Context with NVIDIA Auto-Ontology",
    "url": "https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/feed/",
    "date": "2026-12-18",
-   "feed": "nvidia-dev-blog"
+   "feed": "nvidia-dev-blog",
+   "title_ja": "NVIDIA Auto-Ontology でエージェントに業務の文脈を与える",
+   "summary": "NVIDIA が、財務や営業などのデータを扱う分析エージェントに、業務の文脈を与える Auto-Ontology を紹介した。"
   },
   {
    "vendor": "Cohere",
    "title": "AMD and Cohere Partnership",
    "url": "https://cohere.com/blog/video-interview-amd-cohere",
    "date": "2026-12-18",
-   "feed": "cohere-blog"
+   "feed": "cohere-blog",
+   "title_ja": "AMD と Cohere の提携",
+   "summary": ""
   },
   {
    "vendor": "Cohere",
    "title": "Introducing North Code",
    "url": "https://cohere.com/blog/introducing-north-code",
    "date": "2026-12-17",
-   "feed": "cohere-blog"
+   "feed": "cohere-blog",
+   "title_ja": "North Code の紹介",
+   "summary": ""
   }
  ],
  "candidates_pool": 109,
- "themes": [],
- "rejected_candidates": {}
+ "themes": [
+  {
+   "id": "coding-agents-as-a-base",
+   "title": "コーディングエージェントを土台にする道具",
+   "confidence": "low",
+   "summary": "Orca と HyperFrames は、どちらも Claude Code や Codex などの手持ちのエージェントを前提にした道具として今週急上昇した。",
+   "background": [
+    "Orca はエージェントの並列管理、HyperFrames は動画制作と、使い道は違うがどちらもエージェントに作業を任せる設計になっている。",
+    "エージェントを単体で使う段階から、その上に道具を重ねる段階に移っているのかもしれない(見立て)。"
+   ],
+   "entities": [
+    "gh-stablyai-orca",
+    "gh-heygen-com-hyperframes"
+   ],
+   "signals": [
+    {
+     "entity": "gh-stablyai-orca",
+     "note": "手持ちの Claude Code や Codex を並列で動かす"
+    },
+    {
+     "entity": "gh-heygen-com-hyperframes",
+     "note": "Claude Code や Codex から動画を作るスキルを用意"
+    }
+   ],
+   "refs": [
+    "https://github.com/stablyai/orca",
+    "https://github.com/heygen-com/hyperframes"
+   ]
+  }
+ ],
+ "rejected_candidates": {
+  "muse-glimmer-1-5": "取得できたのは第三者の無検閲版のモデルカードと Ollama のカタログのみで、Meta 自身の発表本文を確認できなかった。",
+  "qwen4": "Alibaba 自身の発表ではなく、Hugging Face のアダプター解説とカタログしか取得できず、一次情報の本文を確認できなかった。",
+  "multi": "語が一般的すぎて複数の無関係な話題が混ざっており、特定の製品として一次情報の本文を確認できなかった。",
+  "gh-bittersecurity-decepticon": "レッドチーム向けの自律型ハッキングエージェントで、攻撃用ツールのため掲載しない。"
+ }
 }

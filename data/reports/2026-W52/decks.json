@@ -1,0 +1,60 @@
+{
+  "gh-stablyai-orca": {
+    "overview": {
+      "takeaway": "Orca は、手持ちのコーディングエージェントを束ねて動かすオープンソースの IDE。",
+      "stat": {"value": "19,157", "label": "今週の増加スター(GitHub Trending)"},
+      "steps": ["アプリを入れる", "エージェントを選ぶ", "並列で任せる"],
+      "changes": ["複数のエージェントを 1 画面で管理", "Slack やスマホから頼める"],
+      "facts": [
+        {"k": "公開元", "v": "stablyai"},
+        {"k": "ライセンス", "v": "MIT"},
+        {"k": "対応", "v": "Mac、Windows、Linux"},
+        {"k": "言語", "v": "TypeScript"}
+      ],
+      "refs": ["s1"]
+    },
+    "impact": {
+      "audience": "複数のコーディングエージェントを並行して使う開発者",
+      "benefits": ["手持ちの契約をそのまま使える", "worktree で作業が分かれ、干渉しにくい"],
+      "how_to": ["orca.dev か Homebrew で入れる", "使うエージェントを選んで作業を頼む"],
+      "caveats": ["スターは注目度で、品質や安全性の保証ではない", "任せる権限の範囲を事前に確認する"],
+      "terms": [
+        {"t": "worktree", "d": "同じ repo の作業場所を分けて持つ Git の機能"},
+        {"t": "エージェント", "d": "道具を使って作業を進める AI"}
+      ],
+      "refs": ["s1"]
+    },
+    "sources": [
+      {"id": "s1", "title": "stablyai/orca", "publisher": "GitHub", "url": "https://github.com/stablyai/orca"}
+    ]
+  },
+  "gh-heygen-com-hyperframes": {
+    "overview": {
+      "takeaway": "HyperFrames は、HTML から MP4 動画を作る HeyGen のオープンソース AI 動画エディタ。",
+      "stat": {"value": "11,687", "label": "今週の増加スター(GitHub Trending)"},
+      "steps": ["動画を説明する", "エージェントが作る", "MP4 に書き出す"],
+      "changes": ["動画をコードのように作り直せる", "字幕や演出だけを指示で直せる"],
+      "facts": [
+        {"k": "公開元", "v": "HeyGen"},
+        {"k": "ライセンス", "v": "Apache 2.0"},
+        {"k": "使い方", "v": "ブラウザ、アプリ、CLI など"},
+        {"k": "言語", "v": "TypeScript"}
+      ],
+      "refs": ["s1"]
+    },
+    "impact": {
+      "audience": "動画を手早く作りたい人と、動画制作を自動化したい開発者",
+      "benefits": ["ブラウザ版は無料プランで試せる", "同じ素材から同じ動画を再現して書き出せる"],
+      "how_to": ["ブラウザの Studio を開いて動画を説明する", "npx skills add heygen-com/hyperframes を実行"],
+      "caveats": ["スターは注目度で、品質や安全性の保証ではない", "CLI は Node.js 22.19 以上と FFmpeg が必要"],
+      "terms": [
+        {"t": "MP4", "d": "広く使われる動画ファイルの形式"},
+        {"t": "FFmpeg", "d": "動画や音声を変換する無料のツール"}
+      ],
+      "refs": ["s1"]
+    },
+    "sources": [
+      {"id": "s1", "title": "heygen-com/hyperframes", "publisher": "GitHub", "url": "https://github.com/heygen-com/hyperframes"}
+    ]
+  }
+}

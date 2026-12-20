@@ -1,0 +1,21 @@
+[
+  {
+    "id": "coding-agents-as-a-base",
+    "title": "コーディングエージェントを土台にする道具",
+    "confidence": "low",
+    "summary": "Orca と HyperFrames は、どちらも Claude Code や Codex などの手持ちのエージェントを前提にした道具として今週急上昇した。",
+    "background": [
+      "Orca はエージェントの並列管理、HyperFrames は動画制作と、使い道は違うがどちらもエージェントに作業を任せる設計になっている。",
+      "エージェントを単体で使う段階から、その上に道具を重ねる段階に移っているのかもしれない(見立て)。"
+    ],
+    "entities": ["gh-stablyai-orca", "gh-heygen-com-hyperframes"],
+    "signals": [
+      {"entity": "gh-stablyai-orca", "note": "手持ちの Claude Code や Codex を並列で動かす"},
+      {"entity": "gh-heygen-com-hyperframes", "note": "Claude Code や Codex から動画を作るスキルを用意"}
+    ],
+    "refs": [
+      "https://github.com/stablyai/orca",
+      "https://github.com/heygen-com/hyperframes"
+    ]
+  }
+]

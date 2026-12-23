@@ -46,6 +46,149 @@
      "retrieved_at": "2026-12-21T04:30:00+09:00"
     }
    ]
+  },
+  "glm-5-4": {
+   "selection_reason": "model 代表。Z.ai の最新の主力モデル GLM 5.4 が Amazon Bedrock で使えるようになった。画像・動画の入力に対応する。",
+   "verification_status": "verified",
+   "category": "model",
+   "kind": "model",
+   "display": "Z.ai GLM 5.4",
+   "official_urls": [
+    "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/"
+   ],
+   "checks": [
+    {
+     "mcp_name": "page-capture",
+     "tool": "fetch",
+     "query": "Introducing GLM 5.4 on Amazon Bedrock",
+     "evidence_urls": [
+      "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/"
+     ],
+     "evidence_published_at": "2026-12-18",
+     "result": "AWS の発表で、Bedrock での提供開始、ループ型 Transformer(28 層を 2 回通す)、画像・動画入力への対応、コンソールと Python と OpenCode での使い方、データが AWS の境界内に留まることを確認",
+     "retrieved_at": "2026-12-24T05:55:00+09:00"
+    }
+   ]
+  },
+  "mistral-5-nano": {
+   "selection_reason": "model 代表。Mistral が小型で高性能をうたうオープンウェイトの Mistral 5 Nano と Flash をプレビュー公開した。",
+   "verification_status": "verified",
+   "category": "model",
+   "kind": "model",
+   "display": "Mistral 5 Nano / Flash",
+   "official_urls": [
+    "https://mistral.ai/news/mistral-5/"
+   ],
+   "checks": [
+    {
+     "mcp_name": "page-capture",
+     "tool": "fetch",
+     "query": "Mistral 5. Nano and Flash",
+     "evidence_urls": [
+      "https://mistral.ai/news/mistral-5/"
+     ],
+     "evidence_published_at": "2026-12-17",
+     "result": "Mistral の発表で、Nano(95B・動作 7B)と Flash(422B・動作 24B)、プレビュー提供、料金、重みの入手先、独自のオープンウェイトライセンス、自社評価の数字を確認",
+     "retrieved_at": "2026-12-24T05:55:00+09:00"
+    }
+   ]
+  },
+  "lfm3": {
+   "selection_reason": "model 代表。Liquid AI が小型モデル LFM3 をノート PC やスマホで最大 4.5 倍速く動かす DFlash2 ドラフトモデルを公開した。",
+   "verification_status": "verified",
+   "category": "model",
+   "kind": "release",
+   "display": "Liquid LFM3-DFlash2",
+   "official_urls": [
+    "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+   ],
+   "checks": [
+    {
+     "mcp_name": "page-capture",
+     "tool": "fetch",
+     "query": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+     "evidence_urls": [
+      "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+     ],
+     "evidence_published_at": "2026-12-21",
+     "result": "Liquid AI 自身の記事で、LFM3-1.7B と LFM3-VL-2B 向けドラフトモデルの公開、M5 Max で 3.4 倍、Galaxy S26 Ultra で 4.5 倍という発表の数字、lfm3-metal での試し方を確認",
+     "retrieved_at": "2026-12-24T05:55:00+09:00"
+    }
+   ]
+  },
+  "gh-coding-agent-1": {
+   "selection_reason": "GitHub 急上昇の 2 件。コーディングエージェント向けのスキル集と、道具の出力でエージェントの作業メモリを使い切らない仕組み。",
+   "verification_status": "partially_verified",
+   "category": "github-trending",
+   "kind": "repo",
+   "display": "GitHub 急上昇: コーディングエージェント支援 2 件",
+   "official_urls": [
+    "https://github.com/mattpocock/skills",
+    "https://github.com/mksglu/context-mode"
+   ],
+   "checks": [
+    {
+     "mcp_name": "page-capture",
+     "tool": "fetch",
+     "query": "mattpocock/skills と mksglu/context-mode の README",
+     "evidence_urls": [
+      "https://github.com/mattpocock/skills",
+      "https://github.com/mksglu/context-mode"
+     ],
+     "result": "スキル集の目的と導入手順、context-mode の無料のローカルプラグインという位置づけ、対応エージェント、ローカルに保存されることを README で確認",
+     "retrieved_at": "2026-12-24T05:55:00+09:00"
+    }
+   ]
+  },
+  "gh-coding-agent-2": {
+   "selection_reason": "GitHub 急上昇の 2 件。Claude Code の使い方をまとめた資料と、使うほど学ぶ自己改善型のエージェント。",
+   "verification_status": "partially_verified",
+   "category": "github-trending",
+   "kind": "repo",
+   "display": "GitHub 急上昇: エージェントの活用・実装 2 件",
+   "official_urls": [
+    "https://github.com/shanraisshan/claude-code-best-practice",
+    "https://github.com/NousResearch/hermes-agent"
+   ],
+   "checks": [
+    {
+     "mcp_name": "page-capture",
+     "tool": "fetch",
+     "query": "claude-code-best-practice と hermes-agent の README",
+     "evidence_urls": [
+      "https://github.com/shanraisshan/claude-code-best-practice",
+      "https://github.com/NousResearch/hermes-agent"
+     ],
+     "result": "Claude Code の機能別の解説集であること、Hermes Agent の記憶とスキルの仕組み、導入手順、MIT ライセンスを README で確認",
+     "retrieved_at": "2026-12-24T05:55:00+09:00"
+    }
+   ]
+  },
+  "gh-tools-1": {
+   "selection_reason": "GitHub 急上昇の 3 件。ローカル推論エンジン、エージェントの記憶、Codex のプラグイン例集。",
+   "verification_status": "partially_verified",
+   "category": "github-trending",
+   "kind": "repo",
+   "display": "GitHub 急上昇: エージェント関連ツール 3 件",
+   "official_urls": [
+    "https://github.com/magnitudedev/magnitude",
+    "https://github.com/hindsightai/hindsight",
+    "https://github.com/openai/plugins"
+   ],
+   "checks": [
+    {
+     "mcp_name": "page-capture",
+     "tool": "fetch",
+     "query": "magnitude、hindsight、openai/plugins の README",
+     "evidence_urls": [
+      "https://github.com/magnitudedev/magnitude",
+      "https://github.com/hindsightai/hindsight",
+      "https://github.com/openai/plugins"
+     ],
+     "result": "Magnitude の仕組みと Apache 2.0、Hindsight の記憶の仕組みと MIT ライセンス、Codex プラグイン例の構成を README で確認",
+     "retrieved_at": "2026-12-24T05:55:00+09:00"
+    }
+   ]
   }
  },
  "url_checks": {

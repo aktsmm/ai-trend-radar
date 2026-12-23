@@ -14,5 +14,21 @@
     "explain": "著作権表示とライセンス文を残せば、商用利用や改変、再配布が自由にできる許諾。保証はないので、使うときの責任は利用者にある。",
     "entity": "gh-stablyai-orca",
     "ref": "https://github.com/stablyai/orca"
+  },
+  {
+    "term": "プラグイン",
+    "kind": "基礎",
+    "short": "アプリに機能を足す拡張部品",
+    "explain": "すでにあるアプリやエージェントに、後から機能を追加する部品。本体を作り直さずに便利な機能を足せる反面、入れる前に何をするものか、どんな権限を求めるかを確認する必要がある。",
+    "entity": "gh-coding-agent-1",
+    "ref": "https://github.com/mksglu/context-mode"
+  },
+  {
+    "term": "プロンプト",
+    "kind": "基礎",
+    "short": "AI に出す指示や質問の文章",
+    "explain": "生成 AI に渡す指示や質問の文章。書き方によって答えの質が変わるので、目的や条件を具体的に書くのが基本。画面から入力することも、プログラムから API で送ることもできる。",
+    "entity": "glm-5-4",
+    "ref": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/"
   }
 ]

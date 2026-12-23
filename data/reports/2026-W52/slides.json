@@ -30,5 +30,104 @@
       ],
       "official_url": "https://github.com/heygen-com/hyperframes"
     }
+  ],
+  "glm-5-4": [
+    {
+      "title": "GLM 5.4、Bedrock で利用可能に",
+      "diagram_type": "infographic",
+      "icon": "cloud",
+      "stat": {"value": "28 層", "label": "2 回通す共有ブロックの層数(Z.ai の説明)"},
+      "steps": ["Bedrock を開く", "GLM 5.4 を選ぶ", "API や OpenCode で使う"],
+      "points": [
+        {"h": "何が起きた", "t": "Z.ai の最新の主力モデルが Amazon Bedrock で使えるようになった"},
+        {"h": "何が変わる", "t": "画像・動画の入力に対応し、コーディングや推論に力を入れている"},
+        {"h": "嬉しいこと", "t": "従量課金の API で、自分でモデルを動かさず使える"},
+        {"h": "注意", "t": "特徴は Z.ai の説明。AWS の権限設定は最小限にする"}
+      ],
+      "official_url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
+      "source_date": "2026-12-18"
+    }
+  ],
+  "mistral-5-nano": [
+    {
+      "title": "Mistral 5、小型で高性能をうたう",
+      "diagram_type": "infographic",
+      "icon": "chip",
+      "stat": {"value": "95B", "label": "Nano の総パラメータ数(発表の数字)"},
+      "steps": ["重みか API を選ぶ", "Nano か Flash を試す", "自社環境で調整する"],
+      "points": [
+        {"h": "何が起きた", "t": "Mistral が Mistral 5 の Nano と Flash をプレビュー公開した"},
+        {"h": "何が変わる", "t": "Nano は GPU 1 枚で動かせると発表している"},
+        {"h": "嬉しいこと", "t": "オープンウェイトで、API の料金も低めに設定されている"},
+        {"h": "注意", "t": "プレビュー版。性能の数字は発表の数字で、ライセンスも確認する"}
+      ],
+      "official_url": "https://mistral.ai/news/mistral-5/",
+      "source_date": "2026-12-17"
+    }
+  ],
+  "lfm3": [
+    {
+      "title": "LFM3、端末で最大 4.5 倍速く",
+      "diagram_type": "infographic",
+      "icon": "spark",
+      "stat": {"value": "4.5 倍", "label": "Galaxy S26 Ultra での高速化(発表の数字)"},
+      "steps": ["ドラフトモデルを入れる", "小型モデルと組み合わせる", "手元で速く生成"],
+      "points": [
+        {"h": "何が起きた", "t": "Liquid AI が LFM3 用の高速化ドラフトモデル DFlash2 を公開した"},
+        {"h": "何が変わる", "t": "出力は同じまま、ノート PC やスマホでの生成が速くなる"},
+        {"h": "嬉しいこと", "t": "Mac では lfm3-metal で、すぐに試せる"},
+        {"h": "注意", "t": "速度は Liquid AI の測定で、M5 や A19 以降のチップが前提"}
+      ],
+      "official_url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "source_date": "2026-12-21"
+    }
+  ],
+  "gh-coding-agent-1": [
+    {
+      "title": "コーディングエージェントを使いこなす 2 件",
+      "diagram_type": "infographic",
+      "icon": "terminal",
+      "stat": {"value": "13,257", "label": "今週の増加スター(2 件の合計・GitHub Trending)"},
+      "steps": ["使うエージェントを選ぶ", "スキルや拡張を入れる", "作業を任せて確認"],
+      "points": [
+        {"h": "skills", "t": "mattpocock/skills。質問で認識を合わせる小さな手順書の集まり"},
+        {"h": "context", "t": "mksglu/context-mode。出力を手元に置き、必要な分だけ渡す"},
+        {"h": "嬉しいこと", "t": "どちらも手持ちのエージェントに足せて、自分用に直せる"},
+        {"h": "注意", "t": "スターは注目度で、品質や安全性の保証ではない"}
+      ],
+      "official_url": "https://github.com/mattpocock/skills"
+    }
+  ],
+  "gh-coding-agent-2": [
+    {
+      "title": "エージェントの活用と実装 2 件",
+      "diagram_type": "infographic",
+      "icon": "cycle",
+      "stat": {"value": "8,110", "label": "今週の増加スター(2 件の合計・GitHub Trending)"},
+      "steps": ["資料で仕組みを学ぶ", "エージェントを入れる", "少しずつ任せる"],
+      "points": [
+        {"h": "解説集", "t": "shanraisshan/claude-code-best-practice。Claude Code の機能の解説集"},
+        {"h": "hermes", "t": "NousResearch/hermes-agent。記憶とスキルで育つエージェント"},
+        {"h": "嬉しいこと", "t": "学ぶ資料と、動かせるエージェント本体の両方が見つかる"},
+        {"h": "注意", "t": "スターは注目度で、品質や安全性の保証ではない"}
+      ],
+      "official_url": "https://github.com/shanraisshan/claude-code-best-practice"
+    }
+  ],
+  "gh-tools-1": [
+    {
+      "title": "エージェントの基盤ツール 3 件",
+      "diagram_type": "infographic",
+      "icon": "layers",
+      "stat": {"value": "12,916", "label": "今週の増加スター(3 件の合計・GitHub Trending)"},
+      "steps": ["動かす基盤を選ぶ", "記憶を持たせる", "プラグインで広げる"],
+      "points": [
+        {"h": "magnitude", "t": "GPU、RAM、SSD に分けて置き、手元でモデルを動かす"},
+        {"h": "hindsight", "t": "エージェントが学んでいく記憶システム(MIT ライセンス)"},
+        {"h": "plugins", "t": "openai/plugins。Codex のプラグインの見本集"},
+        {"h": "注意", "t": "スターは注目度で、品質や安全性の保証ではない"}
+      ],
+      "official_url": "https://github.com/magnitudedev/magnitude"
+    }
   ]
 }

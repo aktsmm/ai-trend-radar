@@ -2,20 +2,44 @@
   {
     "id": "coding-agents-as-a-base",
     "title": "コーディングエージェントを土台にする道具",
-    "confidence": "low",
-    "summary": "Orca と HyperFrames は、どちらも Claude Code や Codex などの手持ちのエージェントを前提にした道具として今週急上昇した。",
+    "confidence": "medium",
+    "summary": "Orca、HyperFrames、スキル集、context-mode は、どれも Claude Code や Codex などの手持ちのエージェントに足して使う道具として今週急上昇した。",
     "background": [
       "Orca はエージェントの並列管理、HyperFrames は動画制作と、使い道は違うがどちらもエージェントに作業を任せる設計になっている。",
       "エージェントを単体で使う段階から、その上に道具を重ねる段階に移っているのかもしれない(見立て)。"
     ],
-    "entities": ["gh-stablyai-orca", "gh-heygen-com-hyperframes"],
+    "entities": ["gh-stablyai-orca", "gh-heygen-com-hyperframes", "gh-coding-agent-1"],
     "signals": [
       {"entity": "gh-stablyai-orca", "note": "手持ちの Claude Code や Codex を並列で動かす"},
-      {"entity": "gh-heygen-com-hyperframes", "note": "Claude Code や Codex から動画を作るスキルを用意"}
+      {"entity": "gh-heygen-com-hyperframes", "note": "Claude Code や Codex から動画を作るスキルを用意"},
+      {"entity": "gh-coding-agent-1", "note": "スキル集と、エージェントの出力を手元に置くプラグインが急上昇"}
     ],
     "refs": [
       "https://github.com/stablyai/orca",
-      "https://github.com/heygen-com/hyperframes"
+      "https://github.com/heygen-com/hyperframes",
+      "https://github.com/mattpocock/skills",
+      "https://github.com/mksglu/context-mode"
+    ]
+  },
+  {
+    "id": "models-on-your-own-device",
+    "title": "手元の機器でモデルを動かす工夫",
+    "confidence": "medium",
+    "summary": "LFM3 の高速化、Mistral 5 Nano、Magnitude は、どれも大きなクラウドではなく、手元の機器や少ない GPU でモデルを動かす話だった。",
+    "background": [
+      "高速化の工夫、小さいサイズでの高性能、メモリの使い分けと、手段は違うが、少ない資源で動かす点は共通している。",
+      "手元や自社環境で動かしたいという需要が背景にあるのかもしれない(見立て)。"
+    ],
+    "entities": ["lfm3", "mistral-5-nano", "gh-tools-1"],
+    "signals": [
+      {"entity": "lfm3", "note": "Galaxy S26 Ultra で 4.5 倍速くなると発表"},
+      {"entity": "mistral-5-nano", "note": "Nano は GPU 1 枚で動かせると発表"},
+      {"entity": "gh-tools-1", "note": "Magnitude は GPU、RAM、SSD に分けて置き手元で動かす"}
+    ],
+    "refs": [
+      "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "https://mistral.ai/news/mistral-5/",
+      "https://github.com/magnitudedev/magnitude"
     ]
   }
 ]

@@ -56,5 +56,183 @@
     "sources": [
       {"id": "s1", "title": "heygen-com/hyperframes", "publisher": "GitHub", "url": "https://github.com/heygen-com/hyperframes"}
     ]
+  },
+  "glm-5-4": {
+    "overview": {
+      "takeaway": "Z.ai の最新の主力モデル GLM 5.4 が、Amazon Bedrock で使えるようになった。",
+      "stat": {"value": "28 層", "label": "2 回通す共有ブロックの層数(Z.ai の説明)"},
+      "steps": ["Bedrock を開く", "GLM 5.4 を選ぶ", "API で呼び出す"],
+      "changes": ["画像・動画の入力に対応した", "従量課金の API で使える"],
+      "facts": [
+        {"k": "提供元", "v": "Z.ai"},
+        {"k": "提供先", "v": "Amazon Bedrock"},
+        {"k": "構造", "v": "ループ型 Transformer"},
+        {"k": "入力", "v": "テキスト、画像、動画"}
+      ],
+      "refs": ["s1"]
+    },
+    "impact": {
+      "audience": "AWS 上で大きなモデルを API で使いたい開発者",
+      "benefits": ["自前でモデルを動かさず使える", "OpenCode につなぎ、コーディングに使える"],
+      "how_to": ["Bedrock のプレイグラウンドで GLM 5.4 を選ぶ", "OpenAI 互換の API を Python から呼ぶ"],
+      "caveats": ["特徴は Z.ai の説明で、性能の数字は未確認", "IAM の権限は最小限にし、短期の認証情報を使う"],
+      "terms": [
+        {"t": "Amazon Bedrock", "d": "AWS が複数のモデルを API で提供するサービス"},
+        {"t": "ループ型 Transformer", "d": "同じ層のまとまりを繰り返し通して結果を磨く構造"}
+      ],
+      "refs": ["s1"]
+    },
+    "sources": [
+      {"id": "s1", "title": "Introducing GLM 5.4 on Amazon Bedrock", "publisher": "AWS", "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/", "date": "2026-12-18"}
+    ]
+  },
+  "mistral-5-nano": {
+    "overview": {
+      "takeaway": "Mistral が、小型で高性能をうたうオープンウェイトの Mistral 5 をプレビュー公開した。",
+      "stat": {"value": "95B", "label": "Nano の総パラメータ数(発表の数字)"},
+      "steps": ["重みか API を選ぶ", "Nano か Flash を試す", "自社用に調整"],
+      "changes": ["Nano は GPU 1 枚で動かせると発表", "Flash は 422B で上位の性能をうたう"],
+      "facts": [
+        {"k": "提供元", "v": "Mistral"},
+        {"k": "Nano", "v": "95B(動作 7B)"},
+        {"k": "Flash", "v": "422B(動作 24B)"},
+        {"k": "状態", "v": "プレビュー"}
+      ],
+      "refs": ["s1"]
+    },
+    "impact": {
+      "audience": "自社環境でオープンなモデルを使いたい開発者と企業",
+      "benefits": ["オープンウェイトで、自社環境に置ける", "API の料金が低めに設定されている(発表の数字)"],
+      "how_to": ["Hugging Face から重みを入手する", "OpenRouter か Mistral のプラットフォームで試す"],
+      "caveats": ["プレビュー版で、今後改善される予定", "性能は発表の数字。独自の改変 MIT ライセンスの条件を確認する"],
+      "terms": [
+        {"t": "オープンウェイト", "d": "学習済みの重みが公開され、自分で動かせるモデル"},
+        {"t": "プレビュー", "d": "正式版の前に、先行して試せる公開"}
+      ],
+      "refs": ["s1"]
+    },
+    "sources": [
+      {"id": "s1", "title": "Mistral 5. Nano and Flash", "publisher": "Mistral", "url": "https://mistral.ai/news/mistral-5/", "date": "2026-12-17"}
+    ]
+  },
+  "lfm3": {
+    "overview": {
+      "takeaway": "Liquid AI が、LFM3 をノート PC やスマホで最大 4.5 倍速く動かすドラフトモデルを公開した。",
+      "stat": {"value": "4.5 倍", "label": "Galaxy S26 Ultra での高速化(発表の数字)"},
+      "steps": ["ドラフトモデルを入れる", "4 ビット版と組み合わせる", "手元で生成"],
+      "changes": ["出力は本体モデルだけの場合と同じ", "M5 Max で 3.4 倍の速さ(発表の数字)"],
+      "facts": [
+        {"k": "提供元", "v": "Liquid AI"},
+        {"k": "対象", "v": "LFM3-1.7B、VL-2B"},
+        {"k": "方式", "v": "投機的デコーディング"},
+        {"k": "入手先", "v": "Hugging Face"}
+      ],
+      "refs": ["s1"]
+    },
+    "impact": {
+      "audience": "小型モデルを手元の Mac やスマホで速く動かしたい開発者",
+      "benefits": ["クラウドに送らず、手元で速く動かせる", "Mac ではすぐに試せる"],
+      "how_to": ["lfm3-metal を git clone して make する", "uv run chat.py で LFM3-1.7B と会話する"],
+      "caveats": ["速度は Liquid AI 自身の測定", "lfm3-metal は M5 か A19 以降のチップが必要"],
+      "terms": [
+        {"t": "投機的デコーディング", "d": "小さなモデルの予想を、大きなモデルがまとめて確認する高速化"},
+        {"t": "ドラフトモデル", "d": "先に続きを予想する小さな補助モデル"}
+      ],
+      "refs": ["s1"]
+    },
+    "sources": [
+      {"id": "s1", "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters", "publisher": "Liquid AI", "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2", "date": "2026-12-21"}
+    ]
+  },
+  "gh-coding-agent-1": {
+    "overview": {
+      "takeaway": "エージェントを使いこなす手順書と、出力を手元に置いて作業メモリを節約する道具。",
+      "stat": {"value": "13,257", "label": "今週の増加スター(2 件の合計)"},
+      "steps": ["エージェントを選ぶ", "スキルや拡張を入れる", "任せて確認する"],
+      "changes": ["質問で認識を合わせてから任せられる", "出力が膨らんでも作業を続けやすい"],
+      "facts": [
+        {"k": "skills", "v": "手順書の集まり"},
+        {"k": "context", "v": "ローカルのプラグイン"},
+        {"k": "言語", "v": "Shell、JavaScript"},
+        {"k": "出典", "v": "GitHub Trending"}
+      ],
+      "refs": ["s1", "s2"]
+    },
+    "impact": {
+      "audience": "Claude Code や Codex などで本格的に開発する人",
+      "benefits": ["手持ちのエージェントに足して使える", "手元で動き、テレメトリーがない(README)"],
+      "how_to": ["claude plugin install などで skills を入れる", "context-mode は npm で入れ setup を実行する"],
+      "caveats": ["スターは注目度で、品質や安全性の保証ではない", "context-mode の有料の別サービスと混同しない"],
+      "terms": [
+        {"t": "スキル", "d": "エージェントに作業の進め方を教える手順書"},
+        {"t": "コンテキスト", "d": "エージェントが一度に覚えておける作業用メモリ"}
+      ],
+      "refs": ["s1", "s2"]
+    },
+    "sources": [
+      {"id": "s1", "title": "mattpocock/skills", "publisher": "GitHub", "url": "https://github.com/mattpocock/skills"},
+      {"id": "s2", "title": "mksglu/context-mode", "publisher": "GitHub", "url": "https://github.com/mksglu/context-mode"}
+    ]
+  },
+  "gh-coding-agent-2": {
+    "overview": {
+      "takeaway": "Claude Code の解説集と、記憶とスキルで育つ自己改善型のエージェント。",
+      "stat": {"value": "8,110", "label": "今週の増加スター(2 件の合計)"},
+      "steps": ["資料で学ぶ", "エージェントを入れる", "少しずつ任せる"],
+      "changes": ["Claude Code の機能を順に学べる", "Hermes は好みや手順を覚えていく"],
+      "facts": [
+        {"k": "解説集", "v": "Claude Code 向け"},
+        {"k": "Hermes", "v": "Nous Research 製"},
+        {"k": "ライセンス", "v": "MIT(Hermes)"},
+        {"k": "出典", "v": "GitHub Trending"}
+      ],
+      "refs": ["s1", "s2"]
+    },
+    "impact": {
+      "audience": "Claude Code を学びたい人と、自分用のエージェントを育てたい開発者",
+      "benefits": ["機能別の解説で、設定の見本が見つかる", "Hermes は好きなモデルを選べる"],
+      "how_to": ["解説集の How to Use から読む", "Hermes は公式の導入手順で CLI を入れる"],
+      "caveats": ["スターは注目度で、品質や安全性の保証ではない", "導入スクリプトは内容を確認してから実行する"],
+      "terms": [
+        {"t": "サブエージェント", "d": "親のエージェントから作業を分担する別のエージェント"},
+        {"t": "フック", "d": "特定のタイミングで自動実行される処理"}
+      ],
+      "refs": ["s1", "s2"]
+    },
+    "sources": [
+      {"id": "s1", "title": "shanraisshan/claude-code-best-practice", "publisher": "GitHub", "url": "https://github.com/shanraisshan/claude-code-best-practice"},
+      {"id": "s2", "title": "NousResearch/hermes-agent", "publisher": "GitHub", "url": "https://github.com/NousResearch/hermes-agent"}
+    ]
+  },
+  "gh-tools-1": {
+    "overview": {
+      "takeaway": "手元で動かす推論エンジン、エージェントの記憶、Codex プラグインの見本集。",
+      "stat": {"value": "12,916", "label": "今週の増加スター(3 件の合計)"},
+      "steps": ["基盤を選ぶ", "記憶を持たせる", "プラグインで広げる"],
+      "changes": ["大きなモデルを SSD も使って手元で動かせる", "エージェントが過去から学べる"],
+      "facts": [
+        {"k": "magnitude", "v": "Apache 2.0"},
+        {"k": "hindsight", "v": "MIT"},
+        {"k": "plugins", "v": "Codex の見本集"},
+        {"k": "出典", "v": "GitHub Trending"}
+      ],
+      "refs": ["s1", "s2", "s3"]
+    },
+    "impact": {
+      "audience": "エージェントの基盤を手元で整えたい開発者",
+      "benefits": ["Magnitude はトークン費用がない", "プラグインの書き方の見本が見つかる"],
+      "how_to": ["Magnitude はインストーラーを入れて使う", "Hindsight は Docker か pip で起動する"],
+      "caveats": ["スターは注目度で、品質や安全性の保証ではない", "Hindsight の起動例は LLM の API 鍵が必要"],
+      "terms": [
+        {"t": "推論エンジン", "d": "学習済みモデルを実際に動かして答えを出すソフト"},
+        {"t": "プラグイン", "d": "アプリに機能を追加する拡張部品"}
+      ],
+      "refs": ["s1", "s2", "s3"]
+    },
+    "sources": [
+      {"id": "s1", "title": "magnitudedev/magnitude", "publisher": "GitHub", "url": "https://github.com/magnitudedev/magnitude"},
+      {"id": "s2", "title": "hindsightai/hindsight", "publisher": "GitHub", "url": "https://github.com/hindsightai/hindsight"},
+      {"id": "s3", "title": "openai/plugins", "publisher": "GitHub", "url": "https://github.com/openai/plugins"}
+    ]
   }
 }

@@ -1,17 +1,17 @@
 {
  "week": "2026-W52",
- "generated_at": "2026-12-20T19:26:54Z",
+ "generated_at": "2026-12-23T20:52:51Z",
  "metric": "stars gained this week (github.com/trending, AI-filtered)",
  "pages_ok": 5,
  "pages_total": 5,
- "excluded_count": 30,
+ "excluded_count": 28,
  "items": [
   {
    "rank": 1,
    "repo": "stablyai/orca",
    "url": "https://github.com/stablyai/orca",
-   "stars_week": 19157,
-   "stars_total": 198579,
+   "stars_week": 19518,
+   "stars_total": 207595,
    "language": "TypeScript",
    "topics": [
     "ade",
@@ -29,10 +29,62 @@
   },
   {
    "rank": 2,
+   "repo": "Leonxlnx/cinetic",
+   "url": "https://github.com/Leonxlnx/cinetic",
+   "stars_week": 8028,
+   "stars_total": 11467,
+   "language": "TypeScript",
+   "topics": [
+    "agent-skills",
+    "claude-code",
+    "claude-skills",
+    "launch-video",
+    "motion-design",
+    "remotion"
+   ],
+   "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+   "one_liner": null,
+   "tag": "coding-agent"
+  },
+  {
+   "rank": 3,
+   "repo": "mattpocock/skills",
+   "url": "https://github.com/mattpocock/skills",
+   "stars_week": 7707,
+   "stars_total": 356143,
+   "language": "Shell",
+   "topics": [],
+   "description": "Skills for Real Engineers. Straight from my .agents directory.",
+   "one_liner": null,
+   "tag": "coding-agent"
+  },
+  {
+   "rank": 4,
+   "repo": "BitterSecurity/Decepticon",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "stars_week": 7614,
+   "stars_total": 23114,
+   "language": "Python",
+   "topics": [
+    "agent",
+    "ai",
+    "ai-penetration-testing",
+    "aof",
+    "autonomous-exploit-testing",
+    "cybersecurity",
+    "generative-ai",
+    "hacking"
+   ],
+   "description": "Autonomous Hacking Agent for Red Team",
+   "one_liner": null,
+   "tag": "coding-agent"
+  },
+  {
+   "rank": 5,
    "repo": "heygen-com/hyperframes",
    "url": "https://github.com/heygen-com/hyperframes",
-   "stars_week": 11687,
-   "stars_total": 110937,
+   "stars_week": 6148,
+   "stars_total": 112816,
    "language": "TypeScript",
    "topics": [
     "agent-skills",
@@ -44,99 +96,37 @@
     "claude-code",
     "ffmpeg"
    ],
-   "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-   "one_liner": null,
-   "tag": "coding-agent"
-  },
-  {
-   "rank": 3,
-   "repo": "BitterSecurity/Decepticon",
-   "url": "https://github.com/BitterSecurity/Decepticon",
-   "stars_week": 9188,
-   "stars_total": 20984,
-   "language": "Python",
-   "topics": [
-    "agent",
-    "ai",
-    "ai-penetration-testing",
-    "autonomous-exploit-testing",
-    "cybersecurity",
-    "generative-ai",
-    "hacking",
-    "langchain"
-   ],
-   "description": "Autonomous Hacking Agent for Red Team",
-   "one_liner": null,
-   "tag": "coding-agent"
-  },
-  {
-   "rank": 4,
-   "repo": "mattpocock/skills",
-   "url": "https://github.com/mattpocock/skills",
-   "stars_week": 7742,
-   "stars_total": 353725,
-   "language": "Shell",
-   "topics": [],
-   "description": "Skills for Real Engineers. Straight from my .agents directory.",
-   "one_liner": null,
-   "tag": "coding-agent"
-  },
-  {
-   "rank": 5,
-   "repo": "mksglu/context-mode",
-   "url": "https://github.com/mksglu/context-mode",
-   "stars_week": 5515,
-   "stars_total": 43162,
-   "language": "JavaScript",
-   "topics": [
-    "antigravity",
-    "claude",
-    "claude-code",
-    "claude-code-hooks",
-    "claude-code-plugins",
-    "claude-code-skill",
-    "codex",
-    "codex-cli"
-   ],
-   "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemin",
+   "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
    "one_liner": null,
    "tag": "coding-agent"
   },
   {
    "rank": 6,
-   "repo": "magnitudedev/magnitude",
-   "url": "https://github.com/magnitudedev/magnitude",
-   "stars_week": 4755,
-   "stars_total": 23295,
-   "language": "Rust",
-   "topics": [],
-   "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+   "repo": "debpalash/VoiceStudio",
+   "url": "https://github.com/debpalash/VoiceStudio",
+   "stars_week": 5854,
+   "stars_total": 134672,
+   "language": "Python",
+   "topics": [
+    "ai",
+    "audiobook",
+    "cuda",
+    "dubbing",
+    "elevenlabs-alternative",
+    "huggingface",
+    "local-first",
+    "mlx"
+   ],
+   "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription &amp; audiobook creation in 646 languages.",
    "one_liner": null,
-   "tag": "infra"
+   "tag": "media"
   },
   {
    "rank": 7,
-   "repo": "hindsightai/hindsight",
-   "url": "https://github.com/hindsightai/hindsight",
-   "stars_week": 4527,
-   "stars_total": 75340,
-   "language": "Python",
-   "topics": [
-    "agentic-ai",
-    "agents",
-    "ai-memory",
-    "memory"
-   ],
-   "description": "Hindsight: Agent Memory That Learns",
-   "one_liner": null,
-   "tag": "learning"
-  },
-  {
-   "rank": 8,
    "repo": "shanraisshan/claude-code-best-practice",
    "url": "https://github.com/shanraisshan/claude-code-best-practice",
-   "stars_week": 4166,
-   "stars_total": 74370,
+   "stars_week": 5211,
+   "stars_total": 75412,
    "language": "HTML",
    "topics": [
     "agentic-ai",
@@ -153,11 +143,35 @@
    "tag": "coding-agent"
   },
   {
+   "rank": 8,
+   "repo": "magnitudedev/magnitude",
+   "url": "https://github.com/magnitudedev/magnitude",
+   "stars_week": 4045,
+   "stars_total": 24683,
+   "language": "Rust",
+   "topics": [],
+   "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+   "one_liner": null,
+   "tag": "infra"
+  },
+  {
    "rank": 9,
+   "repo": "openai/plugins",
+   "url": "https://github.com/openai/plugins",
+   "stars_week": 3920,
+   "stars_total": 12924,
+   "language": "JavaScript",
+   "topics": [],
+   "description": "OpenAI Plugins",
+   "one_liner": null,
+   "tag": "tools"
+  },
+  {
+   "rank": 10,
    "repo": "NousResearch/hermes-agent",
    "url": "https://github.com/NousResearch/hermes-agent",
-   "stars_week": 3944,
-   "stars_total": 274817,
+   "stars_week": 2988,
+   "stars_total": 275722,
    "language": "Python",
    "topics": [
     "ai",
@@ -172,18 +186,6 @@
    "description": "The agent that grows with you",
    "one_liner": null,
    "tag": "coding-agent"
-  },
-  {
-   "rank": 10,
-   "repo": "openai/plugins",
-   "url": "https://github.com/openai/plugins",
-   "stars_week": 3634,
-   "stars_total": 12417,
-   "language": "JavaScript",
-   "topics": [],
-   "description": "OpenAI Plugins",
-   "one_liner": null,
-   "tag": "tools"
   }
  ]
 }

@@ -192,13 +192,53 @@
   }
  },
  "url_checks": {
+  "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/": {
+   "status": 200,
+   "checked_at": "2026-12-23T21:28:57.776806+00:00"
+  },
+  "https://github.com/NousResearch/hermes-agent": {
+   "status": 200,
+   "checked_at": "2026-12-23T21:28:57.776806+00:00"
+  },
   "https://github.com/heygen-com/hyperframes": {
    "status": 200,
-   "checked_at": "2026-12-20T22:45:00.656056+00:00"
+   "checked_at": "2026-12-23T21:28:57.776806+00:00"
+  },
+  "https://github.com/hindsightai/hindsight": {
+   "status": 200,
+   "checked_at": "2026-12-23T21:28:57.776806+00:00"
+  },
+  "https://github.com/magnitudedev/magnitude": {
+   "status": 200,
+   "checked_at": "2026-12-23T21:28:57.776806+00:00"
+  },
+  "https://github.com/mattpocock/skills": {
+   "status": 200,
+   "checked_at": "2026-12-23T21:28:57.776806+00:00"
+  },
+  "https://github.com/mksglu/context-mode": {
+   "status": 200,
+   "checked_at": "2026-12-23T21:28:57.776806+00:00"
+  },
+  "https://github.com/openai/plugins": {
+   "status": 200,
+   "checked_at": "2026-12-23T21:28:57.776806+00:00"
+  },
+  "https://github.com/shanraisshan/claude-code-best-practice": {
+   "status": 200,
+   "checked_at": "2026-12-23T21:28:57.776806+00:00"
   },
   "https://github.com/stablyai/orca": {
    "status": 200,
-   "checked_at": "2026-12-20T22:45:00.656056+00:00"
+   "checked_at": "2026-12-23T21:28:57.776806+00:00"
+  },
+  "https://huggingface.co/blog/LiquidAI/lfm3-dflash2": {
+   "status": 200,
+   "checked_at": "2026-12-23T21:28:57.776806+00:00"
+  },
+  "https://mistral.ai/news/mistral-5/": {
+   "status": 200,
+   "checked_at": "2026-12-23T21:28:57.776806+00:00"
   }
  }
 }

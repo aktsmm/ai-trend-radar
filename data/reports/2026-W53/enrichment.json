@@ -1,0 +1,154 @@
+{
+ "week": "2026-W53",
+ "selected_on": "2026-12-28",
+ "selection_policy": "候補 6 件すべてについて、取得できた一次情報(発表ページ・モデルカード・README)の本文を確認できたため掲載。",
+ "entities": {
+  "gpt-6-2-cyber": {
+   "selection_reason": "model 代表。OpenAI がサイバーセキュリティ向けの最上位モデル GPT-6.2 Cyber を、審査を通った防御側の顧客に提供開始した。",
+   "verification_status": "verified",
+   "category": "model",
+   "kind": "model",
+   "display": "OpenAI GPT-6.2 Cyber",
+   "official_urls": [
+    "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-cyber-6-2-amazon-bedrock/"
+   ],
+   "checks": [
+    {
+     "mcp_name": "page-capture",
+     "tool": "fetch",
+     "query": "Introducing GPT-6.2 Cyber and cyber-critical models in Daybreak",
+     "evidence_urls": [
+      "https://openai.com/index/introducing-gpt-6-2-cyber"
+     ],
+     "evidence_published_at": "2026-12-21",
+     "result": "OpenAI の発表で、Daybreak Red の選ばれた顧客への提供、ExploitBench Plus での 82.7%(発表の数字)、ソースコードなしのバイナリ解析と修正、アカウント保護や悪用監視の強化を確認",
+     "retrieved_at": "2026-12-28T04:50:00+09:00"
+    },
+    {
+     "mcp_name": "page-capture",
+     "tool": "fetch",
+     "query": "Daybreak Red: GPT-6.2 Cyber on Amazon Bedrock",
+     "evidence_urls": [
+      "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-cyber-6-2-amazon-bedrock/"
+     ],
+     "evidence_published_at": "2026-12-21",
+     "result": "AWS の発表で、審査を通った顧客が Amazon Bedrock で使えること、利用には Daybreak への申し込みが必要なこと、Private Safety Processing(プレビュー)を確認",
+     "retrieved_at": "2026-12-28T04:50:00+09:00"
+    }
+   ]
+  },
+  "hy4": {
+   "selection_reason": "model 代表。Tencent が 12B アクティブの MoE モデル Hy4.1 flash をオープンウェイトで公開した。画像入力と 1M トークンの文脈に対応する。",
+   "verification_status": "verified",
+   "category": "model",
+   "kind": "model",
+   "display": "Tencent Hy4.1 flash",
+   "official_urls": [
+    "https://huggingface.co/tencent/Hy4.1-flash-INT4"
+   ],
+   "checks": [
+    {
+     "mcp_name": "page-capture",
+     "tool": "fetch",
+     "query": "tencent/Hy4.1-flash-INT4 model card",
+     "evidence_urls": [
+      "https://huggingface.co/tencent/Hy4.1-flash-INT4"
+     ],
+     "evidence_published_at": "2026-12-24",
+     "result": "Tencent 公式のモデルカードで、220B 合計・12B アクティブの MoE、テキストと画像の入力、1M トークンの文脈、OSWorld 2.1 で 74.9%(発表の数字)、Hugging Face などでの公開を確認",
+     "retrieved_at": "2026-12-28T04:50:00+09:00"
+    }
+   ]
+  },
+  "lfm3": {
+   "selection_reason": "model 代表。Liquid AI が小型モデル LFM3 を、ノート PC やスマホで最大 4.5 倍速く動かす DFlash2 ドラフターを公開した。",
+   "verification_status": "verified",
+   "category": "local-runtime",
+   "kind": "release",
+   "display": "Liquid AI LFM3 DFlash2",
+   "official_urls": [
+    "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+   ],
+   "checks": [
+    {
+     "mcp_name": "page-capture",
+     "tool": "fetch",
+     "query": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+     "evidence_urls": [
+      "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+     ],
+     "evidence_published_at": "2026-12-21",
+     "result": "Liquid AI の発表で、Apple M5 Max で 3.4 倍、Galaxy S26 Ultra で 4.5 倍(発表の数字)、出力はドラフターなしと同じ、lfm3-metal での試し方を確認",
+     "retrieved_at": "2026-12-28T04:50:00+09:00"
+    }
+   ]
+  },
+  "gh-stablyai-orca": {
+   "selection_reason": "GitHub 急上昇のリポジトリ。Claude Code や Codex など手持ちのエージェントを束ねて動かす、オープンソースのエージェント用開発環境。",
+   "verification_status": "partially_verified",
+   "category": "github-trending",
+   "kind": "repo",
+   "display": "stablyai/orca",
+   "official_urls": [
+    "https://github.com/stablyai/orca"
+   ],
+   "checks": [
+    {
+     "mcp_name": "page-capture",
+     "tool": "fetch",
+     "query": "stablyai/orca README",
+     "evidence_urls": [
+      "https://github.com/stablyai/orca"
+     ],
+     "result": "MIT ライセンス、手持ちの Claude Code や Codex を使うこと、Slack などから頼めるボット、並列 worktree、モバイルアプリ、デスクトップ版の入手方法を README で確認",
+     "retrieved_at": "2026-12-28T04:50:00+09:00"
+    }
+   ]
+  },
+  "gh-leonxlnx-cinetic": {
+   "selection_reason": "GitHub 急上昇のリポジトリ。コーディングエージェントに紹介動画やモーション映像を作らせるためのスキル。",
+   "verification_status": "partially_verified",
+   "category": "github-trending",
+   "kind": "repo",
+   "display": "Leonxlnx/cinetic",
+   "official_urls": [
+    "https://github.com/Leonxlnx/cinetic"
+   ],
+   "checks": [
+    {
+     "mcp_name": "page-capture",
+     "tool": "fetch",
+     "query": "Leonxlnx/cinetic README",
+     "evidence_urls": [
+      "https://github.com/Leonxlnx/cinetic"
+     ],
+     "result": "MIT ライセンス、エージェント用のモーションデザインスキルであること、npx skills add や Codex・Claude Code のプラグインでの導入、Python と FFmpeg が必要なことを README で確認",
+     "retrieved_at": "2026-12-28T04:50:00+09:00"
+    }
+   ]
+  },
+  "gh-nextlevelbuilder-ui-ux-pro-max-skill": {
+   "selection_reason": "GitHub 急上昇のリポジトリ。AI に UI/UX のデザイン知識を与えるスキルで、プロジェクトに合うデザインシステムを自動で提案する。",
+   "verification_status": "partially_verified",
+   "category": "github-trending",
+   "kind": "repo",
+   "display": "ui-ux-pro-max-skill",
+   "official_urls": [
+    "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+   ],
+   "checks": [
+    {
+     "mcp_name": "page-capture",
+     "tool": "fetch",
+     "query": "nextlevelbuilder/ui-ux-pro-max-skill README",
+     "evidence_urls": [
+      "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+     ],
+     "result": "デザインシステム生成の仕組み、194 の業種別ルール、74 のフォント組み合わせ、22 の技術スタックへの対応を README で確認",
+     "retrieved_at": "2026-12-28T04:50:00+09:00"
+    }
+   ]
+  }
+ }
+}

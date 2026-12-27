@@ -1,0 +1,101 @@
+{
+  "gpt-6-2-cyber": [
+    {
+      "title": "GPT-6.2 Cyber、防御側向けに登場",
+      "diagram_type": "infographic",
+      "icon": "shield",
+      "stat": {"value": "82.7%", "label": "ExploitBench Plus でのコード実行成功率(発表の数字)"},
+      "steps": ["Daybreak に申し込む", "審査を通る", "Bedrock などで使う"],
+      "points": [
+        {"h": "何が起きた", "t": "OpenAI がサイバー向けの最上位モデルを選ばれた顧客に提供した"},
+        {"h": "何が変わる", "t": "ソースコードなしでも、バイナリの脆弱性を探して修正できる"},
+        {"h": "嬉しいこと", "t": "悪用できるかを確かめ、直す順番を付けやすい"},
+        {"h": "注意", "t": "利用は審査制で、数字は OpenAI の発表"}
+      ],
+      "official_url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "source_date": "2026-12-21"
+    }
+  ],
+  "hy4": [
+    {
+      "title": "Hy4.1 flash、オープンウェイトで公開",
+      "diagram_type": "infographic",
+      "icon": "chip",
+      "stat": {"value": "12B", "label": "1 トークンあたりのアクティブパラメータ(全体は 220B)"},
+      "steps": ["Hugging Face で入手", "vLLM などで動かす", "API として呼ぶ"],
+      "points": [
+        {"h": "何が起きた", "t": "Tencent がコスト重視の MoE モデルを公開した"},
+        {"h": "何が変わる", "t": "画像入力と 1M トークンの文脈を、オープンウェイトで試せる"},
+        {"h": "嬉しいこと", "t": "動くのは 12B 分なので、推論コストを抑えやすい"},
+        {"h": "注意", "t": "全体は大きく、成績は Tencent 自身の評価"}
+      ],
+      "official_url": "https://huggingface.co/tencent/Hy4.1-flash-INT4",
+      "source_date": "2026-12-24"
+    }
+  ],
+  "lfm3": [
+    {
+      "title": "LFM3、端末で最大 4.5 倍速く",
+      "diagram_type": "infographic",
+      "icon": "spark",
+      "stat": {"value": "4.5 倍", "label": "Galaxy S26 Ultra での速度向上(Liquid AI の測定)"},
+      "steps": ["Hugging Face から入手", "lfm3-metal を用意", "Mac で試す"],
+      "points": [
+        {"h": "何が起きた", "t": "LFM3 用の DFlash2 ドラフターが公開された"},
+        {"h": "何が変わる", "t": "ノート PC やスマホで、生成が数倍速くなる"},
+        {"h": "嬉しいこと", "t": "出力はドラフターなしと同じで、品質が変わらない"},
+        {"h": "注意", "t": "lfm3-metal は M5 や A19 以降のチップが必要"}
+      ],
+      "official_url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "source_date": "2026-12-21"
+    }
+  ],
+  "gh-stablyai-orca": [
+    {
+      "title": "Orca、手持ちのエージェントを束ねる",
+      "diagram_type": "infographic",
+      "icon": "layers",
+      "stat": {"value": "19,236", "label": "今週の増加スター(GitHub Trending)"},
+      "steps": ["デスクトップ版を入れる", "手持ちのエージェントを選ぶ", "並列で任せて確認"],
+      "points": [
+        {"h": "何が起きた", "t": "複数のエージェントを束ねるオープンソースの開発環境が急上昇した"},
+        {"h": "何が変わる", "t": "Slack やスマホから頼み、テスト済みの変更を後で確認できる"},
+        {"h": "嬉しいこと", "t": "手持ちの Claude Code や Codex をそのまま使える"},
+        {"h": "注意", "t": "スターは注目度で、品質や安全性の保証ではない"}
+      ],
+      "official_url": "https://github.com/stablyai/orca"
+    }
+  ],
+  "gh-leonxlnx-cinetic": [
+    {
+      "title": "Cinetic、エージェントが動画を作る",
+      "diagram_type": "infographic",
+      "icon": "image",
+      "stat": {"value": "8,807", "label": "今週の増加スター(GitHub Trending)"},
+      "steps": ["スキルを入れる", "動画の依頼を書く", "動画とコードを受け取る"],
+      "points": [
+        {"h": "何が起きた", "t": "動画制作用のスキルが急上昇した"},
+        {"h": "何が変わる", "t": "依頼文だけで、脚本から音楽、書き出しまで進められる"},
+        {"h": "嬉しいこと", "t": "動画と一緒に、直せるコードも手に入る"},
+        {"h": "注意", "t": "スターは注目度で、品質や安全性の保証ではない"}
+      ],
+      "official_url": "https://github.com/Leonxlnx/cinetic"
+    }
+  ],
+  "gh-nextlevelbuilder-ui-ux-pro-max-skill": [
+    {
+      "title": "UI UX Pro Max、AI にデザインを教える",
+      "diagram_type": "infographic",
+      "icon": "layers",
+      "stat": {"value": "7,219", "label": "今週の増加スター(GitHub Trending)"},
+      "steps": ["スキルを入れる", "作りたい画面を伝える", "提案を確認する"],
+      "points": [
+        {"h": "何が起きた", "t": "UI/UX のデザイン知識を AI に与えるスキルが急上昇した"},
+        {"h": "何が変わる", "t": "業種に合う配色や書体を含む設計案が自動で出る"},
+        {"h": "嬉しいこと", "t": "公開前のチェックリストで、見落としを減らせる"},
+        {"h": "注意", "t": "スターは注目度で、品質や安全性の保証ではない"}
+      ],
+      "official_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+    }
+  ]
+}

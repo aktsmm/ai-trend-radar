@@ -1,0 +1,26 @@
+[
+  {
+    "term": "脆弱性",
+    "kind": "基礎",
+    "short": "ソフトの弱点やバグで、攻撃に使われうるもの",
+    "explain": "ソフトや機器の作りに潜む欠陥のうち、攻撃者に悪用されうるもの。見つけて修正しないと、情報の流出や乗っ取りにつながる。見つける作業と直す作業の両方が重要になる。",
+    "entity": "gpt-6-2-cyber",
+    "ref": "https://openai.com/index/introducing-gpt-6-2-cyber"
+  },
+  {
+    "term": "バイナリ",
+    "kind": "基礎",
+    "short": "機械が実行する形に変換されたプログラム",
+    "explain": "人が読むソースコードを、コンピューターが直接実行できる形に変換したファイル。中身が読みにくく、ソースがない製品の調査では、このバイナリを解析することになる。",
+    "entity": "gpt-6-2-cyber",
+    "ref": "https://openai.com/index/introducing-gpt-6-2-cyber"
+  },
+  {
+    "term": "ドラフター",
+    "kind": "仕組み",
+    "short": "先の語を推測する、小さな補助モデル",
+    "explain": "大きなモデルの代わりに、続く語を先に何個か推測する小さなモデル。大きなモデルが推測をまとめて検証することで、出力を変えずに生成を速められる。",
+    "entity": "lfm3",
+    "ref": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+  }
+]

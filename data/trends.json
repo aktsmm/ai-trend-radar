@@ -1556,11 +1556,46 @@
    ],
    "official_urls": [
     "https://openai.com/index/introducing-gpt-6-2-cyber",
-    "https://openrouter.ai/openai/gpt-6.2-cyber"
+    "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-cyber-6-2-amazon-bedrock/"
    ],
    "official_verified": true,
    "summary": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak ― Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineer。3ソースで言及(代表: 「Introducing GPT‑6.2 Cyber and cyber-critical models in Daybr」)",
-   "slides": [],
+   "slides": [
+    {
+     "title": "GPT-6.2 Cyber、防御側向けに登場",
+     "diagram_type": "infographic",
+     "icon": "shield",
+     "stat": {
+      "value": "82.7%",
+      "label": "ExploitBench Plus でのコード実行成功率(発表の数字)"
+     },
+     "steps": [
+      "Daybreak に申し込む",
+      "審査を通る",
+      "Bedrock などで使う"
+     ],
+     "points": [
+      {
+       "h": "何が起きた",
+       "t": "OpenAI がサイバー向けの最上位モデルを選ばれた顧客に提供した"
+      },
+      {
+       "h": "何が変わる",
+       "t": "ソースコードなしでも、バイナリの脆弱性を探して修正できる"
+      },
+      {
+       "h": "嬉しいこと",
+       "t": "悪用できるかを確かめ、直す順番を付けやすい"
+      },
+      {
+       "h": "注意",
+       "t": "利用は審査制で、数字は OpenAI の発表"
+      }
+     ],
+     "official_url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+     "source_date": "2026-12-21"
+    }
+   ],
    "score_breakdown": {
     "hackernews": 0.422,
     "openrouter": 0.18,
@@ -1598,12 +1633,153 @@
      "via": "watchlist"
     }
    ],
-   "display": "OpenAI gpt-6.2-cyber",
+   "display": "OpenAI GPT-6.2 Cyber",
    "verification": {
-    "status": "unverified",
-    "checks": []
+    "status": "verified",
+    "checks": [
+     {
+      "mcp_name": "page-capture",
+      "tool": "fetch",
+      "query": "Introducing GPT-6.2 Cyber and cyber-critical models in Daybreak",
+      "evidence_urls": [
+       "https://openai.com/index/introducing-gpt-6-2-cyber"
+      ],
+      "evidence_published_at": "2026-12-21",
+      "result": "OpenAI の発表で、Daybreak Red の選ばれた顧客への提供、ExploitBench Plus での 82.7%(発表の数字)、ソースコードなしのバイナリ解析と修正、アカウント保護や悪用監視の強化を確認",
+      "retrieved_at": "2026-12-28T04:50:00+09:00"
+     },
+     {
+      "mcp_name": "page-capture",
+      "tool": "fetch",
+      "query": "Daybreak Red: GPT-6.2 Cyber on Amazon Bedrock",
+      "evidence_urls": [
+       "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-cyber-6-2-amazon-bedrock/"
+      ],
+      "evidence_published_at": "2026-12-21",
+      "result": "AWS の発表で、審査を通った顧客が Amazon Bedrock で使えること、利用には Daybreak への申し込みが必要なこと、Private Safety Processing(プレビュー)を確認",
+      "retrieved_at": "2026-12-28T04:50:00+09:00"
+     }
+    ],
+    "selection_reason": "model 代表。OpenAI がサイバーセキュリティ向けの最上位モデル GPT-6.2 Cyber を、審査を通った防御側の顧客に提供開始した。"
    },
-   "jp_reactions": []
+   "jp_reactions": [],
+   "url_checks": {
+    "https://openai.com/index/introducing-gpt-6-2-cyber": {
+     "status": 200,
+     "checked_at": "2026-12-27T21:19:04.703023+00:00"
+    },
+    "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-cyber-6-2-amazon-bedrock/": {
+     "status": 200,
+     "checked_at": "2026-12-27T21:19:04.703023+00:00"
+    }
+   },
+   "digest": {
+    "summary": [
+     "OpenAI がサイバーセキュリティ向けの最上位モデル GPT-6.2 Cyber を発表した。脆弱性の発見、悪用できるかの検証、修正、修正が破られないかの再検証までを担う。",
+     "ソースコードがなくても、ファームウェアなどのバイナリを解析して修正できると説明している。ExploitBench Plus では 82.7% でコード実行に成功したという(発表の数字)。",
+     "提供先は、審査を通った Daybreak Red の顧客に限られる。Amazon Bedrock からも使え、利用には Daybreak への申し込みが必要。"
+    ],
+    "why_trending": "防御側が悪用可能な脆弱性を素早く見つけて直せる点と、限定提供という出し方が注目された。",
+    "what_changes": [
+     "ソースコードがない製品でも、バイナリから脆弱性を探して直せる",
+     "悪用できるかの検証まで AI に任せ、修正の優先順位を付けやすくなる"
+    ],
+    "benefits": [
+     "高度な攻撃手法の調査を少人数で進められる(発表の数字による評価)",
+     "Bedrock 経由なら、既存の AWS 環境の管理下で使える"
+    ],
+    "caveats": [
+     "誰でも使えるモデルではなく、Daybreak の審査と申し込みが必要",
+     "ベンチマークの数字は OpenAI の発表で、第三者の検証ではない",
+     "攻撃にも使える能力のため、許可された範囲のテストに限る"
+    ],
+    "audience": "脆弱性調査やセキュリティ対応を担う防御側のチーム"
+   },
+   "deck": {
+    "overview": {
+     "takeaway": "OpenAI が、防御側向けのサイバー特化モデル GPT-6.2 Cyber を限定提供した。",
+     "stat": {
+      "value": "82.7%",
+      "label": "ExploitBench Plus の成功率(発表の数字)"
+     },
+     "steps": [
+      "申し込む",
+      "審査を受ける",
+      "Bedrock などで使う"
+     ],
+     "changes": [
+      "バイナリから脆弱性を探して直せる",
+      "悪用可否の検証で優先順位を付けやすい"
+     ],
+     "facts": [
+      {
+       "k": "提供元",
+       "v": "OpenAI"
+      },
+      {
+       "k": "提供先",
+       "v": "Daybreak Red 顧客"
+      },
+      {
+       "k": "経路",
+       "v": "Amazon Bedrock にも対応"
+      },
+      {
+       "k": "条件",
+       "v": "Daybreak の審査が必要"
+      }
+     ],
+     "refs": [
+      "s1",
+      "s2"
+     ]
+    },
+    "impact": {
+     "audience": "脆弱性調査やセキュリティ対応を担う防御側のチーム",
+     "benefits": [
+      "ソースコードなしの製品でも調査を進めやすい",
+      "Bedrock 経由なら AWS の管理下で使える"
+     ],
+     "how_to": [
+      "OpenAI の Daybreak に申し込む",
+      "承認後、AWS の担当者を通じて Bedrock の利用を申請"
+     ],
+     "caveats": [
+      "誰でも使えず、審査と申し込みが必要",
+      "数字は OpenAI の発表で、第三者の検証ではない"
+     ],
+     "terms": [
+      {
+       "t": "バイナリ解析",
+       "d": "ソースコードなしで、実行ファイルの動きを調べること"
+      },
+      {
+       "t": "ゼロデイ",
+       "d": "修正が出る前に見つかっている未公開の脆弱性"
+      }
+     ],
+     "refs": [
+      "s1",
+      "s2"
+     ]
+    },
+    "sources": [
+     {
+      "id": "s1",
+      "title": "Introducing GPT-6.2 Cyber and cyber-critical models in Daybreak",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "date": "2026-12-21"
+     },
+     {
+      "id": "s2",
+      "title": "Daybreak Red: GPT-6.2 Cyber is now available on Amazon Bedrock",
+      "publisher": "AWS",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-cyber-6-2-amazon-bedrock/",
+      "date": "2026-12-21"
+     }
+    ]
+   }
   },
   {
    "rank": 8,
@@ -2076,11 +2252,46 @@
     }
    ],
    "official_urls": [
-    "https://ollama.com/library/hy4"
+    "https://huggingface.co/tencent/Hy4.1-flash-INT4"
    ],
-   "official_verified": false,
+   "official_verified": true,
    "summary": "tencent/Hy4.1-flash-INT4 ― Tencent&#39;s flagship 770B open-weight model for coding, office work and research, with a 1M-token context an。4ソースで言及(代表: 「tencent/Hy4.1-flash」)",
-   "slides": [],
+   "slides": [
+    {
+     "title": "Hy4.1 flash、オープンウェイトで公開",
+     "diagram_type": "infographic",
+     "icon": "chip",
+     "stat": {
+      "value": "12B",
+      "label": "1 トークンあたりのアクティブパラメータ(全体は 220B)"
+     },
+     "steps": [
+      "Hugging Face で入手",
+      "vLLM などで動かす",
+      "API として呼ぶ"
+     ],
+     "points": [
+      {
+       "h": "何が起きた",
+       "t": "Tencent がコスト重視の MoE モデルを公開した"
+      },
+      {
+       "h": "何が変わる",
+       "t": "画像入力と 1M トークンの文脈を、オープンウェイトで試せる"
+      },
+      {
+       "h": "嬉しいこと",
+       "t": "動くのは 12B 分なので、推論コストを抑えやすい"
+      },
+      {
+       "h": "注意",
+       "t": "全体は大きく、成績は Tencent 自身の評価"
+      }
+     ],
+     "official_url": "https://huggingface.co/tencent/Hy4.1-flash-INT4",
+     "source_date": "2026-12-24"
+    }
+   ],
    "score_breakdown": {
     "hf_models": 0.875,
     "ollama": 0.47,
@@ -2102,10 +2313,23 @@
    "resolved_repo": null,
    "trend_label": "rising",
    "x_posts": [],
-   "display": "hy4",
+   "display": "Tencent Hy4.1 flash",
    "verification": {
-    "status": "unverified",
-    "checks": []
+    "status": "verified",
+    "checks": [
+     {
+      "mcp_name": "page-capture",
+      "tool": "fetch",
+      "query": "tencent/Hy4.1-flash-INT4 model card",
+      "evidence_urls": [
+       "https://huggingface.co/tencent/Hy4.1-flash-INT4"
+      ],
+      "evidence_published_at": "2026-12-24",
+      "result": "Tencent 公式のモデルカードで、220B 合計・12B アクティブの MoE、テキストと画像の入力、1M トークンの文脈、OSWorld 2.1 で 74.9%(発表の数字)、Hugging Face などでの公開を確認",
+      "retrieved_at": "2026-12-28T04:50:00+09:00"
+     }
+    ],
+    "selection_reason": "model 代表。Tencent が 12B アクティブの MoE モデル Hy4.1 flash をオープンウェイトで公開した。画像入力と 1M トークンの文脈に対応する。"
    },
    "jp_reactions": [
     {
@@ -2114,7 +2338,111 @@
      "url": "https://qiita.com/r3dtuxedo/items/4af462ca83c478c1dbe3",
      "date": "2026-12-27"
     }
-   ]
+   ],
+   "url_checks": {
+    "https://huggingface.co/tencent/Hy4.1-flash-INT4": {
+     "status": 200,
+     "checked_at": "2026-12-27T21:19:04.703023+00:00"
+    }
+   },
+   "digest": {
+    "summary": [
+     "Tencent が Hy4.1 flash をオープンウェイトで公開した。全体 220B パラメータのうち、1 トークンあたり動くのは 12B の MoE モデル。",
+     "テキストと画像を入力でき、文脈の長さは最大 1M トークン。投機的デコード用の小さなドラフターも内蔵している。",
+     "Tencent は、前の flash よりスライドや表計算の編集、フロントエンド作成が強くなったと説明する。OSWorld 2.1 で 74.9%(発表の数字)。"
+    ],
+    "why_trending": "コストを抑えた大きなオープンウェイトモデルで、画像と長い文脈にも対応する点が注目された。",
+    "what_changes": [
+     "資料や表計算の作業を任せやすい、コスト重視のモデルが選べる",
+     "画像入力と長い文脈を、オープンウェイトで試せる"
+    ],
+    "benefits": [
+     "動くのは 12B 分なので、全体の規模のわりに推論コストを抑えやすい",
+     "INT4 版も公開され、メモリを節約した運用を検討できる"
+    ],
+    "caveats": [
+     "全体は 220B と大きく、自分の PC で動かすのは現実的でない",
+     "成績は Tencent 自身の評価で、自社の用途での確認が必要",
+     "利用条件は公開先のライセンスを確認する"
+    ],
+    "audience": "オープンウェイトモデルを自社環境や API で試したい開発者"
+   },
+   "deck": {
+    "overview": {
+     "takeaway": "Tencent が、12B アクティブの MoE モデル Hy4.1 flash をオープンウェイトで公開した。",
+     "stat": {
+      "value": "12B",
+      "label": "1 トークンあたりのアクティブパラメータ"
+     },
+     "steps": [
+      "モデルを入手",
+      "vLLM などで動かす",
+      "API で使う"
+     ],
+     "changes": [
+      "画像入力と 1M トークンの文脈に対応",
+      "資料や表計算の作業が強くなったと説明"
+     ],
+     "facts": [
+      {
+       "k": "提供元",
+       "v": "Tencent"
+      },
+      {
+       "k": "規模",
+       "v": "全体 220B・12B 稼働"
+      },
+      {
+       "k": "入力",
+       "v": "テキストと画像"
+      },
+      {
+       "k": "文脈",
+       "v": "最大 1M トークン"
+      }
+     ],
+     "refs": [
+      "s1"
+     ]
+    },
+    "impact": {
+     "audience": "オープンウェイトモデルを自社環境や API で試したい開発者",
+     "benefits": [
+      "動く部分が小さく、推論コストを抑えやすい",
+      "INT4 版でメモリを節約した運用も考えられる"
+     ],
+     "how_to": [
+      "Hugging Face のモデルカードを開く",
+      "README の vLLM や SGLang の手順で起動する"
+     ],
+     "caveats": [
+      "全体が大きく、個人の PC では動かしにくい",
+      "成績は Tencent 自身の評価(発表の数字)"
+     ],
+     "terms": [
+      {
+       "t": "MoE",
+       "d": "入力ごとに一部の専門家だけを使うモデル構造"
+      },
+      {
+       "t": "INT4",
+       "d": "重みを 4bit に縮めて、メモリを節約する形式"
+      }
+     ],
+     "refs": [
+      "s1"
+     ]
+    },
+    "sources": [
+     {
+      "id": "s1",
+      "title": "tencent/Hy4.1-flash-INT4",
+      "publisher": "Hugging Face",
+      "url": "https://huggingface.co/tencent/Hy4.1-flash-INT4",
+      "date": "2026-12-24"
+     }
+    ]
+   }
   },
   {
    "rank": 12,
@@ -2299,8 +2627,8 @@
    "rank": 13,
    "keyword": "lfm3",
    "entity_id": "lfm3",
-   "kind": "model",
-   "category": "model",
+   "kind": "release",
+   "category": "local-runtime",
    "tags": [
     "models",
     "local-llm"
@@ -2372,12 +2700,46 @@
     }
    ],
    "official_urls": [
-    "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-    "https://ollama.com/library/lfm3"
+    "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
    ],
    "official_verified": true,
    "summary": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters ― LFM3-1.7B is a tri-hybrid model for local agents and specialized applications.。2ソースで言及(代表: 「Up to 4.5x faster LFM3 on laptops and phones with DFlash2 dr」)",
-   "slides": [],
+   "slides": [
+    {
+     "title": "LFM3、端末で最大 4.5 倍速く",
+     "diagram_type": "infographic",
+     "icon": "spark",
+     "stat": {
+      "value": "4.5 倍",
+      "label": "Galaxy S26 Ultra での速度向上(Liquid AI の測定)"
+     },
+     "steps": [
+      "Hugging Face から入手",
+      "lfm3-metal を用意",
+      "Mac で試す"
+     ],
+     "points": [
+      {
+       "h": "何が起きた",
+       "t": "LFM3 用の DFlash2 ドラフターが公開された"
+      },
+      {
+       "h": "何が変わる",
+       "t": "ノート PC やスマホで、生成が数倍速くなる"
+      },
+      {
+       "h": "嬉しいこと",
+       "t": "出力はドラフターなしと同じで、品質が変わらない"
+      },
+      {
+       "h": "注意",
+       "t": "lfm3-metal は M5 や A19 以降のチップが必要"
+      }
+     ],
+     "official_url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+     "source_date": "2026-12-21"
+    }
+   ],
    "score_breakdown": {
     "ollama": 0.667,
     "official": 1.0
@@ -2397,12 +2759,129 @@
    "resolved_repo": null,
    "trend_label": "rising",
    "x_posts": [],
-   "display": "Liquid lfm3",
+   "display": "Liquid AI LFM3 DFlash2",
    "verification": {
-    "status": "unverified",
-    "checks": []
+    "status": "verified",
+    "checks": [
+     {
+      "mcp_name": "page-capture",
+      "tool": "fetch",
+      "query": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "evidence_urls": [
+       "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+      ],
+      "evidence_published_at": "2026-12-21",
+      "result": "Liquid AI の発表で、Apple M5 Max で 3.4 倍、Galaxy S26 Ultra で 4.5 倍(発表の数字)、出力はドラフターなしと同じ、lfm3-metal での試し方を確認",
+      "retrieved_at": "2026-12-28T04:50:00+09:00"
+     }
+    ],
+    "selection_reason": "model 代表。Liquid AI が小型モデル LFM3 を、ノート PC やスマホで最大 4.5 倍速く動かす DFlash2 ドラフターを公開した。"
    },
-   "jp_reactions": []
+   "jp_reactions": [],
+   "url_checks": {
+    "https://huggingface.co/blog/LiquidAI/lfm3-dflash2": {
+     "status": 200,
+     "checked_at": "2026-12-27T21:19:04.703023+00:00"
+    }
+   },
+   "digest": {
+    "summary": [
+     "Liquid AI が、小型モデル LFM3 を速く動かす DFlash2 ドラフターを公開した。LFM3-1.7B と LFM3-VL-2B 向けで、4bit 版での利用を想定している。",
+     "Apple M5 Max で 3.4 倍、Galaxy S26 Ultra で 4.5 倍の速度になったという(発表の数字)。出力は、ドラフターなしの場合と同じになる。",
+     "Mac や iPhone では、参照用エンジンの lfm3-metal で試せる。"
+    ],
+    "why_trending": "ノート PC やスマホで、同じ出力のまま生成を数倍速くできる点が注目された。",
+    "what_changes": [
+     "手元の端末でも、小型モデルの応答がぐっと速くなる",
+     "速度を上げても、出力の内容は変わらない"
+    ],
+    "benefits": [
+     "クラウドに送らず、端末内で速いやり取りができる",
+     "Hugging Face からドラフターをすぐ入手できる"
+    ],
+    "caveats": [
+     "lfm3-metal は M5 や A19 以降のチップが必要",
+     "速度は Liquid AI の自社エンジンでの測定値(発表の数字)",
+     "余力の少ない端末向けには別の DSpark ドラフターが用意されている"
+    ],
+    "audience": "端末内で小型モデルを動かしたいアプリ開発者"
+   },
+   "deck": {
+    "overview": {
+     "takeaway": "Liquid AI が、LFM3 を端末で最大 4.5 倍速くする DFlash2 ドラフターを公開した。",
+     "stat": {
+      "value": "4.5 倍",
+      "label": "Galaxy S26 Ultra での速度向上(発表の数字)"
+     },
+     "steps": [
+      "ドラフターを入手",
+      "lfm3-metal を用意",
+      "Mac で試す"
+     ],
+     "changes": [
+      "ノート PC で 3.4 倍、スマホで 4.5 倍に",
+      "出力はドラフターなしと同じ"
+     ],
+     "facts": [
+      {
+       "k": "提供元",
+       "v": "Liquid AI"
+      },
+      {
+       "k": "対象",
+       "v": "LFM3-1.7B、LFM3-VL-2B"
+      },
+      {
+       "k": "前提",
+       "v": "4bit 版のモデル"
+      },
+      {
+       "k": "公開先",
+       "v": "Hugging Face"
+      }
+     ],
+     "refs": [
+      "s1"
+     ]
+    },
+    "impact": {
+     "audience": "端末内で小型モデルを動かしたいアプリ開発者",
+     "benefits": [
+      "クラウドに送らず、端末内で速く応答できる",
+      "速くしても、出力の内容は変わらない"
+     ],
+     "how_to": [
+      "Hugging Face の LFM3 Drafters を入手",
+      "Mac で lfm3-metal を取得し chat.py を実行"
+     ],
+     "caveats": [
+      "lfm3-metal は M5 や A19 以降のチップが必要",
+      "速度は Liquid AI の自社エンジンでの測定値"
+     ],
+     "terms": [
+      {
+       "t": "ドラフター",
+       "d": "先の語を推測して、本体の検証を助ける小さなモデル"
+      },
+      {
+       "t": "投機的デコード",
+       "d": "推測と検証で、出力を変えずに生成を速める方式"
+      }
+     ],
+     "refs": [
+      "s1"
+     ]
+    },
+    "sources": [
+     {
+      "id": "s1",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "publisher": "Hugging Face",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "date": "2026-12-21"
+     }
+    ]
+   }
   },
   {
    "rank": 14,
@@ -2898,9 +3377,43 @@
    "official_urls": [
     "https://github.com/stablyai/orca"
    ],
-   "official_verified": false,
+   "official_verified": true,
    "summary": "GitHub 急上昇(週間): stablyai/orca(+19,236★): Orca lets you run a fleet of bots with your own subscription",
-   "slides": [],
+   "slides": [
+    {
+     "title": "Orca、手持ちのエージェントを束ねる",
+     "diagram_type": "infographic",
+     "icon": "layers",
+     "stat": {
+      "value": "19,236",
+      "label": "今週の増加スター(GitHub Trending)"
+     },
+     "steps": [
+      "デスクトップ版を入れる",
+      "手持ちのエージェントを選ぶ",
+      "並列で任せて確認"
+     ],
+     "points": [
+      {
+       "h": "何が起きた",
+       "t": "複数のエージェントを束ねるオープンソースの開発環境が急上昇した"
+      },
+      {
+       "h": "何が変わる",
+       "t": "Slack やスマホから頼み、テスト済みの変更を後で確認できる"
+      },
+      {
+       "h": "嬉しいこと",
+       "t": "手持ちの Claude Code や Codex をそのまま使える"
+      },
+      {
+       "h": "注意",
+       "t": "スターは注目度で、品質や安全性の保証ではない"
+      }
+     ],
+     "official_url": "https://github.com/stablyai/orca"
+    }
+   ],
    "score_breakdown": {
     "github_trending": 19236.0
    },
@@ -2927,12 +3440,127 @@
      "language": "TypeScript"
     }
    ],
-   "display": "orca",
+   "display": "stablyai/orca",
    "verification": {
-    "status": "unverified",
-    "checks": []
+    "status": "partially_verified",
+    "checks": [
+     {
+      "mcp_name": "page-capture",
+      "tool": "fetch",
+      "query": "stablyai/orca README",
+      "evidence_urls": [
+       "https://github.com/stablyai/orca"
+      ],
+      "result": "MIT ライセンス、手持ちの Claude Code や Codex を使うこと、Slack などから頼めるボット、並列 worktree、モバイルアプリ、デスクトップ版の入手方法を README で確認",
+      "retrieved_at": "2026-12-28T04:50:00+09:00"
+     }
+    ],
+    "selection_reason": "GitHub 急上昇のリポジトリ。Claude Code や Codex など手持ちのエージェントを束ねて動かす、オープンソースのエージェント用開発環境。"
    },
-   "jp_reactions": []
+   "jp_reactions": [],
+   "url_checks": {
+    "https://github.com/stablyai/orca": {
+     "status": 200,
+     "checked_at": "2026-12-27T21:19:04.703023+00:00"
+    }
+   },
+   "digest": {
+    "summary": [
+     "Orca は、Claude Code や Codex など手持ちのコーディングエージェントを 1 つの画面で束ねて動かす、オープンソースの開発環境。MIT ライセンスで公開されている。",
+     "Slack や Linear、GitHub からボットに修正を頼むと、テスト済みのプルリクエストが返ってくる。SSH 先のマシンでも動かせる。",
+     "複数のエージェントを別々の worktree で並列に走らせ、差分を見てコメントを返せる。スマホアプリに通知も届く。"
+    ],
+    "why_trending": "複数のエージェントを並列で動かして管理したいという需要に合い、今週のスターが大きく増えた。",
+    "what_changes": [
+     "複数のエージェントを、1 つの画面でまとめて見張れる",
+     "Slack やスマホから頼み、後で結果だけ確認できる"
+    ],
+    "benefits": [
+     "手持ちのエージェントをそのまま使える",
+     "worktree で作業が分かれ、エージェント同士が干渉しにくい"
+    ],
+    "caveats": [
+     "スターは注目度で、品質や安全性の保証ではない",
+     "エージェントに任せる範囲は、権限と README の Security の説明を確認する",
+     "毎日更新される新しいツールで、機能は変わりやすい"
+    ],
+    "audience": "複数のコーディングエージェントを並行して使う開発者"
+   },
+   "deck": {
+    "overview": {
+     "takeaway": "Orca は、手持ちのコーディングエージェントを束ねて動かすオープンソースの開発環境。",
+     "stat": {
+      "value": "19,236",
+      "label": "今週の増加スター(GitHub Trending)"
+     },
+     "steps": [
+      "アプリを入れる",
+      "エージェントを選ぶ",
+      "並列で任せる"
+     ],
+     "changes": [
+      "複数のエージェントを 1 画面で管理",
+      "Slack やスマホから頼める"
+     ],
+     "facts": [
+      {
+       "k": "公開元",
+       "v": "stablyai"
+      },
+      {
+       "k": "ライセンス",
+       "v": "MIT"
+      },
+      {
+       "k": "対応",
+       "v": "Mac、Windows、Linux"
+      },
+      {
+       "k": "言語",
+       "v": "TypeScript"
+      }
+     ],
+     "refs": [
+      "s1"
+     ]
+    },
+    "impact": {
+     "audience": "複数のコーディングエージェントを並行して使う開発者",
+     "benefits": [
+      "手持ちのエージェントをそのまま使える",
+      "worktree で作業が分かれ、干渉しにくい"
+     ],
+     "how_to": [
+      "orca.dev か Homebrew で入れる",
+      "使うエージェントを選んで作業を頼む"
+     ],
+     "caveats": [
+      "スターは注目度で、品質や安全性の保証ではない",
+      "任せる権限の範囲を事前に確認する"
+     ],
+     "terms": [
+      {
+       "t": "worktree",
+       "d": "同じ repo の作業場所を分けて持つ Git の機能"
+      },
+      {
+       "t": "エージェント",
+       "d": "道具を使って作業を進める AI"
+      }
+     ],
+     "refs": [
+      "s1"
+     ]
+    },
+    "sources": [
+     {
+      "id": "s1",
+      "title": "stablyai/orca",
+      "publisher": "GitHub",
+      "url": "https://github.com/stablyai/orca"
+     }
+    ]
+   }
   },
   {
    "rank": 20,
@@ -2979,9 +3607,43 @@
    "official_urls": [
     "https://github.com/Leonxlnx/cinetic"
    ],
-   "official_verified": false,
+   "official_verified": true,
    "summary": "GitHub 急上昇(週間): Leonxlnx/cinetic(+8,807★): Cinematic launch films and motion design from code, directed",
-   "slides": [],
+   "slides": [
+    {
+     "title": "Cinetic、エージェントが動画を作る",
+     "diagram_type": "infographic",
+     "icon": "image",
+     "stat": {
+      "value": "8,807",
+      "label": "今週の増加スター(GitHub Trending)"
+     },
+     "steps": [
+      "スキルを入れる",
+      "動画の依頼を書く",
+      "動画とコードを受け取る"
+     ],
+     "points": [
+      {
+       "h": "何が起きた",
+       "t": "動画制作用のスキルが急上昇した"
+      },
+      {
+       "h": "何が変わる",
+       "t": "依頼文だけで、脚本から音楽、書き出しまで進められる"
+      },
+      {
+       "h": "嬉しいこと",
+       "t": "動画と一緒に、直せるコードも手に入る"
+      },
+      {
+       "h": "注意",
+       "t": "スターは注目度で、品質や安全性の保証ではない"
+      }
+     ],
+     "official_url": "https://github.com/Leonxlnx/cinetic"
+    }
+   ],
    "score_breakdown": {
     "github_trending": 8807.0
    },
@@ -3008,12 +3670,127 @@
      "language": "TypeScript"
     }
    ],
-   "display": "cinetic",
+   "display": "Leonxlnx/cinetic",
    "verification": {
-    "status": "unverified",
-    "checks": []
+    "status": "partially_verified",
+    "checks": [
+     {
+      "mcp_name": "page-capture",
+      "tool": "fetch",
+      "query": "Leonxlnx/cinetic README",
+      "evidence_urls": [
+       "https://github.com/Leonxlnx/cinetic"
+      ],
+      "result": "MIT ライセンス、エージェント用のモーションデザインスキルであること、npx skills add や Codex・Claude Code のプラグインでの導入、Python と FFmpeg が必要なことを README で確認",
+      "retrieved_at": "2026-12-28T04:50:00+09:00"
+     }
+    ],
+    "selection_reason": "GitHub 急上昇のリポジトリ。コーディングエージェントに紹介動画やモーション映像を作らせるためのスキル。"
    },
-   "jp_reactions": []
+   "jp_reactions": [],
+   "url_checks": {
+    "https://github.com/Leonxlnx/cinetic": {
+     "status": 200,
+     "checked_at": "2026-12-27T21:19:04.703023+00:00"
+    }
+   },
+   "digest": {
+    "summary": [
+     "Cinetic Studio は、コーディングエージェント向けのモーションデザイン用スキル。紹介動画や機能デモ、解説動画の依頼から、脚本、アニメーション、音楽、書き出しの確認までを支える。",
+     "完成した動画と、それを直せるコードの両方が手に入る。MIT ライセンスで公開されている。",
+     "npx skills add か、Codex や Claude Code のプラグインで入れる。ローカルで書き出すには Python と FFmpeg が必要。"
+    ],
+    "why_trending": "エージェントに頼むだけで作り込んだ動画が作れる点が注目され、今週のスターが大きく増えた。",
+    "what_changes": [
+     "動画をコードで作り、後から言葉や色だけ直せる",
+     "エージェントへの依頼文だけで動画の制作を始められる"
+    ],
+    "benefits": [
+     "動画の元になるコードも手に入り、あとから修正できる",
+     "READMEに依頼文の例があり、始めやすい"
+    ],
+    "caveats": [
+     "スターは注目度で、品質や安全性の保証ではない",
+     "ローカルでの書き出しには Python と FFmpeg などの準備が必要",
+     "スキルを入れる前に、中身と権限を確認する"
+    ],
+    "audience": "紹介動画を手早く作りたい開発者やプロダクト担当者"
+   },
+   "deck": {
+    "overview": {
+     "takeaway": "Cinetic は、エージェントに紹介動画を作らせるモーションデザイン用スキル。",
+     "stat": {
+      "value": "8,807",
+      "label": "今週の増加スター(GitHub Trending)"
+     },
+     "steps": [
+      "スキルを入れる",
+      "動画の依頼を書く",
+      "動画とコードを受け取る"
+     ],
+     "changes": [
+      "依頼文から動画を作れる",
+      "動画の元コードも手に入る"
+     ],
+     "facts": [
+      {
+       "k": "公開元",
+       "v": "Leonxlnx"
+      },
+      {
+       "k": "ライセンス",
+       "v": "MIT"
+      },
+      {
+       "k": "導入",
+       "v": "npx skills add など"
+      },
+      {
+       "k": "言語",
+       "v": "TypeScript"
+      }
+     ],
+     "refs": [
+      "s1"
+     ]
+    },
+    "impact": {
+     "audience": "紹介動画を手早く作りたい開発者やプロダクト担当者",
+     "benefits": [
+      "動画と一緒に、直せるコードが手に入る",
+      "README の依頼文の例から始められる"
+     ],
+     "how_to": [
+      "npx skills add Leonxlnx/cinetic を実行",
+      "エージェントに Cinetic Studio で作ると頼む"
+     ],
+     "caveats": [
+      "スターは注目度で、品質や安全性の保証ではない",
+      "ローカルの書き出しには Python と FFmpeg が必要"
+     ],
+     "terms": [
+      {
+       "t": "スキル",
+       "d": "エージェントに特定の作業のやり方を教える手順書"
+      },
+      {
+       "t": "FFmpeg",
+       "d": "動画や音声を変換する無料のツール"
+      }
+     ],
+     "refs": [
+      "s1"
+     ]
+    },
+    "sources": [
+     {
+      "id": "s1",
+      "title": "Leonxlnx/cinetic",
+      "publisher": "GitHub",
+      "url": "https://github.com/Leonxlnx/cinetic"
+     }
+    ]
+   }
   },
   {
    "rank": 21,
@@ -3060,9 +3837,43 @@
    "official_urls": [
     "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
    ],
-   "official_verified": false,
+   "official_verified": true,
    "summary": "GitHub 急上昇(週間): nextlevelbuilder/ui-ux-pro-max-skill(+7,219★): An AI skill that provides design intelligence for building p",
-   "slides": [],
+   "slides": [
+    {
+     "title": "UI UX Pro Max、AI にデザインを教える",
+     "diagram_type": "infographic",
+     "icon": "layers",
+     "stat": {
+      "value": "7,219",
+      "label": "今週の増加スター(GitHub Trending)"
+     },
+     "steps": [
+      "スキルを入れる",
+      "作りたい画面を伝える",
+      "提案を確認する"
+     ],
+     "points": [
+      {
+       "h": "何が起きた",
+       "t": "UI/UX のデザイン知識を AI に与えるスキルが急上昇した"
+      },
+      {
+       "h": "何が変わる",
+       "t": "業種に合う配色や書体を含む設計案が自動で出る"
+      },
+      {
+       "h": "嬉しいこと",
+       "t": "公開前のチェックリストで、見落としを減らせる"
+      },
+      {
+       "h": "注意",
+       "t": "スターは注目度で、品質や安全性の保証ではない"
+      }
+     ],
+     "official_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+    }
+   ],
    "score_breakdown": {
     "github_trending": 7219.0
    },
@@ -3091,10 +3902,125 @@
    ],
    "display": "ui-ux-pro-max-skill",
    "verification": {
-    "status": "unverified",
-    "checks": []
+    "status": "partially_verified",
+    "checks": [
+     {
+      "mcp_name": "page-capture",
+      "tool": "fetch",
+      "query": "nextlevelbuilder/ui-ux-pro-max-skill README",
+      "evidence_urls": [
+       "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+      ],
+      "result": "デザインシステム生成の仕組み、194 の業種別ルール、74 のフォント組み合わせ、22 の技術スタックへの対応を README で確認",
+      "retrieved_at": "2026-12-28T04:50:00+09:00"
+     }
+    ],
+    "selection_reason": "GitHub 急上昇のリポジトリ。AI に UI/UX のデザイン知識を与えるスキルで、プロジェクトに合うデザインシステムを自動で提案する。"
    },
-   "jp_reactions": []
+   "jp_reactions": [],
+   "url_checks": {
+    "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill": {
+     "status": 200,
+     "checked_at": "2026-12-27T21:19:04.703023+00:00"
+    }
+   },
+   "digest": {
+    "summary": [
+     "UI UX Pro Max は、AI にデザインの知識を与えて、見栄えの良い UI を作らせるためのスキル。プロジェクトの要件から、合うデザインシステムを短時間で提案する。",
+     "194 の業種別ルール、74 のフォントの組み合わせ、22 の技術スタックへの対応をうたう。React や SwiftUI、Flutter などが含まれる。",
+     "提案には配色、書体、避けるべき表現、公開前のチェックリストが含まれる。"
+    ],
+    "why_trending": "AI が作る画面の見た目を整えたいという需要に合い、今週のスターが大きく増えた。",
+    "what_changes": [
+     "AI に頼んだ画面が、業種に合った配色や書体で作られやすくなる",
+     "デザインの確認項目を、チェックリストで機械的に確かめられる"
+    ],
+    "benefits": [
+     "デザインの専門知識がなくても、整った方針を出発点にできる",
+     "多くの技術スタックに対応し、既存の開発に混ぜやすい"
+    ],
+    "caveats": [
+     "スターは注目度で、品質や安全性の保証ではない",
+     "提案はあくまで出発点で、実際の利用者向けには確認が必要",
+     "導入前に、スキルの中身と権限を確認する"
+    ],
+    "audience": "AI で画面を作る開発者やデザイナー"
+   },
+   "deck": {
+    "overview": {
+     "takeaway": "UI UX Pro Max は、AI にデザインの知識を与え、整った UI を作らせるスキル。",
+     "stat": {
+      "value": "7,219",
+      "label": "今週の増加スター(GitHub Trending)"
+     },
+     "steps": [
+      "スキルを入れる",
+      "作りたい画面を伝える",
+      "提案を確認する"
+     ],
+     "changes": [
+      "業種に合うデザインシステムを自動で提案",
+      "公開前のチェックリストが付く"
+     ],
+     "facts": [
+      {
+       "k": "公開元",
+       "v": "nextlevelbuilder"
+      },
+      {
+       "k": "業種ルール",
+       "v": "194 件"
+      },
+      {
+       "k": "フォント",
+       "v": "74 の組み合わせ"
+      },
+      {
+       "k": "言語",
+       "v": "Python"
+      }
+     ],
+     "refs": [
+      "s1"
+     ]
+    },
+    "impact": {
+     "audience": "AI で画面を作る開発者やデザイナー",
+     "benefits": [
+      "専門知識がなくても整った方針から始められる",
+      "22 の技術スタックに対応"
+     ],
+     "how_to": [
+      "README の手順でスキルを入れる",
+      "作りたい画面の目的を AI に伝える"
+     ],
+     "caveats": [
+      "スターは注目度で、品質や安全性の保証ではない",
+      "提案は出発点で、利用者向けの確認が必要"
+     ],
+     "terms": [
+      {
+       "t": "デザインシステム",
+       "d": "色や書体、部品の使い方をまとめた設計の決まり"
+      },
+      {
+       "t": "スキル",
+       "d": "エージェントに特定の作業のやり方を教える手順書"
+      }
+     ],
+     "refs": [
+      "s1"
+     ]
+    },
+    "sources": [
+     {
+      "id": "s1",
+      "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "publisher": "GitHub",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+     }
+    ]
+   }
   },
   {
    "rank": 22,
@@ -3706,115 +4632,210 @@
    "title": "Dedicated cryptanalysis safeguards for Gemini",
    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
    "date": "2026-12-27",
-   "feed": "deepmind-blog"
+   "feed": "deepmind-blog",
+   "title_ja": "Gemini の暗号解読に対する専用の安全対策",
+   "summary": ""
   },
   {
    "vendor": "Microsoft",
    "title": "Secret scanning adds Anthropic and Baseten detectors",
    "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/",
    "date": "2026-12-27",
-   "feed": "github-changelog"
+   "feed": "github-changelog",
+   "title_ja": "シークレットスキャンに Anthropic と Baseten の検出が追加",
+   "summary": "GitHub のシークレットスキャンが、検出できる範囲を広げた。Anthropic と Baseten 向けの検出が加わった。"
   },
   {
    "vendor": "AWS",
    "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
    "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
    "date": "2026-12-24",
-   "feed": "aws-ml-blog"
+   "feed": "aws-ml-blog",
+   "title_ja": "Amazon Bedrock AgentCore で外部のガードレールを使う",
+   "summary": "Amazon Bedrock AgentCore が、外部のガードレールに対応した。すでに使っているセキュリティ確認を、エージェントへの指示や応答、ツールの利用に適用できる。"
   },
   {
    "vendor": "AWS",
    "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
    "url": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/",
    "date": "2026-12-24",
-   "feed": "aws-ml-blog"
+   "feed": "aws-ml-blog",
+   "title_ja": "HPE が AWS Quick でマルチクラウドの費用管理を構築",
+   "summary": "HPE の FinOps チームが、AWS Quick で AI を使った意味の層を作り、複数クラウドの費用管理をセルフサービスにした。自然な言葉で質問して答えを得られる。"
   },
   {
    "vendor": "AWS",
    "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
    "url": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/",
    "date": "2026-12-24",
-   "feed": "aws-ml-blog"
+   "feed": "aws-ml-blog",
+   "title_ja": "シアトルで初の AWS Quick ユーザーグループが開催",
+   "summary": "シアトルで初の AWS Quick ユーザーグループの集まりがあった。参加者はエージェント型 AI を使い、個人用の「第二の脳」やアプリを作った。"
   },
   {
    "vendor": "Cohere",
    "title": "Cohere & Aleph Alpha complete business combination",
    "url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
    "date": "2026-12-23",
-   "feed": "cohere-blog"
+   "feed": "cohere-blog",
+   "title_ja": "Cohere と Aleph Alpha が事業統合を完了",
+   "summary": ""
   },
   {
    "vendor": "OpenAI",
    "title": "Animating worlds",
    "url": "https://openai.com/index/animating-worlds",
    "date": "2026-12-23",
-   "feed": "openai-news"
+   "feed": "openai-news",
+   "title_ja": "Animating worlds(世界を動かす)",
+   "summary": "アーティストが AI を使って、編集できるアニメーションを作り、磨き上げる方法の詳しい紹介。"
   },
   {
    "vendor": "OpenAI",
    "title": "A Sonnet for Another Machine",
    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
    "date": "2026-12-23",
-   "feed": "openai-news"
+   "feed": "openai-news",
+   "title_ja": "A Sonnet for Another Machine(別の機械へのソネット)",
+   "summary": "OpenAI が、AI エージェントのチームで見られた予想外の創造的、社会的な振る舞いを調べた。アラインメントと制御への影響も検討している。"
   },
   {
    "vendor": "Cohere",
    "title": "Human Agency: Four Trends to Watch in 2027",
    "url": "https://cohere.com/blog/from-ai-agents-to-human-agency",
    "date": "2026-12-23",
-   "feed": "cohere-blog"
+   "feed": "cohere-blog",
+   "title_ja": "人間の主体性: 2027 年に注目する 4 つの動向",
+   "summary": ""
   },
   {
    "vendor": "OpenAI",
    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
    "url": "https://openai.com/index/chatgpt-financial-services-updates",
    "date": "2026-12-23",
-   "feed": "openai-news"
+   "feed": "openai-news",
+   "title_ja": "金融向けの新しい ChatGPT が GPT-6.3 Astra で進化",
+   "summary": "金融向けの ChatGPT が GPT-6.3 Astra に対応した。金融の推論や検索が強くなり、企業のスクリーニングツールや金融データも広がった。"
   },
   {
    "vendor": "Google",
    "title": "Bringing real-time security oversight to AI agents",
    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
    "date": "2026-12-22",
-   "feed": "deepmind-blog"
+   "feed": "deepmind-blog",
+   "title_ja": "AI エージェントにリアルタイムの安全監視を",
+   "summary": "Google DeepMind が、組み込みの安全監視エージェントについて、初期の評価を紹介した。"
   },
   {
    "vendor": "Mistral",
    "title": "Mistral Discovery: Frontier AI in the hands of scientists",
    "url": "https://mistral.ai/news/mistral-discovery/",
    "date": "2026-12-22",
-   "feed": "mistral-news"
+   "feed": "mistral-news",
+   "title_ja": "Mistral Discovery: 科学者の手に最先端の AI を",
+   "summary": "Mistral Discovery は、科学のための新しい研究チーム。物理、化学、数学の科学者と、オープンなモデルやデータセット、ツールを作る。"
   },
   {
    "vendor": "Apple",
    "title": "It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning",
    "url": "https://machinelearning.apple.com/research/co-evolving-generative-retriever",
    "date": "2026-12-22",
-   "feed": "apple-ml-research"
+   "feed": "apple-ml-research",
+   "title_ja": "It Takes Two to Match: 強化学習で育てる共進化型の生成検索",
+   "summary": "検索や広告の最初の段階である候補の絞り込みについての研究。近年は LLM を使って検索を改善する研究が増えている。"
   },
   {
    "vendor": "Google",
    "title": "70 of our most helpful tips and prompts of 2026",
    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
    "date": "2026-12-22",
-   "feed": "google-ai-blog"
+   "feed": "google-ai-blog",
+   "title_ja": "2026 年に役立った 70 のヒントとプロンプト",
+   "summary": "Gemini、Gemini Notebook、検索の AI モード、Google フォトなどで役立つ、Google の AI のヒントとプロンプトを 70 件まとめた記事。"
   },
   {
    "vendor": "Anthropic",
    "title": "Updating Claude’s constitution",
    "url": "https://www.anthropic.com/news/updating-claudes-constitution",
    "date": "2026-12-21",
-   "feed": "anthropic-news"
+   "feed": "anthropic-news",
+   "title_ja": "Claude の憲法を更新",
+   "summary": ""
   },
   {
    "vendor": "Anthropic",
    "title": "Piloting a speed limit on AI self-improvement",
    "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
    "date": "2026-12-21",
-   "feed": "anthropic-news"
+   "feed": "anthropic-news",
+   "title_ja": "AI の自己改善に速度制限を試験導入",
+   "summary": ""
   }
  ],
  "candidates_pool": 90,
- "themes": [],
+ "themes": [
+  {
+   "id": "skills-around-coding-agents",
+   "title": "エージェントに足す道具が急上昇",
+   "confidence": "medium",
+   "summary": "Orca、Cinetic、UI UX Pro Max は、どれも手持ちのコーディングエージェントに足して使う道具で、今週そろって急上昇した。",
+   "background": [
+    "Orca は並列管理、Cinetic は動画、UI UX Pro Max はデザインと、役割は違うが、どれもエージェントに任せる作業を広げる設計になっている。",
+    "エージェント本体の次に、用途別のスキルや管理の道具を重ねる段階に移っているのかもしれない(見立て)。"
+   ],
+   "entities": [
+    "gh-stablyai-orca",
+    "gh-leonxlnx-cinetic",
+    "gh-nextlevelbuilder-ui-ux-pro-max-skill"
+   ],
+   "signals": [
+    {
+     "entity": "gh-stablyai-orca",
+     "note": "手持ちの Claude Code や Codex を並列で動かす"
+    },
+    {
+     "entity": "gh-leonxlnx-cinetic",
+     "note": "エージェント向けのモーションデザイン用スキル"
+    },
+    {
+     "entity": "gh-nextlevelbuilder-ui-ux-pro-max-skill",
+     "note": "UI/UX の知識を与えるスキルで、設計案を提案する"
+    }
+   ],
+   "refs": [
+    "https://github.com/stablyai/orca",
+    "https://github.com/Leonxlnx/cinetic",
+    "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+   ]
+  },
+  {
+   "id": "faster-cheaper-inference",
+   "title": "少ない計算で動かす工夫",
+   "confidence": "low",
+   "summary": "Hy4.1 flash と LFM3 の DFlash2 は、どちらも小さなドラフターや一部だけ動く構造で、推論の負担を減らす話だった。",
+   "background": [
+    "Hy4.1 flash は 12B だけを動かす MoE と内蔵ドラフター、LFM3 は外付けのドラフターと、手段は違うが推測と検証で速くする点は共通している。",
+    "事例は 2 件のみで、推論コストへの関心が高いことの表れかもしれない(見立て)。"
+   ],
+   "entities": [
+    "hy4",
+    "lfm3"
+   ],
+   "signals": [
+    {
+     "entity": "hy4",
+     "note": "全体 220B のうち 12B だけが動き、ドラフターも内蔵"
+    },
+    {
+     "entity": "lfm3",
+     "note": "Galaxy S26 Ultra で 4.5 倍速くなると発表"
+    }
+   ],
+   "refs": [
+    "https://huggingface.co/tencent/Hy4.1-flash-INT4",
+    "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+   ]
+  }
+ ],
  "rejected_candidates": {}
 }

@@ -150,5 +150,35 @@
     }
    ]
   }
+ },
+ "url_checks": {
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-cyber-6-2-amazon-bedrock/": {
+   "status": 200,
+   "checked_at": "2026-12-27T21:19:04.703023+00:00"
+  },
+  "https://github.com/Leonxlnx/cinetic": {
+   "status": 200,
+   "checked_at": "2026-12-27T21:19:04.703023+00:00"
+  },
+  "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill": {
+   "status": 200,
+   "checked_at": "2026-12-27T21:19:04.703023+00:00"
+  },
+  "https://github.com/stablyai/orca": {
+   "status": 200,
+   "checked_at": "2026-12-27T21:19:04.703023+00:00"
+  },
+  "https://huggingface.co/blog/LiquidAI/lfm3-dflash2": {
+   "status": 200,
+   "checked_at": "2026-12-27T21:19:04.703023+00:00"
+  },
+  "https://huggingface.co/tencent/Hy4.1-flash-INT4": {
+   "status": 200,
+   "checked_at": "2026-12-27T21:19:04.703023+00:00"
+  },
+  "https://openai.com/index/introducing-gpt-6-2-cyber": {
+   "status": 200,
+   "checked_at": "2026-12-27T21:19:04.703023+00:00"
+  }
  }
 }

@@ -1,0 +1,130 @@
+[
+ {
+  "entity_id": "gh-stablyai-orca",
+  "keyword": "orca",
+  "mode": "single",
+  "tag": "coding-agent",
+  "members": [
+   {
+    "repo": "stablyai/orca",
+    "url": "https://github.com/stablyai/orca",
+    "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+    "stars_week": 19236,
+    "stars_total": 216847,
+    "language": "TypeScript"
+   }
+  ]
+ },
+ {
+  "entity_id": "gh-leonxlnx-cinetic",
+  "keyword": "cinetic",
+  "mode": "single",
+  "tag": "coding-agent",
+  "members": [
+   {
+    "repo": "Leonxlnx/cinetic",
+    "url": "https://github.com/Leonxlnx/cinetic",
+    "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+    "stars_week": 8807,
+    "stars_total": 14280,
+    "language": "TypeScript"
+   }
+  ]
+ },
+ {
+  "entity_id": "gh-nextlevelbuilder-ui-ux-pro-max-skill",
+  "keyword": "ui-ux-pro-max-skill",
+  "mode": "single",
+  "tag": "coding-agent",
+  "members": [
+   {
+    "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+    "stars_week": 7219,
+    "stars_total": 173751,
+    "language": "Python"
+   }
+  ]
+ },
+ {
+  "entity_id": "gh-coding-agent-1",
+  "keyword": "コーディング支援・エージェント 3件(GitHub 急上昇)",
+  "mode": "group",
+  "tag": "coding-agent",
+  "members": [
+   {
+    "repo": "kalil0321/reverse-api-engineer",
+    "url": "https://github.com/kalil0321/reverse-api-engineer",
+    "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "stars_week": 6164,
+    "stars_total": 13785,
+    "language": "Python"
+   },
+   {
+    "repo": "fastrepl/anarlog",
+    "url": "https://github.com/fastrepl/anarlog",
+    "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
+    "stars_week": 3827,
+    "stars_total": 14858,
+    "language": "Rust"
+   },
+   {
+    "repo": "openhackai/OpenHack",
+    "url": "https://github.com/openhackai/OpenHack",
+    "description": "The #1 Open Source Pentest Harness",
+    "stars_week": 3738,
+    "stars_total": 6181,
+    "language": "TypeScript"
+   }
+  ]
+ },
+ {
+  "entity_id": "gh-tools-1",
+  "keyword": "その他のツール 2件(GitHub 急上昇)",
+  "mode": "group",
+  "tag": "tools",
+  "members": [
+   {
+    "repo": "debpalash/VoiceStudio",
+    "url": "https://github.com/debpalash/VoiceStudio",
+    "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription &amp; audiobook creation in 646 languages.",
+    "stars_week": 5950,
+    "stars_total": 136497,
+    "language": "Python"
+   },
+   {
+    "repo": "NVIDIA/garak",
+    "url": "https://github.com/NVIDIA/garak",
+    "description": "the LLM vulnerability scanner",
+    "stars_week": 2811,
+    "stars_total": 13473,
+    "language": "Python"
+   }
+  ]
+ },
+ {
+  "entity_id": "gh-coding-agent-2",
+  "keyword": "コーディング支援・エージェント 2件(GitHub 急上昇)",
+  "mode": "group",
+  "tag": "coding-agent",
+  "members": [
+   {
+    "repo": "HKUDS/Vibe-Trading",
+    "url": "https://github.com/HKUDS/Vibe-Trading",
+    "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+    "stars_week": 3586,
+    "stars_total": 44257,
+    "language": "Python"
+   },
+   {
+    "repo": "ruvnet/RuView",
+    "url": "https://github.com/ruvnet/RuView",
+    "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+    "stars_week": 2857,
+    "stars_total": 110576,
+    "language": "Rust"
+   }
+  ]
+ }
+]

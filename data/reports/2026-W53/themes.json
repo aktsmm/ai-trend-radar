@@ -1,0 +1,42 @@
+[
+  {
+    "id": "skills-around-coding-agents",
+    "title": "エージェントに足す道具が急上昇",
+    "confidence": "medium",
+    "summary": "Orca、Cinetic、UI UX Pro Max は、どれも手持ちのコーディングエージェントに足して使う道具で、今週そろって急上昇した。",
+    "background": [
+      "Orca は並列管理、Cinetic は動画、UI UX Pro Max はデザインと、役割は違うが、どれもエージェントに任せる作業を広げる設計になっている。",
+      "エージェント本体の次に、用途別のスキルや管理の道具を重ねる段階に移っているのかもしれない(見立て)。"
+    ],
+    "entities": ["gh-stablyai-orca", "gh-leonxlnx-cinetic", "gh-nextlevelbuilder-ui-ux-pro-max-skill"],
+    "signals": [
+      {"entity": "gh-stablyai-orca", "note": "手持ちの Claude Code や Codex を並列で動かす"},
+      {"entity": "gh-leonxlnx-cinetic", "note": "エージェント向けのモーションデザイン用スキル"},
+      {"entity": "gh-nextlevelbuilder-ui-ux-pro-max-skill", "note": "UI/UX の知識を与えるスキルで、設計案を提案する"}
+    ],
+    "refs": [
+      "https://github.com/stablyai/orca",
+      "https://github.com/Leonxlnx/cinetic",
+      "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+    ]
+  },
+  {
+    "id": "faster-cheaper-inference",
+    "title": "少ない計算で動かす工夫",
+    "confidence": "low",
+    "summary": "Hy4.1 flash と LFM3 の DFlash2 は、どちらも小さなドラフターや一部だけ動く構造で、推論の負担を減らす話だった。",
+    "background": [
+      "Hy4.1 flash は 12B だけを動かす MoE と内蔵ドラフター、LFM3 は外付けのドラフターと、手段は違うが推測と検証で速くする点は共通している。",
+      "事例は 2 件のみで、推論コストへの関心が高いことの表れかもしれない(見立て)。"
+    ],
+    "entities": ["hy4", "lfm3"],
+    "signals": [
+      {"entity": "hy4", "note": "全体 220B のうち 12B だけが動き、ドラフターも内蔵"},
+      {"entity": "lfm3", "note": "Galaxy S26 Ultra で 4.5 倍速くなると発表"}
+    ],
+    "refs": [
+      "https://huggingface.co/tencent/Hy4.1-flash-INT4",
+      "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+    ]
+  }
+]

@@ -1,0 +1,177 @@
+{
+  "gpt-6-2-cyber": {
+    "overview": {
+      "takeaway": "OpenAI が、防御側向けのサイバー特化モデル GPT-6.2 Cyber を限定提供した。",
+      "stat": {"value": "82.7%", "label": "ExploitBench Plus の成功率(発表の数字)"},
+      "steps": ["申し込む", "審査を受ける", "Bedrock などで使う"],
+      "changes": ["バイナリから脆弱性を探して直せる", "悪用可否の検証で優先順位を付けやすい"],
+      "facts": [
+        {"k": "提供元", "v": "OpenAI"},
+        {"k": "提供先", "v": "Daybreak Red 顧客"},
+        {"k": "経路", "v": "Amazon Bedrock にも対応"},
+        {"k": "条件", "v": "Daybreak の審査が必要"}
+      ],
+      "refs": ["s1", "s2"]
+    },
+    "impact": {
+      "audience": "脆弱性調査やセキュリティ対応を担う防御側のチーム",
+      "benefits": ["ソースコードなしの製品でも調査を進めやすい", "Bedrock 経由なら AWS の管理下で使える"],
+      "how_to": ["OpenAI の Daybreak に申し込む", "承認後、AWS の担当者を通じて Bedrock の利用を申請"],
+      "caveats": ["誰でも使えず、審査と申し込みが必要", "数字は OpenAI の発表で、第三者の検証ではない"],
+      "terms": [
+        {"t": "バイナリ解析", "d": "ソースコードなしで、実行ファイルの動きを調べること"},
+        {"t": "ゼロデイ", "d": "修正が出る前に見つかっている未公開の脆弱性"}
+      ],
+      "refs": ["s1", "s2"]
+    },
+    "sources": [
+      {"id": "s1", "title": "Introducing GPT-6.2 Cyber and cyber-critical models in Daybreak", "publisher": "OpenAI", "url": "https://openai.com/index/introducing-gpt-6-2-cyber", "date": "2026-12-21"},
+      {"id": "s2", "title": "Daybreak Red: GPT-6.2 Cyber is now available on Amazon Bedrock", "publisher": "AWS", "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-cyber-6-2-amazon-bedrock/", "date": "2026-12-21"}
+    ]
+  },
+  "hy4": {
+    "overview": {
+      "takeaway": "Tencent が、12B アクティブの MoE モデル Hy4.1 flash をオープンウェイトで公開した。",
+      "stat": {"value": "12B", "label": "1 トークンあたりのアクティブパラメータ"},
+      "steps": ["モデルを入手", "vLLM などで動かす", "API で使う"],
+      "changes": ["画像入力と 1M トークンの文脈に対応", "資料や表計算の作業が強くなったと説明"],
+      "facts": [
+        {"k": "提供元", "v": "Tencent"},
+        {"k": "規模", "v": "全体 220B・12B 稼働"},
+        {"k": "入力", "v": "テキストと画像"},
+        {"k": "文脈", "v": "最大 1M トークン"}
+      ],
+      "refs": ["s1"]
+    },
+    "impact": {
+      "audience": "オープンウェイトモデルを自社環境や API で試したい開発者",
+      "benefits": ["動く部分が小さく、推論コストを抑えやすい", "INT4 版でメモリを節約した運用も考えられる"],
+      "how_to": ["Hugging Face のモデルカードを開く", "README の vLLM や SGLang の手順で起動する"],
+      "caveats": ["全体が大きく、個人の PC では動かしにくい", "成績は Tencent 自身の評価(発表の数字)"],
+      "terms": [
+        {"t": "MoE", "d": "入力ごとに一部の専門家だけを使うモデル構造"},
+        {"t": "INT4", "d": "重みを 4bit に縮めて、メモリを節約する形式"}
+      ],
+      "refs": ["s1"]
+    },
+    "sources": [
+      {"id": "s1", "title": "tencent/Hy4.1-flash-INT4", "publisher": "Hugging Face", "url": "https://huggingface.co/tencent/Hy4.1-flash-INT4", "date": "2026-12-24"}
+    ]
+  },
+  "lfm3": {
+    "overview": {
+      "takeaway": "Liquid AI が、LFM3 を端末で最大 4.5 倍速くする DFlash2 ドラフターを公開した。",
+      "stat": {"value": "4.5 倍", "label": "Galaxy S26 Ultra での速度向上(発表の数字)"},
+      "steps": ["ドラフターを入手", "lfm3-metal を用意", "Mac で試す"],
+      "changes": ["ノート PC で 3.4 倍、スマホで 4.5 倍に", "出力はドラフターなしと同じ"],
+      "facts": [
+        {"k": "提供元", "v": "Liquid AI"},
+        {"k": "対象", "v": "LFM3-1.7B、LFM3-VL-2B"},
+        {"k": "前提", "v": "4bit 版のモデル"},
+        {"k": "公開先", "v": "Hugging Face"}
+      ],
+      "refs": ["s1"]
+    },
+    "impact": {
+      "audience": "端末内で小型モデルを動かしたいアプリ開発者",
+      "benefits": ["クラウドに送らず、端末内で速く応答できる", "速くしても、出力の内容は変わらない"],
+      "how_to": ["Hugging Face の LFM3 Drafters を入手", "Mac で lfm3-metal を取得し chat.py を実行"],
+      "caveats": ["lfm3-metal は M5 や A19 以降のチップが必要", "速度は Liquid AI の自社エンジンでの測定値"],
+      "terms": [
+        {"t": "ドラフター", "d": "先の語を推測して、本体の検証を助ける小さなモデル"},
+        {"t": "投機的デコード", "d": "推測と検証で、出力を変えずに生成を速める方式"}
+      ],
+      "refs": ["s1"]
+    },
+    "sources": [
+      {"id": "s1", "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters", "publisher": "Hugging Face", "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2", "date": "2026-12-21"}
+    ]
+  },
+  "gh-stablyai-orca": {
+    "overview": {
+      "takeaway": "Orca は、手持ちのコーディングエージェントを束ねて動かすオープンソースの開発環境。",
+      "stat": {"value": "19,236", "label": "今週の増加スター(GitHub Trending)"},
+      "steps": ["アプリを入れる", "エージェントを選ぶ", "並列で任せる"],
+      "changes": ["複数のエージェントを 1 画面で管理", "Slack やスマホから頼める"],
+      "facts": [
+        {"k": "公開元", "v": "stablyai"},
+        {"k": "ライセンス", "v": "MIT"},
+        {"k": "対応", "v": "Mac、Windows、Linux"},
+        {"k": "言語", "v": "TypeScript"}
+      ],
+      "refs": ["s1"]
+    },
+    "impact": {
+      "audience": "複数のコーディングエージェントを並行して使う開発者",
+      "benefits": ["手持ちのエージェントをそのまま使える", "worktree で作業が分かれ、干渉しにくい"],
+      "how_to": ["orca.dev か Homebrew で入れる", "使うエージェントを選んで作業を頼む"],
+      "caveats": ["スターは注目度で、品質や安全性の保証ではない", "任せる権限の範囲を事前に確認する"],
+      "terms": [
+        {"t": "worktree", "d": "同じ repo の作業場所を分けて持つ Git の機能"},
+        {"t": "エージェント", "d": "道具を使って作業を進める AI"}
+      ],
+      "refs": ["s1"]
+    },
+    "sources": [
+      {"id": "s1", "title": "stablyai/orca", "publisher": "GitHub", "url": "https://github.com/stablyai/orca"}
+    ]
+  },
+  "gh-leonxlnx-cinetic": {
+    "overview": {
+      "takeaway": "Cinetic は、エージェントに紹介動画を作らせるモーションデザイン用スキル。",
+      "stat": {"value": "8,807", "label": "今週の増加スター(GitHub Trending)"},
+      "steps": ["スキルを入れる", "動画の依頼を書く", "動画とコードを受け取る"],
+      "changes": ["依頼文から動画を作れる", "動画の元コードも手に入る"],
+      "facts": [
+        {"k": "公開元", "v": "Leonxlnx"},
+        {"k": "ライセンス", "v": "MIT"},
+        {"k": "導入", "v": "npx skills add など"},
+        {"k": "言語", "v": "TypeScript"}
+      ],
+      "refs": ["s1"]
+    },
+    "impact": {
+      "audience": "紹介動画を手早く作りたい開発者やプロダクト担当者",
+      "benefits": ["動画と一緒に、直せるコードが手に入る", "README の依頼文の例から始められる"],
+      "how_to": ["npx skills add Leonxlnx/cinetic を実行", "エージェントに Cinetic Studio で作ると頼む"],
+      "caveats": ["スターは注目度で、品質や安全性の保証ではない", "ローカルの書き出しには Python と FFmpeg が必要"],
+      "terms": [
+        {"t": "スキル", "d": "エージェントに特定の作業のやり方を教える手順書"},
+        {"t": "FFmpeg", "d": "動画や音声を変換する無料のツール"}
+      ],
+      "refs": ["s1"]
+    },
+    "sources": [
+      {"id": "s1", "title": "Leonxlnx/cinetic", "publisher": "GitHub", "url": "https://github.com/Leonxlnx/cinetic"}
+    ]
+  },
+  "gh-nextlevelbuilder-ui-ux-pro-max-skill": {
+    "overview": {
+      "takeaway": "UI UX Pro Max は、AI にデザインの知識を与え、整った UI を作らせるスキル。",
+      "stat": {"value": "7,219", "label": "今週の増加スター(GitHub Trending)"},
+      "steps": ["スキルを入れる", "作りたい画面を伝える", "提案を確認する"],
+      "changes": ["業種に合うデザインシステムを自動で提案", "公開前のチェックリストが付く"],
+      "facts": [
+        {"k": "公開元", "v": "nextlevelbuilder"},
+        {"k": "業種ルール", "v": "194 件"},
+        {"k": "フォント", "v": "74 の組み合わせ"},
+        {"k": "言語", "v": "Python"}
+      ],
+      "refs": ["s1"]
+    },
+    "impact": {
+      "audience": "AI で画面を作る開発者やデザイナー",
+      "benefits": ["専門知識がなくても整った方針から始められる", "22 の技術スタックに対応"],
+      "how_to": ["README の手順でスキルを入れる", "作りたい画面の目的を AI に伝える"],
+      "caveats": ["スターは注目度で、品質や安全性の保証ではない", "提案は出発点で、利用者向けの確認が必要"],
+      "terms": [
+        {"t": "デザインシステム", "d": "色や書体、部品の使い方をまとめた設計の決まり"},
+        {"t": "スキル", "d": "エージェントに特定の作業のやり方を教える手順書"}
+      ],
+      "refs": ["s1"]
+    },
+    "sources": [
+      {"id": "s1", "title": "nextlevelbuilder/ui-ux-pro-max-skill", "publisher": "GitHub", "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"}
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+[
+  {"url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/", "title_ja": "Gemini の暗号解読に対する専用の安全対策", "summary": ""},
+  {"url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/", "title_ja": "シークレットスキャンに Anthropic と Baseten の検出が追加", "summary": "GitHub のシークレットスキャンが、検出できる範囲を広げた。Anthropic と Baseten 向けの検出が加わった。"},
+  {"url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/", "title_ja": "Amazon Bedrock AgentCore で外部のガードレールを使う", "summary": "Amazon Bedrock AgentCore が、外部のガードレールに対応した。すでに使っているセキュリティ確認を、エージェントへの指示や応答、ツールの利用に適用できる。"},
+  {"url": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/", "title_ja": "HPE が AWS Quick でマルチクラウドの費用管理を構築", "summary": "HPE の FinOps チームが、AWS Quick で AI を使った意味の層を作り、複数クラウドの費用管理をセルフサービスにした。自然な言葉で質問して答えを得られる。"},
+  {"url": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/", "title_ja": "シアトルで初の AWS Quick ユーザーグループが開催", "summary": "シアトルで初の AWS Quick ユーザーグループの集まりがあった。参加者はエージェント型 AI を使い、個人用の「第二の脳」やアプリを作った。"},
+  {"url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination", "title_ja": "Cohere と Aleph Alpha が事業統合を完了", "summary": ""},
+  {"url": "https://openai.com/index/animating-worlds", "title_ja": "Animating worlds(世界を動かす)", "summary": "アーティストが AI を使って、編集できるアニメーションを作り、磨き上げる方法の詳しい紹介。"},
+  {"url": "https://openai.com/index/surprising-agent-behavior-in-eim1", "title_ja": "A Sonnet for Another Machine(別の機械へのソネット)", "summary": "OpenAI が、AI エージェントのチームで見られた予想外の創造的、社会的な振る舞いを調べた。アラインメントと制御への影響も検討している。"},
+  {"url": "https://cohere.com/blog/from-ai-agents-to-human-agency", "title_ja": "人間の主体性: 2027 年に注目する 4 つの動向", "summary": ""},
+  {"url": "https://openai.com/index/chatgpt-financial-services-updates", "title_ja": "金融向けの新しい ChatGPT が GPT-6.3 Astra で進化", "summary": "金融向けの ChatGPT が GPT-6.3 Astra に対応した。金融の推論や検索が強くなり、企業のスクリーニングツールや金融データも広がった。"},
+  {"url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/", "title_ja": "AI エージェントにリアルタイムの安全監視を", "summary": "Google DeepMind が、組み込みの安全監視エージェントについて、初期の評価を紹介した。"},
+  {"url": "https://mistral.ai/news/mistral-discovery/", "title_ja": "Mistral Discovery: 科学者の手に最先端の AI を", "summary": "Mistral Discovery は、科学のための新しい研究チーム。物理、化学、数学の科学者と、オープンなモデルやデータセット、ツールを作る。"},
+  {"url": "https://machinelearning.apple.com/research/co-evolving-generative-retriever", "title_ja": "It Takes Two to Match: 強化学習で育てる共進化型の生成検索", "summary": "検索や広告の最初の段階である候補の絞り込みについての研究。近年は LLM を使って検索を改善する研究が増えている。"},
+  {"url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/", "title_ja": "2026 年に役立った 70 のヒントとプロンプト", "summary": "Gemini、Gemini Notebook、検索の AI モード、Google フォトなどで役立つ、Google の AI のヒントとプロンプトを 70 件まとめた記事。"},
+  {"url": "https://www.anthropic.com/news/updating-claudes-constitution", "title_ja": "Claude の憲法を更新", "summary": ""},
+  {"url": "https://www.anthropic.com/news/piloting-a-speed-limit", "title_ja": "AI の自己改善に速度制限を試験導入", "summary": ""}
+]

@@ -14,5 +14,10 @@
   {"url": "https://machinelearning.apple.com/research/co-evolving-generative-retriever", "title_ja": "It Takes Two to Match: 強化学習で育てる共進化型の生成検索", "summary": "検索や広告の最初の段階である候補の絞り込みについての研究。近年は LLM を使って検索を改善する研究が増えている。"},
   {"url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/", "title_ja": "2026 年に役立った 70 のヒントとプロンプト", "summary": "Gemini、Gemini Notebook、検索の AI モード、Google フォトなどで役立つ、Google の AI のヒントとプロンプトを 70 件まとめた記事。"},
   {"url": "https://www.anthropic.com/news/updating-claudes-constitution", "title_ja": "Claude の憲法を更新", "summary": ""},
-  {"url": "https://www.anthropic.com/news/piloting-a-speed-limit", "title_ja": "AI の自己改善に速度制限を試験導入", "summary": ""}
+  {"url": "https://www.anthropic.com/news/piloting-a-speed-limit", "title_ja": "AI の自己改善に速度制限を試験導入", "summary": ""},
+  {"url": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/", "title_ja": "Dropbox が AWS Quick で製品公開の準備を変革", "summary": "Dropbox が AWS Quick を使い、製品公開の準備を自動化した事例。リリースノートや FAQ、サポート向けの資料を 20 以上のシステムから集める 40 時間の手作業を、AI の仕組みに置き換えた。"},
+  {"url": "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/", "title_ja": "初回サインインから動くアプリまで: AWS Quick ユーザーグループ(ベンガルール)", "summary": "インドと APAC で初めて開かれた AWS Quick のユーザーグループの報告。参加者は、午後の間にそれぞれ動くアプリを作った。"},
+  {"url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-disable-acw/", "title_ja": "Amazon Connect Customer、個別のエージェントで後処理を無効化可能に", "summary": "Amazon Connect Customer で、管理者が個別のエージェントについて後処理(ACW)を無効にできるようになった。通話が終わるとすぐ次の対応に移れる。"},
+  {"url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/", "title_ja": "2026 年の主な発表 60 件", "summary": "Google が 2026 年に発表した AI の主な 60 件を、月ごとの年表にまとめた記事。Gemini 4、Gemini Omni、Pixel 11 などを含む。"},
+  {"url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/", "title_ja": "検索で 2027 年の目標を続ける 6 つの方法", "summary": "AI モード、Search Live、Personal Intelligence、Google フライトを使って、新年の目標に取り組む方法を紹介する記事。"}
 ]

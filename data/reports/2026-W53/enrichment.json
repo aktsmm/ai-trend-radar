@@ -3,6 +3,101 @@
  "selected_on": "2026-12-28",
  "selection_policy": "候補 6 件すべてについて、取得できた一次情報(発表ページ・モデルカード・README)の本文を確認できたため掲載。",
  "entities": {
+  "minicpm-o-5-5": {
+   "selection_reason": "model 代表。OpenBMB が、映像と音声を見聞きしながら話し、道具も使える 35B-A3B の MoE モデル MiniCPM-o 5.5 をオープンウェイトで公開した。",
+   "verification_status": "verified",
+   "category": "model",
+   "kind": "model",
+   "display": "OpenBMB MiniCPM-o 5.5",
+   "official_urls": [
+    "https://huggingface.co/openbmb/MiniCPM-o-5_5"
+   ],
+   "checks": [
+    {
+     "mcp_name": "page-capture",
+     "tool": "fetch",
+     "query": "openbmb/MiniCPM-o-5_5 model card",
+     "evidence_urls": [
+      "https://huggingface.co/openbmb/MiniCPM-o-5_5"
+     ],
+     "evidence_published_at": "2026-12-30",
+     "result": "OpenBMB 公式のモデルカードで、35B-A3B の MoE、映像と音声を処理しながら話して道具も使う全二重の設計、Omni-StreamingEval 76.6(発表の数字)、メモリ 42.4 から 7.58 GiB への削減、GGUF や vLLM などでの提供を確認",
+     "retrieved_at": "2026-12-31T06:40:00+09:00"
+    }
+   ]
+  },
+  "gh-coding-agent-1": {
+   "selection_reason": "GitHub 急上昇の 2 件。Web サイトの通信から API クライアントを作るツールと、ボットなしで会議メモを取るローカル優先のメモアプリ。",
+   "verification_status": "partially_verified",
+   "category": "github-trending",
+   "kind": "repo",
+   "display": "GitHub 急上昇: エージェント活用ツール 2 件",
+   "official_urls": [
+    "https://github.com/kalil0321/reverse-api-engineer",
+    "https://github.com/fastrepl/anarlog"
+   ],
+   "checks": [
+    {
+     "mcp_name": "page-capture",
+     "tool": "fetch",
+     "query": "reverse-api-engineer / anarlog README",
+     "evidence_urls": [
+      "https://github.com/kalil0321/reverse-api-engineer",
+      "https://github.com/fastrepl/anarlog"
+     ],
+     "result": "reverse-api-engineer は Web ページの通信を読んで型付きクライアントを書くこと、anarlog はボットなしで会議を文字起こしし、ローカルの SQLite にメモを保存することを README で確認",
+     "retrieved_at": "2026-12-31T06:40:00+09:00"
+    }
+   ]
+  },
+  "gh-coding-agent-2": {
+   "selection_reason": "GitHub 急上昇の 2 件。株などの調査を任せるトレーディングエージェントと、WiFi の電波で在室や呼吸を検知する基盤。",
+   "verification_status": "partially_verified",
+   "category": "github-trending",
+   "kind": "repo",
+   "display": "GitHub 急上昇: 分析・センシング 2 件",
+   "official_urls": [
+    "https://github.com/HKUDS/Vibe-Trading",
+    "https://github.com/ruvnet/RuView"
+   ],
+   "checks": [
+    {
+     "mcp_name": "page-capture",
+     "tool": "fetch",
+     "query": "Vibe-Trading / RuView README",
+     "evidence_urls": [
+      "https://github.com/HKUDS/Vibe-Trading",
+      "https://github.com/ruvnet/RuView"
+     ],
+     "result": "Vibe-Trading は取引や投資の調査を任せるエージェント、RuView は ESP32 で取る WiFi の電波(CSI)から在室や呼吸などを推定する基盤であることを README で確認",
+     "retrieved_at": "2026-12-31T06:40:00+09:00"
+    }
+   ]
+  },
+  "gh-tools-1": {
+   "selection_reason": "GitHub 急上昇の 2 件。端末内で動く音声の作成・文字起こしツールと、NVIDIA の LLM 脆弱性スキャナ。",
+   "verification_status": "partially_verified",
+   "category": "github-trending",
+   "kind": "repo",
+   "display": "GitHub 急上昇: 音声ツールと LLM 検査 2 件",
+   "official_urls": [
+    "https://github.com/debpalash/VoiceStudio",
+    "https://github.com/NVIDIA/garak"
+   ],
+   "checks": [
+    {
+     "mcp_name": "page-capture",
+     "tool": "fetch",
+     "query": "VoiceStudio / garak README",
+     "evidence_urls": [
+      "https://github.com/debpalash/VoiceStudio",
+      "https://github.com/NVIDIA/garak"
+     ],
+     "result": "VoiceStudio は端末内で動く音声クローン・吹き替え・文字起こしのアプリ、garak は LLM アプリの弱点を 190 以上のプローブで調べるスキャナであることを README で確認",
+     "retrieved_at": "2026-12-31T06:40:00+09:00"
+    }
+   ]
+  },
   "gpt-6-2-cyber": {
    "selection_reason": "model 代表。OpenAI がサイバーセキュリティ向けの最上位モデル GPT-6.2 Cyber を、審査を通った防御側の顧客に提供開始した。",
    "verification_status": "verified",
@@ -152,6 +247,13 @@
   }
  },
  "url_checks": {
+  "https://huggingface.co/openbmb/MiniCPM-o-5_5": {"status": 200, "checked_at": "2026-12-30T21:38:40+00:00"},
+  "https://github.com/kalil0321/reverse-api-engineer": {"status": 200, "checked_at": "2026-12-30T21:38:41+00:00"},
+  "https://github.com/fastrepl/anarlog": {"status": 200, "checked_at": "2026-12-30T21:38:41+00:00"},
+  "https://github.com/HKUDS/Vibe-Trading": {"status": 200, "checked_at": "2026-12-30T21:38:41+00:00"},
+  "https://github.com/ruvnet/RuView": {"status": 200, "checked_at": "2026-12-30T21:38:41+00:00"},
+  "https://github.com/debpalash/VoiceStudio": {"status": 200, "checked_at": "2026-12-30T21:38:41+00:00"},
+  "https://github.com/NVIDIA/garak": {"status": 200, "checked_at": "2026-12-30T21:38:41+00:00"},
   "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-cyber-6-2-amazon-bedrock/": {
    "status": 200,
    "checked_at": "2026-12-27T21:19:04.703023+00:00"

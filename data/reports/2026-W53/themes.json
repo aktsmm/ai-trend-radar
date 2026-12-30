@@ -21,6 +21,27 @@
     ]
   },
   {
+    "id": "run-on-your-own-device",
+    "title": "手元の端末で動かす流れ",
+    "confidence": "medium",
+    "summary": "MiniCPM-o 5.5、anarlog、VoiceStudio は、クラウドに頼らず手元の端末で動かせる点を打ち出している。",
+    "background": [
+      "モデル、会議メモ、音声作成と分野は違うが、どれも端末内で処理する設計を前面に出している。",
+      "データを外に出したくない需要や、端末の性能向上が背景にあるのかもしれない(見立て)。"
+    ],
+    "entities": ["minicpm-o-5-5", "gh-coding-agent-1", "gh-tools-1"],
+    "signals": [
+      {"entity": "minicpm-o-5-5", "note": "メモリは 42.4 から 7.58 GiB に減ったという(発表の数字)"},
+      {"entity": "gh-coding-agent-1", "note": "anarlog はメモを端末内の SQLite に残し、文字起こしも端末内で行える"},
+      {"entity": "gh-tools-1", "note": "VoiceStudio は声のクローンや文字起こしを端末内で行う"}
+    ],
+    "refs": [
+      "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+      "https://github.com/fastrepl/anarlog",
+      "https://github.com/debpalash/VoiceStudio"
+    ]
+  },
+  {
     "id": "faster-cheaper-inference",
     "title": "少ない計算で動かす工夫",
     "confidence": "low",

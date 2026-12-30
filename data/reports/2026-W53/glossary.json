@@ -22,5 +22,21 @@
     "explain": "大きなモデルの代わりに、続く語を先に何個か推測する小さなモデル。大きなモデルが推測をまとめて検証することで、出力を変えずに生成を速められる。",
     "entity": "lfm3",
     "ref": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+  },
+  {
+    "term": "全二重",
+    "kind": "仕組み",
+    "short": "聞きながら同時に話せる会話の方式",
+    "explain": "相手の話を聞きながら、同時に自分も話せる通信の方式。AI では、話の途中で割り込んでも反応できる自然な音声会話につながる。順番に話す方式より応答が速く感じられる。",
+    "entity": "minicpm-o-5-5",
+    "ref": "https://huggingface.co/openbmb/MiniCPM-o-5_5"
+  },
+  {
+    "term": "プロンプトインジェクション",
+    "kind": "基礎",
+    "short": "入力で AI に意図しない動作をさせる攻撃",
+    "explain": "AI への入力に紛れ込ませた指示で、本来の指示を上書きし、意図しない動作や情報の漏えいを起こさせる攻撃。AI を組み込んだアプリで特に注意が必要になる。",
+    "entity": "gh-tools-1",
+    "ref": "https://github.com/NVIDIA/garak"
   }
 ]

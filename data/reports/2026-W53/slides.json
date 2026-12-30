@@ -97,5 +97,70 @@
       ],
       "official_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
     }
+  ],
+  "minicpm-o-5-5": [
+    {
+      "title": "MiniCPM-o 5.5、話しながら道具を使う",
+      "diagram_type": "infographic",
+      "icon": "chip",
+      "stat": {"value": "35B-A3B", "label": "MoE 構造(全体 35B、稼働は A3B)"},
+      "steps": ["Hugging Face で入手", "形式を選ぶ", "サーバーで動かす"],
+      "points": [
+        {"h": "何が起きた", "t": "映像と音声を扱うモデルがオープンウェイトで公開された"},
+        {"h": "何が変わる", "t": "話しながら道具を動かす音声エージェントを作れる"},
+        {"h": "嬉しいこと", "t": "GGUF や INT4 など、環境に合う形式を選べる"},
+        {"h": "注意", "t": "成績は OpenBMB 自身の発表で、第三者の検証ではない"}
+      ],
+      "official_url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+      "source_date": "2026-12-30"
+    }
+  ],
+  "gh-coding-agent-1": [
+    {
+      "title": "API 生成と会議メモの 2 件",
+      "diagram_type": "infographic",
+      "icon": "terminal",
+      "stat": {"value": "6,164", "label": "今週の増加スター(GitHub Trending)・reverse-api-engineer"},
+      "steps": ["ツールを入れる", "エージェントを選ぶ", "依頼して確認"],
+      "points": [
+        {"h": "API 生成", "t": "Web の通信を読み、型付きの API クライアントを作る"},
+        {"h": "anarlog", "t": "ボットなしで会議を文字起こしし、端末内にメモを残す"},
+        {"h": "違い", "t": "前者は開発の自動化、後者は会議の記録が役割"},
+        {"h": "注意", "t": "スターは注目度で、品質や安全性の保証ではない"}
+      ],
+      "official_url": "https://github.com/kalil0321/reverse-api-engineer"
+    }
+  ],
+  "gh-coding-agent-2": [
+    {
+      "title": "投資の調査と WiFi 見守りの 2 件",
+      "diagram_type": "infographic",
+      "icon": "spark",
+      "stat": {"value": "3,586", "label": "今週の増加スター(GitHub Trending)・Vibe-Trading"},
+      "steps": ["README を読む", "必要な環境を整える", "小さく試す"],
+      "points": [
+        {"h": "投資調査", "t": "取引や投資の調査を任せるエージェント"},
+        {"h": "RuView", "t": "WiFi の電波から在室や呼吸を推定する。カメラは使わない"},
+        {"h": "違い", "t": "前者は金融の調査、後者は専用センサーを使う見守り"},
+        {"h": "注意", "t": "スターは注目度で、品質や安全性の保証ではない"}
+      ],
+      "official_url": "https://github.com/HKUDS/Vibe-Trading"
+    }
+  ],
+  "gh-tools-1": [
+    {
+      "title": "音声スタジオと LLM 検査の 2 件",
+      "diagram_type": "infographic",
+      "icon": "shield",
+      "stat": {"value": "5,950", "label": "今週の増加スター(GitHub Trending)・VoiceStudio"},
+      "steps": ["README を読む", "導入する", "手元で試す"],
+      "points": [
+        {"h": "音声", "t": "声のクローンや吹き替え、文字起こしを端末内で行う"},
+        {"h": "garak", "t": "LLM アプリの弱点を 190 以上のプローブで調べる"},
+        {"h": "違い", "t": "前者は音声を作る道具、後者は AI を検査する道具"},
+        {"h": "注意", "t": "スターは注目度で、品質や安全性の保証ではない"}
+      ],
+      "official_url": "https://github.com/debpalash/VoiceStudio"
+    }
   ]
 }

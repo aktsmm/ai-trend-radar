@@ -1902,7 +1902,7 @@
    "url_checks": {
     "https://huggingface.co/tencent/Hy4.1-flash-INT4": {
      "status": 200,
-     "checked_at": "2026-12-27T21:19:04.703023+00:00"
+     "checked_at": "2026-12-30T22:24:10.749202+00:00"
     }
    },
    "jp_reactions": [],
@@ -2956,12 +2956,46 @@
     }
    ],
    "official_urls": [
-    "https://huggingface.co/openbmb/MiniCPM-o-5_5",
-    "https://huggingface.co/openbmb/MiniCPM-o-5_5-gguf"
+    "https://huggingface.co/openbmb/MiniCPM-o-5_5"
    ],
-   "official_verified": false,
+   "official_verified": true,
    "summary": "openbmb/MiniCPM-o-5_5。2ソースで言及(代表: 「openbmb/MiniCPM-o-5_5」)",
-   "slides": [],
+   "slides": [
+    {
+     "title": "MiniCPM-o 5.5、話しながら道具を使う",
+     "diagram_type": "infographic",
+     "icon": "chip",
+     "stat": {
+      "value": "35B-A3B",
+      "label": "MoE 構造(全体 35B、稼働は A3B)"
+     },
+     "steps": [
+      "Hugging Face で入手",
+      "形式を選ぶ",
+      "サーバーで動かす"
+     ],
+     "points": [
+      {
+       "h": "何が起きた",
+       "t": "映像と音声を扱うモデルがオープンウェイトで公開された"
+      },
+      {
+       "h": "何が変わる",
+       "t": "話しながら道具を動かす音声エージェントを作れる"
+      },
+      {
+       "h": "嬉しいこと",
+       "t": "GGUF や INT4 など、環境に合う形式を選べる"
+      },
+      {
+       "h": "注意",
+       "t": "成績は OpenBMB 自身の発表で、第三者の検証ではない"
+      }
+     ],
+     "official_url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+     "source_date": "2026-12-30"
+    }
+   ],
    "score_breakdown": {
     "hf_models": 0.97,
     "bluesky": 0.0
@@ -2981,12 +3015,129 @@
    "resolved_repo": null,
    "trend_label": "rising",
    "x_posts": [],
-   "display": "MiniCPM-o-5-5",
+   "display": "OpenBMB MiniCPM-o 5.5",
    "verification": {
-    "status": "unverified",
-    "checks": []
+    "status": "verified",
+    "checks": [
+     {
+      "mcp_name": "page-capture",
+      "tool": "fetch",
+      "query": "openbmb/MiniCPM-o-5_5 model card",
+      "evidence_urls": [
+       "https://huggingface.co/openbmb/MiniCPM-o-5_5"
+      ],
+      "evidence_published_at": "2026-12-30",
+      "result": "OpenBMB 公式のモデルカードで、35B-A3B の MoE、映像と音声を処理しながら話して道具も使う全二重の設計、Omni-StreamingEval 76.6(発表の数字)、メモリ 42.4 から 7.58 GiB への削減、GGUF や vLLM などでの提供を確認",
+      "retrieved_at": "2026-12-31T06:40:00+09:00"
+     }
+    ],
+    "selection_reason": "model 代表。OpenBMB が、映像と音声を見聞きしながら話し、道具も使える 35B-A3B の MoE モデル MiniCPM-o 5.5 をオープンウェイトで公開した。"
    },
-   "jp_reactions": []
+   "jp_reactions": [],
+   "url_checks": {
+    "https://huggingface.co/openbmb/MiniCPM-o-5_5": {
+     "status": 200,
+     "checked_at": "2026-12-30T22:24:10.749202+00:00"
+    }
+   },
+   "digest": {
+    "summary": [
+     "OpenBMB が MiniCPM-o 5.5 をオープンウェイトで公開した。35B-A3B の MoE 構造で、映像と音声を受け取り続けながら、話す・考える・道具を使うを同時に進められると説明している。",
+     "話している途中で割り込まれても、道具の実行を続けながら会話を調整できる。外部のコーディングエージェントに作業を任せる CPM-o Desktop も用意されている。",
+     "端末向けの最適化で、メモリは 42.4 から 7.58 GiB に減ったという(発表の数字)。GGUF、GPTQ、AWQ、INT4 などの形式も公開されている。"
+    ],
+    "why_trending": "見て、聞いて、話しながら道具も使えるオープンなモデルで、端末でも動かせる点が注目された。",
+    "what_changes": [
+     "話しながら道具を動かす音声エージェントを、オープンなモデルで作れる",
+     "割り込みにも反応する、自然なやり取りを試せる"
+    ],
+    "benefits": [
+     "GGUF など複数の形式があり、環境に合わせて選べる",
+     "vLLM や llama.cpp など既存の推論エンジンで動かせる"
+    ],
+    "caveats": [
+     "評価の数字は OpenBMB 自身の発表で、第三者の検証ではない",
+     "llama.cpp では全二重は使えず、テキストと画像のみの場合がある",
+     "ライセンスと必要な GPU は、モデルカードで確認する"
+    ],
+    "audience": "音声や映像で操作するエージェントを試したい開発者"
+   },
+   "deck": {
+    "overview": {
+     "takeaway": "MiniCPM-o 5.5 は、見て聞いて話しながら道具も使える、オープンウェイトのモデル。",
+     "stat": {
+      "value": "35B-A3B",
+      "label": "MoE 構造"
+     },
+     "steps": [
+      "モデルを入手",
+      "形式を選ぶ",
+      "サーバーで動かす"
+     ],
+     "changes": [
+      "話しながら道具を実行できると説明",
+      "端末向けにメモリを削減したと説明"
+     ],
+     "facts": [
+      {
+       "k": "提供元",
+       "v": "OpenBMB"
+      },
+      {
+       "k": "構造",
+       "v": "35B-A3B の MoE"
+      },
+      {
+       "k": "形式",
+       "v": "BF16、GGUF、INT4 など"
+      },
+      {
+       "k": "メモリ",
+       "v": "42.4 → 7.58 GiB(発表)"
+      }
+     ],
+     "refs": [
+      "s1"
+     ]
+    },
+    "impact": {
+     "audience": "音声や映像で操作するエージェントを試したい開発者",
+     "benefits": [
+      "割り込みに反応する、自然なやり取りを作れる",
+      "vLLM や llama.cpp など既存の環境で動かせる"
+     ],
+     "how_to": [
+      "モデルカードの Quick Start を開く",
+      "Realtime Server で全二重の会話を試す"
+     ],
+     "caveats": [
+      "成績は OpenBMB 自身の発表(発表の数字)",
+      "llama.cpp では全二重が使えない場合がある"
+     ],
+     "terms": [
+      {
+       "t": "全二重",
+       "d": "聞きながら同時に話せる、電話のようなやり取りの方式"
+      },
+      {
+       "t": "MoE",
+       "d": "入力ごとに一部の専門家だけを使うモデル構造"
+      }
+     ],
+     "refs": [
+      "s1"
+     ]
+    },
+    "sources": [
+     {
+      "id": "s1",
+      "title": "openbmb/MiniCPM-o-5_5",
+      "publisher": "Hugging Face",
+      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+      "date": "2026-12-30"
+     }
+    ]
+   }
   },
   {
    "rank": 19,
@@ -3290,7 +3441,7 @@
    "url_checks": {
     "https://github.com/stablyai/orca": {
      "status": 200,
-     "checked_at": "2026-12-27T21:19:04.703023+00:00"
+     "checked_at": "2026-12-30T22:24:10.749202+00:00"
     }
    },
    "jp_reactions": [],
@@ -3520,7 +3671,7 @@
    "url_checks": {
     "https://github.com/Leonxlnx/cinetic": {
      "status": 200,
-     "checked_at": "2026-12-27T21:19:04.703023+00:00"
+     "checked_at": "2026-12-30T22:24:10.749202+00:00"
     }
    },
    "jp_reactions": [],
@@ -3750,7 +3901,7 @@
    "url_checks": {
     "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill": {
      "status": 200,
-     "checked_at": "2026-12-27T21:19:04.703023+00:00"
+     "checked_at": "2026-12-30T22:24:10.749202+00:00"
     }
    },
    "jp_reactions": [],
@@ -3918,12 +4069,45 @@
    ],
    "official_urls": [
     "https://github.com/kalil0321/reverse-api-engineer",
-    "https://github.com/fastrepl/anarlog",
-    "https://github.com/openhackai/OpenHack"
+    "https://github.com/fastrepl/anarlog"
    ],
-   "official_verified": false,
+   "official_verified": true,
    "summary": "GitHub 急上昇(週間): kalil0321/reverse-api-engineer(+6,164★): Reverse engineer any website into a typed API client. Works  / fastrepl/anarlog(+3,827★): Open-source, local-first AI notepad for private meetings. Bo / openhackai/OpenHack(+3,738★): The #1 Open Source Pentest Harness",
-   "slides": [],
+   "slides": [
+    {
+     "title": "API 生成と会議メモの 2 件",
+     "diagram_type": "infographic",
+     "icon": "terminal",
+     "stat": {
+      "value": "6,164",
+      "label": "今週の増加スター(GitHub Trending)・reverse-api-engineer"
+     },
+     "steps": [
+      "ツールを入れる",
+      "エージェントを選ぶ",
+      "依頼して確認"
+     ],
+     "points": [
+      {
+       "h": "API 生成",
+       "t": "Web の通信を読み、型付きの API クライアントを作る"
+      },
+      {
+       "h": "anarlog",
+       "t": "ボットなしで会議を文字起こしし、端末内にメモを残す"
+      },
+      {
+       "h": "違い",
+       "t": "前者は開発の自動化、後者は会議の記録が役割"
+      },
+      {
+       "h": "注意",
+       "t": "スターは注目度で、品質や安全性の保証ではない"
+      }
+     ],
+     "official_url": "https://github.com/kalil0321/reverse-api-engineer"
+    }
+   ],
    "score_breakdown": {
     "github_trending": 13729.0
    },
@@ -3966,12 +4150,140 @@
      "language": "TypeScript"
     }
    ],
-   "display": "コーディング支援・エージェント 3件(GitHub 急上昇)",
+   "display": "GitHub 急上昇: エージェント活用ツール 2 件",
    "verification": {
-    "status": "unverified",
-    "checks": []
+    "status": "partially_verified",
+    "checks": [
+     {
+      "mcp_name": "page-capture",
+      "tool": "fetch",
+      "query": "reverse-api-engineer / anarlog README",
+      "evidence_urls": [
+       "https://github.com/kalil0321/reverse-api-engineer",
+       "https://github.com/fastrepl/anarlog"
+      ],
+      "result": "reverse-api-engineer は Web ページの通信を読んで型付きクライアントを書くこと、anarlog はボットなしで会議を文字起こしし、ローカルの SQLite にメモを保存することを README で確認",
+      "retrieved_at": "2026-12-31T06:40:00+09:00"
+     }
+    ],
+    "selection_reason": "GitHub 急上昇の 2 件。Web サイトの通信から API クライアントを作るツールと、ボットなしで会議メモを取るローカル優先のメモアプリ。"
    },
-   "jp_reactions": []
+   "jp_reactions": [],
+   "url_checks": {
+    "https://github.com/kalil0321/reverse-api-engineer": {
+     "status": 200,
+     "checked_at": "2026-12-30T22:24:10.749202+00:00"
+    },
+    "https://github.com/fastrepl/anarlog": {
+     "status": 200,
+     "checked_at": "2026-12-30T22:24:10.749202+00:00"
+    }
+   },
+   "digest": {
+    "summary": [
+     "reverse-api-engineer は、API のない Web サイトを、通信の中身から型付きの API クライアントにするツール。Claude Code や Codex など手持ちのエージェントと使え、MIT ライセンス。",
+     "anarlog は、会議にボットを参加させずに文字起こしとメモを作る、オープンソースの AI メモアプリ。メモは端末内の SQLite に残り、文字起こしも端末内で行える。",
+     "前者は開発者向けの自動化、後者は会議の記録が役割。どちらも手元の環境で動かす点が共通している。"
+    ],
+    "why_trending": "手持ちのエージェントと使える道具と、データを手元に置けるメモアプリが、今週そろって注目された。",
+    "what_changes": [
+     "API のないサイトでも、型付きのクライアントを作らせやすくなる",
+     "会議にボットを入れず、メモを端末に残せる"
+    ],
+    "benefits": [
+     "reverse-api-engineer は、認識できた認証情報をモデルから隠す設定が標準",
+     "anarlog は macOS、Windows、Linux 向けに配布されている"
+    ],
+    "caveats": [
+     "スターは注目度で、品質や安全性の保証ではない",
+     "対象サイトの利用規約を確認する。許可のない自動化は避ける",
+     "anarlog の Windows と Linux 版はベータ、端末内の文字起こしは対応する Mac が必要"
+    ],
+    "audience": "Web の自動化を試す開発者と、会議の記録を手元に置きたい人"
+   },
+   "deck": {
+    "overview": {
+     "takeaway": "Web の通信から API クライアントを作るツールと、ボットなしの会議メモアプリの 2 件。",
+     "stat": {
+      "value": "6,164",
+      "label": "今週の増加スター(reverse-api-engineer)"
+     },
+     "steps": [
+      "README を読む",
+      "ツールを入れる",
+      "手元で試す"
+     ],
+     "changes": [
+      "API のないサイトからクライアントを作れる",
+      "会議の記録を端末内に残せる"
+     ],
+     "facts": [
+      {
+       "k": "API 生成",
+       "v": "MIT・Python"
+      },
+      {
+       "k": "anarlog",
+       "v": "Rust・Granola の代替"
+      },
+      {
+       "k": "共通点",
+       "v": "手元の環境で動かす"
+      },
+      {
+       "k": "anarlog 対応",
+       "v": "macOS、Win/Linux はベータ"
+      }
+     ],
+     "refs": [
+      "s1",
+      "s2"
+     ]
+    },
+    "impact": {
+     "audience": "Web の自動化を試す開発者と、会議の記録を手元に置きたい人",
+     "benefits": [
+      "認証情報をモデルから隠す設定が標準(reverse-api)",
+      "メモが端末内の SQLite に残る(anarlog)"
+     ],
+     "how_to": [
+      "uv tool install reverse-api-engineer で入れる",
+      "brew install --cask anarlog で入れる"
+     ],
+     "caveats": [
+      "スターは注目度で、品質や安全性の保証ではない",
+      "対象サイトの利用規約を確認する"
+     ],
+     "terms": [
+      {
+       "t": "SQLite",
+       "d": "1 つのファイルで使える、軽いデータベース"
+      },
+      {
+       "t": "API",
+       "d": "ソフト同士が機能をやり取りするための窓口"
+      }
+     ],
+     "refs": [
+      "s1",
+      "s2"
+     ]
+    },
+    "sources": [
+     {
+      "id": "s1",
+      "title": "kalil0321/reverse-api-engineer",
+      "publisher": "GitHub",
+      "url": "https://github.com/kalil0321/reverse-api-engineer"
+     },
+     {
+      "id": "s2",
+      "title": "fastrepl/anarlog",
+      "publisher": "GitHub",
+      "url": "https://github.com/fastrepl/anarlog"
+     }
+    ]
+   }
   },
   {
    "rank": 25,
@@ -4029,9 +4341,43 @@
     "https://github.com/debpalash/VoiceStudio",
     "https://github.com/NVIDIA/garak"
    ],
-   "official_verified": false,
+   "official_verified": true,
    "summary": "GitHub 急上昇(週間): debpalash/VoiceStudio(+5,950★): VoiceStudio is the open-source, fully-local ElevenLabs alter / NVIDIA/garak(+2,811★): the LLM vulnerability scanner",
-   "slides": [],
+   "slides": [
+    {
+     "title": "音声スタジオと LLM 検査の 2 件",
+     "diagram_type": "infographic",
+     "icon": "shield",
+     "stat": {
+      "value": "5,950",
+      "label": "今週の増加スター(GitHub Trending)・VoiceStudio"
+     },
+     "steps": [
+      "README を読む",
+      "導入する",
+      "手元で試す"
+     ],
+     "points": [
+      {
+       "h": "音声",
+       "t": "声のクローンや吹き替え、文字起こしを端末内で行う"
+      },
+      {
+       "h": "garak",
+       "t": "LLM アプリの弱点を 190 以上のプローブで調べる"
+      },
+      {
+       "h": "違い",
+       "t": "前者は音声を作る道具、後者は AI を検査する道具"
+      },
+      {
+       "h": "注意",
+       "t": "スターは注目度で、品質や安全性の保証ではない"
+      }
+     ],
+     "official_url": "https://github.com/debpalash/VoiceStudio"
+    }
+   ],
    "score_breakdown": {
     "github_trending": 8761.0
    },
@@ -4066,12 +4412,140 @@
      "language": "Python"
     }
    ],
-   "display": "その他のツール 2件(GitHub 急上昇)",
+   "display": "GitHub 急上昇: 音声ツールと LLM 検査 2 件",
    "verification": {
-    "status": "unverified",
-    "checks": []
+    "status": "partially_verified",
+    "checks": [
+     {
+      "mcp_name": "page-capture",
+      "tool": "fetch",
+      "query": "VoiceStudio / garak README",
+      "evidence_urls": [
+       "https://github.com/debpalash/VoiceStudio",
+       "https://github.com/NVIDIA/garak"
+      ],
+      "result": "VoiceStudio は端末内で動く音声クローン・吹き替え・文字起こしのアプリ、garak は LLM アプリの弱点を 190 以上のプローブで調べるスキャナであることを README で確認",
+      "retrieved_at": "2026-12-31T06:40:00+09:00"
+     }
+    ],
+    "selection_reason": "GitHub 急上昇の 2 件。端末内で動く音声の作成・文字起こしツールと、NVIDIA の LLM 脆弱性スキャナ。"
    },
-   "jp_reactions": []
+   "jp_reactions": [],
+   "url_checks": {
+    "https://github.com/debpalash/VoiceStudio": {
+     "status": 200,
+     "checked_at": "2026-12-30T22:24:10.749202+00:00"
+    },
+    "https://github.com/NVIDIA/garak": {
+     "status": 200,
+     "checked_at": "2026-12-30T22:24:10.749202+00:00"
+    }
+   },
+   "digest": {
+    "summary": [
+     "VoiceStudio は、声のクローン、声の設計、動画の吹き替え、文字起こしなどを端末内で行える、オープンソースの音声スタジオ。646 言語に対応すると説明している。",
+     "garak は NVIDIA が公開する LLM の脆弱性スキャナ。プロンプトインジェクションや情報漏えいなど 190 以上のプローブで、LLM を使うアプリの弱点を調べる。",
+     "前者は音声を作る道具、後者は AI アプリを検査する道具という違いがある。"
+    ],
+    "why_trending": "端末内で動く音声ツールと、AI アプリの安全確認の道具が、今週そろって注目された。",
+    "what_changes": [
+     "クラウドに頼らず、音声の作成や文字起こしを手元で試せる",
+     "自分の AI アプリの弱点を、公開前に自動で調べやすくなる"
+    ],
+    "benefits": [
+     "VoiceStudio の基本機能は無料で、自分の機器で動く",
+     "garak はローカルモデルや各社の API など多くの対象に使える"
+    ],
+    "caveats": [
+     "スターは注目度で、品質や安全性の保証ではない",
+     "声のクローンは本人の同意が前提。既定の音声モデルは非商用の条件があり、ライセンスの確認が要る",
+     "garak は、自分に権限のある対象だけに使う"
+    ],
+    "audience": "音声制作を手元で試したい人と、AI アプリの安全性を確認する開発者"
+   },
+   "deck": {
+    "overview": {
+     "takeaway": "端末内で動く音声スタジオと、NVIDIA の LLM 脆弱性スキャナの 2 件。",
+     "stat": {
+      "value": "5,950",
+      "label": "今週の増加スター(VoiceStudio)"
+     },
+     "steps": [
+      "README を読む",
+      "導入する",
+      "手元で試す"
+     ],
+     "changes": [
+      "音声の作成を手元で試せる",
+      "AI アプリの弱点を自動で調べやすい"
+     ],
+     "facts": [
+      {
+       "k": "音声",
+       "v": "AGPL-3.0・646 言語"
+      },
+      {
+       "k": "garak",
+       "v": "Apache-2.0・NVIDIA"
+      },
+      {
+       "k": "garak 規模",
+       "v": "190 以上のプローブ"
+      },
+      {
+       "k": "言語",
+       "v": "どちらも Python"
+      }
+     ],
+     "refs": [
+      "s1",
+      "s2"
+     ]
+    },
+    "impact": {
+     "audience": "音声制作を手元で試したい人と、AI アプリの安全性を確認する開発者",
+     "benefits": [
+      "VoiceStudio の基本機能は無料で端末内で動く",
+      "garak はローカルモデルや各社の API に使える"
+     ],
+     "how_to": [
+      "VoiceStudio の Get started を読む",
+      "garak の user guide を読んで検査を始める"
+     ],
+     "caveats": [
+      "スターは注目度で、品質や安全性の保証ではない",
+      "声のクローンは同意が前提。garak は権限のある対象だけに使う"
+     ],
+     "terms": [
+      {
+       "t": "プローブ",
+       "d": "AI の弱点を探るために送る、試験用の入力"
+      },
+      {
+       "t": "声のクローン",
+       "d": "参考の録音から、似た声で話す音声を作ること"
+      }
+     ],
+     "refs": [
+      "s1",
+      "s2"
+     ]
+    },
+    "sources": [
+     {
+      "id": "s1",
+      "title": "debpalash/VoiceStudio",
+      "publisher": "GitHub",
+      "url": "https://github.com/debpalash/VoiceStudio"
+     },
+     {
+      "id": "s2",
+      "title": "NVIDIA/garak",
+      "publisher": "GitHub",
+      "url": "https://github.com/NVIDIA/garak"
+     }
+    ]
+   }
   },
   {
    "rank": 26,
@@ -4130,9 +4604,43 @@
     "https://github.com/HKUDS/Vibe-Trading",
     "https://github.com/ruvnet/RuView"
    ],
-   "official_verified": false,
+   "official_verified": true,
    "summary": "GitHub 急上昇(週間): HKUDS/Vibe-Trading(+3,586★): \"Vibe-Trading: Your Personal Trading Agent\" / ruvnet/RuView(+2,857★): π RuView turns commodity WiFi signals into real-time spatial",
-   "slides": [],
+   "slides": [
+    {
+     "title": "投資の調査と WiFi 見守りの 2 件",
+     "diagram_type": "infographic",
+     "icon": "spark",
+     "stat": {
+      "value": "3,586",
+      "label": "今週の増加スター(GitHub Trending)・Vibe-Trading"
+     },
+     "steps": [
+      "README を読む",
+      "必要な環境を整える",
+      "小さく試す"
+     ],
+     "points": [
+      {
+       "h": "投資調査",
+       "t": "取引や投資の調査を任せるエージェント"
+      },
+      {
+       "h": "RuView",
+       "t": "WiFi の電波から在室や呼吸を推定する。カメラは使わない"
+      },
+      {
+       "h": "違い",
+       "t": "前者は金融の調査、後者は専用センサーを使う見守り"
+      },
+      {
+       "h": "注意",
+       "t": "スターは注目度で、品質や安全性の保証ではない"
+      }
+     ],
+     "official_url": "https://github.com/HKUDS/Vibe-Trading"
+    }
+   ],
    "score_breakdown": {
     "github_trending": 6443.0
    },
@@ -4167,12 +4675,140 @@
      "language": "Rust"
     }
    ],
-   "display": "コーディング支援・エージェント 2件(GitHub 急上昇)",
+   "display": "GitHub 急上昇: 分析・センシング 2 件",
    "verification": {
-    "status": "unverified",
-    "checks": []
+    "status": "partially_verified",
+    "checks": [
+     {
+      "mcp_name": "page-capture",
+      "tool": "fetch",
+      "query": "Vibe-Trading / RuView README",
+      "evidence_urls": [
+       "https://github.com/HKUDS/Vibe-Trading",
+       "https://github.com/ruvnet/RuView"
+      ],
+      "result": "Vibe-Trading は取引や投資の調査を任せるエージェント、RuView は ESP32 で取る WiFi の電波(CSI)から在室や呼吸などを推定する基盤であることを README で確認",
+      "retrieved_at": "2026-12-31T06:40:00+09:00"
+     }
+    ],
+    "selection_reason": "GitHub 急上昇の 2 件。株などの調査を任せるトレーディングエージェントと、WiFi の電波で在室や呼吸を検知する基盤。"
    },
-   "jp_reactions": []
+   "jp_reactions": [],
+   "url_checks": {
+    "https://github.com/HKUDS/Vibe-Trading": {
+     "status": 200,
+     "checked_at": "2026-12-30T22:24:10.749202+00:00"
+    },
+    "https://github.com/ruvnet/RuView": {
+     "status": 200,
+     "checked_at": "2026-12-30T22:24:10.749202+00:00"
+    }
+   },
+   "digest": {
+    "summary": [
+     "Vibe-Trading は、取引や投資の調査を任せるエージェント。デスクトップで始めた調査を、スマホで続ける機能も README で紹介されている。",
+     "RuView は、安価な ESP32 センサーで取った WiFi の電波の乱れから、在室、呼吸や心拍、動きを推定する基盤。カメラは使わない。",
+     "前者は金融の調査、後者は電波による見守りと、分野は大きく違う。どちらも AI で専門的な分析を身近にする試み。"
+    ],
+    "why_trending": "金融の調査と、カメラなしの在室検知という、用途のはっきりした AI ツールが同時に注目された。",
+    "what_changes": [
+     "運用や損益の疑問を、対話で調べられる",
+     "カメラなしで部屋の在室や動きを把握できる"
+    ],
+    "benefits": [
+     "Vibe-Trading は、設定した複数のデータ源を確認しながら調査できる",
+     "RuView は Home Assistant などのスマートホームと連携できる"
+    ],
+    "caveats": [
+     "スターは注目度で、品質や安全性の保証ではない",
+     "Vibe-Trading のスマホ連携は取引の操作も含む全権限になるため、信頼できる端末だけ接続する",
+     "RuView は専用のセンサーが必要で、見守りの用途ではプライバシーの配慮が要る"
+    ],
+    "audience": "投資の調査を効率化したい人と、スマートホームで在室検知を試す人"
+   },
+   "deck": {
+    "overview": {
+     "takeaway": "投資調査のエージェントと、WiFi の電波で在室を検知する基盤の 2 件。",
+     "stat": {
+      "value": "3,586",
+      "label": "今週の増加スター(Vibe-Trading)"
+     },
+     "steps": [
+      "README を読む",
+      "環境を整える",
+      "小さく試す"
+     ],
+     "changes": [
+      "投資の疑問を対話で調べられる",
+      "カメラなしで在室や動きを把握できる"
+     ],
+     "facts": [
+      {
+       "k": "投資調査",
+       "v": "Python・調査エージェント"
+      },
+      {
+       "k": "RuView",
+       "v": "Rust・WiFi センシング"
+      },
+      {
+       "k": "RuView 要件",
+       "v": "ESP32 センサー"
+      },
+      {
+       "k": "連携",
+       "v": "Home Assistant など"
+      }
+     ],
+     "refs": [
+      "s1",
+      "s2"
+     ]
+    },
+    "impact": {
+     "audience": "投資の調査を効率化したい人と、在室検知を試す人",
+     "benefits": [
+      "デスクトップの調査をスマホで続けられる(Vibe-Trading)",
+      "スマートホームと連携できる(RuView)"
+     ],
+     "how_to": [
+      "Vibe-Trading の Quick Start を読む",
+      "RuView の user-guide から始める"
+     ],
+     "caveats": [
+      "スターは注目度で、品質や安全性の保証ではない",
+      "スマホ連携は取引の操作も含む。信頼できる端末だけ接続する"
+     ],
+     "terms": [
+      {
+       "t": "CSI",
+       "d": "WiFi の電波が届いたときの状態を示す測定値"
+      },
+      {
+       "t": "エージェント",
+       "d": "道具を使って作業を進める AI"
+      }
+     ],
+     "refs": [
+      "s1",
+      "s2"
+     ]
+    },
+    "sources": [
+     {
+      "id": "s1",
+      "title": "HKUDS/Vibe-Trading",
+      "publisher": "GitHub",
+      "url": "https://github.com/HKUDS/Vibe-Trading"
+     },
+     {
+      "id": "s2",
+      "title": "ruvnet/RuView",
+      "publisher": "GitHub",
+      "url": "https://github.com/ruvnet/RuView"
+     }
+    ]
+   }
   }
  ],
  "pending": [
@@ -4312,35 +4948,45 @@
    "title": "Dropbox transforms product launch process with AWS Quick",
    "url": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
    "date": "2026-12-31",
-   "feed": "aws-ml-blog"
+   "feed": "aws-ml-blog",
+   "title_ja": "Dropbox が AWS Quick で製品公開の準備を変革",
+   "summary": "Dropbox が AWS Quick を使い、製品公開の準備を自動化した事例。リリースノートや FAQ、サポート向けの資料を 20 以上のシステムから集める 40 時間の手作業を、AI の仕組みに置き換えた。"
   },
   {
    "vendor": "AWS",
    "title": "From first sign-in to working app: AWS Quick User Group – Bengaluru",
    "url": "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/",
    "date": "2026-12-31",
-   "feed": "aws-ml-blog"
+   "feed": "aws-ml-blog",
+   "title_ja": "初回サインインから動くアプリまで: AWS Quick ユーザーグループ(ベンガルール)",
+   "summary": "インドと APAC で初めて開かれた AWS Quick のユーザーグループの報告。参加者は、午後の間にそれぞれ動くアプリを作った。"
   },
   {
    "vendor": "AWS",
    "title": "Amazon Connect Customer now lets you disable after contact work for individual agents",
    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-disable-acw/",
    "date": "2026-12-30",
-   "feed": "aws-whats-new"
+   "feed": "aws-whats-new",
+   "title_ja": "Amazon Connect Customer、個別のエージェントで後処理を無効化可能に",
+   "summary": "Amazon Connect Customer で、管理者が個別のエージェントについて後処理(ACW)を無効にできるようになった。通話が終わるとすぐ次の対応に移れる。"
   },
   {
    "vendor": "Google",
    "title": "60 of our biggest announcements in 2026",
    "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
    "date": "2026-12-30",
-   "feed": "google-ai-blog"
+   "feed": "google-ai-blog",
+   "title_ja": "2026 年の主な発表 60 件",
+   "summary": "Google が 2026 年に発表した AI の主な 60 件を、月ごとの年表にまとめた記事。Gemini 4、Gemini Omni、Pixel 11 などを含む。"
   },
   {
    "vendor": "Google",
    "title": "6 ways to stick to your 2027 resolutions with Search",
    "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
    "date": "2026-12-29",
-   "feed": "google-ai-blog"
+   "feed": "google-ai-blog",
+   "title_ja": "検索で 2027 年の目標を続ける 6 つの方法",
+   "summary": "AI モード、Search Live、Personal Intelligence、Google フライトを使って、新年の目標に取り組む方法を紹介する記事。"
   },
   {
    "vendor": "Google",
@@ -4524,6 +5170,40 @@
    ]
   },
   {
+   "id": "run-on-your-own-device",
+   "title": "手元の端末で動かす流れ",
+   "confidence": "medium",
+   "summary": "MiniCPM-o 5.5、anarlog、VoiceStudio は、クラウドに頼らず手元の端末で動かせる点を打ち出している。",
+   "background": [
+    "モデル、会議メモ、音声作成と分野は違うが、どれも端末内で処理する設計を前面に出している。",
+    "データを外に出したくない需要や、端末の性能向上が背景にあるのかもしれない(見立て)。"
+   ],
+   "entities": [
+    "minicpm-o-5-5",
+    "gh-coding-agent-1",
+    "gh-tools-1"
+   ],
+   "signals": [
+    {
+     "entity": "minicpm-o-5-5",
+     "note": "メモリは 42.4 から 7.58 GiB に減ったという(発表の数字)"
+    },
+    {
+     "entity": "gh-coding-agent-1",
+     "note": "anarlog はメモを端末内の SQLite に残し、文字起こしも端末内で行える"
+    },
+    {
+     "entity": "gh-tools-1",
+     "note": "VoiceStudio は声のクローンや文字起こしを端末内で行う"
+    }
+   ],
+   "refs": [
+    "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+    "https://github.com/fastrepl/anarlog",
+    "https://github.com/debpalash/VoiceStudio"
+   ]
+  },
+  {
    "id": "faster-cheaper-inference",
    "title": "少ない計算で動かす工夫",
    "confidence": "low",
@@ -4552,5 +5232,8 @@
    ]
   }
  ],
- "rejected_candidates": {}
+ "rejected_candidates": {
+  "muse-glimmer-1-5": "主ページは第三者による検閲解除(abliterated)版の再配布で、公式の発表ページを確認できなかった。",
+  "stem-fission": "モデルカードの公開日が 2026-12-17 で、対象期間外だった。"
+ }
 }
